@@ -1,3 +1,5 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+/addons/xogot_modeler/bin/linux/libXogotModeler.x86_64.so
+/addons/xogot_modeler/bin/linux/libXogotModeler.arm64.so
