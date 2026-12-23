@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://t2lttdg86i0j"]
+
+[ext_resource type="Script" uid="uid://blubkveqfluym" path="res://script/spawn_point.gd" id="1_t4ixm"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sja4v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dws6y"]
+
+[node name="spawn_point" type="Node3D" unique_id=1497841542]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0, 0)
+script = ExtResource("1_t4ixm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=21495941]
+layers = 0
+mesh = SubResource("PlaneMesh_sja4v")
+surface_material_override/0 = SubResource("StandardMaterial3D_dws6y")

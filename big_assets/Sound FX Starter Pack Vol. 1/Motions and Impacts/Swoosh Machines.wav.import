@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bc1fl7jp2wdde"
+path="res://.godot/imported/Swoosh Machines.wav-a6ece03fe52c861f3da14c8fa45b22da.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Motions and Impacts/Swoosh Machines.wav"
+dest_files=["res://.godot/imported/Swoosh Machines.wav-a6ece03fe52c861f3da14c8fa45b22da.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

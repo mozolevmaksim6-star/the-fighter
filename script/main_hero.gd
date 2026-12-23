@@ -1,0 +1,64 @@
+extends CharacterBody3D
+class_name Player
+
+const SPEED := 4.0
+const RUN_SPEED := 6.0
+const JUMP_VELOCITY : float = 5
+@export_range(0,100,1) var default_health : int = 100
+
+@export var mouse_sensitivity: float = 0.002
+@export var min_pitch: float = -PI / 2.5
+@export var max_pitch: float = PI / 2.5
+
+@onready var head: Node3D = $Head
+@onready var camera: Camera3D = $Head/Camera3D
+
+
+
+func _ready() -> void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseMotion:
+		head.rotate_y(-event.relative.x * mouse_sensitivity)
+		camera.rotation.x -= event.relative.y * mouse_sensitivity
+		camera.rotation.x = clamp(camera.rotation.x, min_pitch, max_pitch)
+	
+	if event.is_action_pressed("cancel"):
+		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		else:
+			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+
+func _physics_process(delta: float) -> void:
+	
+	var input_dir := Input.get_vector("right", "left", "down", "up")
+	var is_running := Input.is_action_pressed("run")
+	var current_speed = RUN_SPEED if is_running else SPEED
+	
+	if not is_on_floor():
+		velocity += get_gravity() * delta
+
+	if Input.is_action_just_pressed("accept") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+
+	var direction := (head.global_transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	
+	if direction:
+		velocity.x = direction.x * current_speed
+		velocity.z = direction.z * current_speed
+	else:
+		var decel = current_speed if is_running else SPEED
+		velocity.x = move_toward(velocity.x, 0, decel)
+		velocity.z = move_toward(velocity.z, 0, decel)
+
+	move_and_slide()
+
+func _process(delta: float) -> void:
+	if default_health <= 0:
+		die_splash()
+
+func die_splash():
+	print("you die")
+	get_tree().reload_current_scene()
+	

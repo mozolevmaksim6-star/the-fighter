@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://8phaot364m6a"]
+
+[ext_resource type="PackedScene" uid="uid://cx1sespnw5joi" path="res://scene/arms_rig.tscn" id="1_1h6uc"]
+[ext_resource type="Script" uid="uid://ccqq44d5ip6f7" path="res://script/main_hero.gd" id="1_ypxnd"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gq6w5"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6v03l"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1374767940 groups=["player"]]
+process_mode = 1
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+collision_mask = 15
+script = ExtResource("1_ypxnd")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1954734951]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_gq6w5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1781968915]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_6v03l")
+
+[node name="Head" type="Node3D" parent="." unique_id=1744072531]
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1757799773]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.7, 0)
+current = true
+
+[node name="arms_rig" parent="Head/Camera3D" unique_id=931087821 instance=ExtResource("1_1h6uc")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.667822e-09, -1.7297137, -0.06483233)
+
+[node name="Label" type="Label" parent="Head/Camera3D" unique_id=2103855991]
+offset_right = 320.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "alt - вкл бой(удерживать)
+лкм\\пкм - джебы"

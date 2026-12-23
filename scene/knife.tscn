@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ci2ila3bjf20m"]
+
+[ext_resource type="PackedScene" uid="uid://cg3upl5p2fiay" path="res://big_assets/assets/interior/props/knife.glb" id="1_p8y5m"]
+
+[node name="knife2" unique_id=1983338982 instance=ExtResource("1_p8y5m")]

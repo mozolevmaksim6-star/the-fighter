@@ -1,0 +1,18 @@
+{
+  "buildDate": "2026-12-16",
+  "buildID": "6d8f41e09c4ccf60017075df9bff8024851033dd9d330bb306e05d33e57bb53e",
+  "channel": "beta",
+  "dirty": false,
+  "expiresAt": null,
+  "expiryDays": null,
+  "minimumGodotVersion": "4.7",
+  "schemaVersion": 2,
+  "sourceRevisions": {
+    "modeler": "9b0af0b00259e7c5ce52db14a30e9cc709f7dd1e",
+    "swiftgodot": "ab9d5185195693e18f93d01e0c6e88b6a0c4db48",
+    "xogot": "794bc0e428e5789c215ff65af4a2082b59bad7d0",
+    "xogotUI": "186c502bf4de39f616be00425d39af0c0e616a61"
+  },
+  "stable": false,
+  "version": "0.2.0-beta.3"
+}

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cmmx6xy7y5cr1"
+path="res://.godot/imported/Count Down.wav-8f5deeddd8cc9f5bac5d695e10460872.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Jingles & Stingers/Count Down.wav"
+dest_files=["res://.godot/imported/Count Down.wav-8f5deeddd8cc9f5bac5d695e10460872.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

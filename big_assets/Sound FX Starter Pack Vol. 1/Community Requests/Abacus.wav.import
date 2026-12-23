@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://o84wwh8cvcwd"
+path="res://.godot/imported/Abacus.wav-20ab9041985b3d2ee50f1e4cc952f1e1.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Community Requests/Abacus.wav"
+dest_files=["res://.godot/imported/Abacus.wav-20ab9041985b3d2ee50f1e4cc952f1e1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

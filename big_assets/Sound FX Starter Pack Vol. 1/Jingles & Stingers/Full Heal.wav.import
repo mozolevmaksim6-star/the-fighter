@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dnn63qtqlb3ni"
+path="res://.godot/imported/Full Heal.wav-215fe80972a58ee2a13fffb3848e414e.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Jingles & Stingers/Full Heal.wav"
+dest_files=["res://.godot/imported/Full Heal.wav-215fe80972a58ee2a13fffb3848e414e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

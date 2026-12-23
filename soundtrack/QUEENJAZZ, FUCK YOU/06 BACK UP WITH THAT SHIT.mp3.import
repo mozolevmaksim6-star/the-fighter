@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dktkgw0m2v51n"
+path="res://.godot/imported/06 BACK UP WITH THAT SHIT.mp3-a37c76d6b092060e5f0a50b031c8878f.mp3str"
+
+[deps]
+
+source_file="res://soundtrack/QUEENJAZZ, FUCK YOU/06 BACK UP WITH THAT SHIT.mp3"
+dest_files=["res://.godot/imported/06 BACK UP WITH THAT SHIT.mp3-a37c76d6b092060e5f0a50b031c8878f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

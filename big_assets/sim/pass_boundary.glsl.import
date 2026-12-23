@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://xpn8hflqwprv"
+path="res://.godot/imported/pass_boundary.glsl-5439ca96b8cf9e1fd9d5561299b80511.res"
+
+[deps]
+
+source_file="res://big_assets/sim/pass_boundary.glsl"
+dest_files=["res://.godot/imported/pass_boundary.glsl-5439ca96b8cf9e1fd9d5561299b80511.res"]
+
+[params]
+

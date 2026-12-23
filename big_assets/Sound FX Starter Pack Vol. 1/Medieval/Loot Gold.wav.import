@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://25ti57v75gk2"
+path="res://.godot/imported/Loot Gold.wav-b8ae6ba94180c1d0b6d41046a2dac813.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Medieval/Loot Gold.wav"
+dest_files=["res://.godot/imported/Loot Gold.wav-b8ae6ba94180c1d0b6d41046a2dac813.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

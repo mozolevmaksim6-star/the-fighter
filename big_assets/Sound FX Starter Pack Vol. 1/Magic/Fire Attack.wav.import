@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://k10v487m0d2q"
+path="res://.godot/imported/Fire Attack.wav-b2fa8ec56a21e5304c521b913d290d1e.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Magic/Fire Attack.wav"
+dest_files=["res://.godot/imported/Fire Attack.wav-b2fa8ec56a21e5304c521b913d290d1e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

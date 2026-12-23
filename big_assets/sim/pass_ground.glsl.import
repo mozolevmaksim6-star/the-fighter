@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://puqxyc84ooqo"
+path="res://.godot/imported/pass_ground.glsl-285e915571628e97892604c7d106b490.res"
+
+[deps]
+
+source_file="res://big_assets/sim/pass_ground.glsl"
+dest_files=["res://.godot/imported/pass_ground.glsl-285e915571628e97892604c7d106b490.res"]
+
+[params]
+

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bue4svixjg4bw"
+path="res://.godot/imported/Metallic Trembling.wav-4cda01f347b1c928b8ade3e5aa1d32c4.sample"
+
+[deps]
+
+source_file="res://big_assets/Sound FX Starter Pack Vol. 1/Horror/Metallic Trembling.wav"
+dest_files=["res://.godot/imported/Metallic Trembling.wav-4cda01f347b1c928b8ade3e5aa1d32c4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
