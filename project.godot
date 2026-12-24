@@ -26,6 +26,7 @@ buses/default_bus_layout="uid://bjvdfyrnw51q5"
 [autoload]
 
 PauseMenu="*uid://i1qmcmpmoo1a"
+MCPRuntimeServer="*res://addons/godot_mcp_toolkit/runtime/mcp_runtime_server.gd"
 
 [debug]
 
@@ -47,7 +48,7 @@ display_server/driver.linuxbsd="wayland"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/Quick-Add-Menu/plugin.cfg", "res://addons/godot_git/plugin.cfg")
+enabled=PackedStringArray("res://addons/Quick-Add-Menu/plugin.cfg", "res://addons/godot_git/plugin.cfg", "res://addons/godot_mcp_toolkit/plugin.cfg")
 
 [input]
 
