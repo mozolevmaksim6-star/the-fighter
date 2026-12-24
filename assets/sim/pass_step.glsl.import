@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://sas2rgdelqqk"
+path="res://.godot/imported/pass_step.glsl-8ab972796782f217ad56f9ac9f57b722.res"
+
+[deps]
+
+source_file="res://assets/sim/pass_step.glsl"
+dest_files=["res://.godot/imported/pass_step.glsl-8ab972796782f217ad56f9ac9f57b722.res"]
+
+[params]
+

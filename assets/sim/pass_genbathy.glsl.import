@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://c27jtgjsbjrpj"
+path="res://.godot/imported/pass_genbathy.glsl-444ce0d338727d45c0aafc81dfa7edb6.res"
+
+[deps]
+
+source_file="res://assets/sim/pass_genbathy.glsl"
+dest_files=["res://.godot/imported/pass_genbathy.glsl-444ce0d338727d45c0aafc81dfa7edb6.res"]
+
+[params]
+

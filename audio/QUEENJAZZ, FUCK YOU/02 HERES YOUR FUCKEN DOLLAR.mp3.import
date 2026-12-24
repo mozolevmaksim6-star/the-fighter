@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctxocf4gvv327"
+path="res://.godot/imported/02 HERES YOUR FUCKEN DOLLAR.mp3-49f66b07290d74c3a82ec4955cd5766b.mp3str"
+
+[deps]
+
+source_file="res://audio/QUEENJAZZ, FUCK YOU/02 HERES YOUR FUCKEN DOLLAR.mp3"
+dest_files=["res://.godot/imported/02 HERES YOUR FUCKEN DOLLAR.mp3-49f66b07290d74c3a82ec4955cd5766b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

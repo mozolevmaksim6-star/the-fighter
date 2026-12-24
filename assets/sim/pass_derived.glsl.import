@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bsjo32l7culqk"
+path="res://.godot/imported/pass_derived.glsl-2ec5f375d80e4f5fc2e7b912c34f748b.res"
+
+[deps]
+
+source_file="res://assets/sim/pass_derived.glsl"
+dest_files=["res://.godot/imported/pass_derived.glsl-2ec5f375d80e4f5fc2e7b912c34f748b.res"]
+
+[params]
+

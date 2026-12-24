@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cbcqcjgr1u2ti"
+path="res://.godot/imported/pass_flux.glsl-2aafe05836e59e61c8989069ea364560.res"
+
+[deps]
+
+source_file="res://assets/sim/pass_flux.glsl"
+dest_files=["res://.godot/imported/pass_flux.glsl-2aafe05836e59e61c8989069ea364560.res"]
+
+[params]
+
