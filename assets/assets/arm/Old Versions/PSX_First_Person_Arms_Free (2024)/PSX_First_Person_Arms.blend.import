@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dj8aaptlnblhp"
-path="res://.godot/imported/PSX_First_Person_Arms.blend-cc7968db03480ba67db13989f1f7b309.scn"
+path="res://.godot/imported/PSX_First_Person_Arms.blend-7d30a15e87945fb577e2ef8bfef238f4.scn"
 
 [deps]
 
 source_file="res://assets/assets/arm/Old Versions/PSX_First_Person_Arms_Free (2024)/PSX_First_Person_Arms.blend"
-dest_files=["res://.godot/imported/PSX_First_Person_Arms.blend-cc7968db03480ba67db13989f1f7b309.scn"]
+dest_files=["res://.godot/imported/PSX_First_Person_Arms.blend-7d30a15e87945fb577e2ef8bfef238f4.scn"]
 
 [params]
 
@@ -43,8 +43,6 @@ materials/extract_path=""
 _subresources={
 "nodes": {}
 }
-godna/retarget_from=0
-godna/bone_map=null
 blender/nodes/visible=0
 blender/nodes/active_collection_only=false
 blender/nodes/punctual_lights=true

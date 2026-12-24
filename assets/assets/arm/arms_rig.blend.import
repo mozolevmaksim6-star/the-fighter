@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dx8rrtkd4rjhn"
-path="res://.godot/imported/arms_rig.blend-058cc885251f23beab35b8f1a5cda3a5.scn"
+path="res://.godot/imported/arms_rig.blend-da70778531eb920ff390d2ebda3aba53.scn"
 
 [deps]
 
 source_file="res://assets/assets/arm/arms_rig.blend"
-dest_files=["res://.godot/imported/arms_rig.blend-058cc885251f23beab35b8f1a5cda3a5.scn"]
+dest_files=["res://.godot/imported/arms_rig.blend-da70778531eb920ff390d2ebda3aba53.scn"]
 
 [params]
 
@@ -43,8 +43,6 @@ materials/extract_path=""
 _subresources={
 "nodes": {}
 }
-godna/retarget_from=0
-godna/bone_map=null
 blender/nodes/visible=0
 blender/nodes/active_collection_only=false
 blender/nodes/punctual_lights=true
