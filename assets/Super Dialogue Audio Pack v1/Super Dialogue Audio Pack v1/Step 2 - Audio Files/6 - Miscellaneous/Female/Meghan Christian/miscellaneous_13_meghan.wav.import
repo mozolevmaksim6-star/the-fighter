@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://co7sj2cpvatem"
+path="res://.godot/imported/miscellaneous_13_meghan.wav-50241c4f595c02ab8aa30d7c7dad4d7d.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/6 - Miscellaneous/Female/Meghan Christian/miscellaneous_13_meghan.wav"
+dest_files=["res://.godot/imported/miscellaneous_13_meghan.wav-50241c4f595c02ab8aa30d7c7dad4d7d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

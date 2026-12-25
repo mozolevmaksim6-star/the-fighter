@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://tj2ge38u5utb"
+path="res://.godot/imported/damage_2_sean.wav-c946f1d93912a1694fc8c420ceb6d568.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/7 - Damage/Male/Sean Lenhart/damage_2_sean.wav"
+dest_files=["res://.godot/imported/damage_2_sean.wav-c946f1d93912a1694fc8c420ceb6d568.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d32qjccwkutrg"
+path="res://.godot/imported/shouting_5_alex.wav-a0e311a8e5037f5a940123f536f6cd4e.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/10 - Shouting/Male/Alex Brodie/shouting_5_alex.wav"
+dest_files=["res://.godot/imported/shouting_5_alex.wav-a0e311a8e5037f5a940123f536f6cd4e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://di4i8rlcpxxn4"
+path="res://.godot/imported/shouting_6_meghan.wav-4d594f27d5bee3160a0460a8d35ccc2a.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/10 - Shouting/Female/Meghan Christian/shouting_6_meghan.wav"
+dest_files=["res://.godot/imported/shouting_6_meghan.wav-4d594f27d5bee3160a0460a8d35ccc2a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

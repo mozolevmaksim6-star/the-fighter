@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dqbmlug3i80su"
+path="res://.godot/imported/death_10_meghan.wav-765932b493c0ccdc51450779b4477a6f.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/8 - Death/Female/Meghan Christian/death_10_meghan.wav"
+dest_files=["res://.godot/imported/death_10_meghan.wav-765932b493c0ccdc51450779b4477a6f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

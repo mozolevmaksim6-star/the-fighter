@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b75x42n12a6tc"
+path="res://.godot/imported/damage_8_meghan.wav-c6948ddcf91ace6d9d2369c0d8828d30.sample"
+
+[deps]
+
+source_file="res://assets/Super Dialogue Audio Pack v1/Super Dialogue Audio Pack v1/Step 2 - Audio Files/7 - Damage/Female/Meghan Christian/damage_8_meghan.wav"
+dest_files=["res://.godot/imported/damage_8_meghan.wav-c6948ddcf91ace6d9d2369c0d8828d30.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
