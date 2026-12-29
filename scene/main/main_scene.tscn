@@ -1222,6 +1222,11 @@ vertices = PackedVector3Array(-23.870094, 0, 3.9247816, -22.304005, 0, 4.0235767
 [node name="tree_rt_42" parent="." unique_id=1250550019 instance=ExtResource("17_dcrpu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.0807, -0.16264427, 4.8208294)
 
+[node name="LightmapGI" type="LightmapGI" parent="." unique_id=752068940]
+quality = 3
+supersampling = true
+bounces = 4
+
 [connection signal="create_enemy" from="spawn_point" to="." method="_on_spawn_point_create_enemy"]
 [connection signal="create_enemy" from="spawn_point2" to="." method="_on_spawn_point_create_enemy"]
 [connection signal="create_enemy" from="spawn_point3" to="." method="_on_spawn_point_create_enemy"]
