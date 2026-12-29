@@ -74,6 +74,7 @@ theme_override_colors/font_color = Color(0.541176, 0.576471, 0.65098, 1)
 theme_override_fonts/font = SubResource("FontVariation_tagline")
 theme_override_font_sizes/font_size = 48
 text = "ГОРОД ПОГАС. ДЕЛО НЕ ЗАКРЫТО."
+text = "ГОРОД ПОГАС. ДЕЛО НЕ ЗАКРЫТО."
 
 [node name="Rule" type="TextureRect" parent="." unique_id=46400252]
 layout_mode = 0

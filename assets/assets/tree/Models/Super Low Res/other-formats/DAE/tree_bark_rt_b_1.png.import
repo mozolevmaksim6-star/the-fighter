@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq0isxf844br2"
-path.s3tc="res://.godot/imported/tree_bark_rt_b_1.png-4f9ba89ef595774ae305caeee32ae375.s3tc.ctex"
+path="res://.godot/imported/tree_bark_rt_b_1.png-4f9ba89ef595774ae305caeee32ae375.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://assets/assets/tree/Models/Super Low Res/other-formats/DAE/tree_bark_rt_b_1.png"
-dest_files=["res://.godot/imported/tree_bark_rt_b_1.png-4f9ba89ef595774ae305caeee32ae375.s3tc.ctex"]
+dest_files=["res://.godot/imported/tree_bark_rt_b_1.png-4f9ba89ef595774ae305caeee32ae375.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
@@ -25,7 +24,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 mipmaps/preserve_alpha_test_coverage=false
 mipmaps/alpha_test_threshold=0.5
