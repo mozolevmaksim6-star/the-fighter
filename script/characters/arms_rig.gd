@@ -3,8 +3,7 @@ extends Node3D
 @onready var timer : Timer = $Timer
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var anim_tree: AnimationTree = $AnimationTree
-@onready var state_machine: AnimationNodeStateMachinePlayback = anim_tree.get("parameters/combat/playback")
-@onready var enemy := get_tree().get_first_node_in_group("enemy") 
+@onready var state_machine: AnimationNodeStateMachinePlayback = anim_tree.get("parameters/combat/playback") 
 @export var amount_left : int = 25
 @export var amount_right : int = 25
 @onready var left_arm := $ArmsRig/Skeleton3D/BoneAttachment3D/left_arm
@@ -13,6 +12,7 @@ extends Node3D
 func _ready() -> void:
 	left_arm.monitoring = false
 	right_arm.monitoring = false
+	timer.timeout.connect(_on_timer_timeout)
 
 func trigger():
 	is_active = true
@@ -64,3 +64,5 @@ func _on_left_arm_body_entered(body: Node3D) -> void:
 
 func _on_timer_timeout() -> void:
 	is_active = false
+	left_arm.monitoring = false
+	right_arm.monitoring = false

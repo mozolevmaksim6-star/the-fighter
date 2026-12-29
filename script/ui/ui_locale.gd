@@ -5,7 +5,7 @@ const STRINGS := {
 	"ru": {
 		"title": "БОЕЦ",
 		"tagline": "ГОРОД ПОГАС. ДЕЛО НЕ ЗАКРЫТО.",
-		"items": ["НОВАЯ ИГРА", "ПРОДОЛЖИТЬ", "НАВЫКИ", "НАСТРОЙКИ", "ВЫХОД"],
+		"items": ["НОВАЯ ИГРА", "ПРОДОЛЖИТЬ", "НАСТРОЙКИ", "ВЫХОД"],
 		"no_save": "НЕТ СОХРАНЕНИЯ",
 		"hint": "W/S ВЫБОР   ПРОБЕЛ ПРИНЯТЬ   ESC НАЗАД",
 		"credit": "IO SHIFT · v0.0.1 ПРОТОТИП",
@@ -14,11 +14,16 @@ const STRINGS := {
 		"pause_title": "ПАУЗА",
 		"pause_items": ["ПРОДОЛЖИТЬ", "ЗАНОВО", "НАСТРОЙКИ", "ВЫХОД"],
 		"pause_hint": "W/S ВЫБОР   ПРОБЕЛ ПРИНЯТЬ   ESC ПРОДОЛЖИТЬ",
+		"skills_title": "НАВЫКИ",
+		"skills": ["ВЫНОСЛИВОСТЬ", "СИЛА", "СКОРОСТЬ", "ТЕХНИКА"],
+		"skill_level": "УР.",
+		"skills_hint": "TAB ИЛИ ESC — ЗАКРЫТЬ",
+		"skills_close": "ЗАКРЫТЬ",
 	},
 	"en": {
 		"title": "THE FIGHTER",
 		"tagline": "THE CITY WENT DARK. THE CASE DIDN'T.",
-		"items": ["NEW GAME", "CONTINUE", "SKILLS", "OPTIONS", "QUIT"],
+		"items": ["NEW GAME", "CONTINUE", "OPTIONS", "QUIT"],
 		"no_save": "NO SAVE",
 		"hint": "W/S SELECT   SPACE CONFIRM   ESC BACK",
 		"credit": "IO SHIFT · v0.0.1 PROTOTYPE",
@@ -27,6 +32,11 @@ const STRINGS := {
 		"pause_title": "PAUSE",
 		"pause_items": ["RESUME", "REPLAY", "OPTIONS", "QUIT"],
 		"pause_hint": "W/S SELECT   SPACE CONFIRM   ESC RESUME",
+		"skills_title": "SKILLS",
+		"skills": ["STAMINA", "STRENGTH", "SPEED", "TECHNIQUE"],
+		"skill_level": "LV.",
+		"skills_hint": "TAB OR ESC — CLOSE",
+		"skills_close": "CLOSE",
 	},
 }
 const CFG_PATH := "user://ui.cfg"

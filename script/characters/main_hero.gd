@@ -32,7 +32,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _physics_process(delta: float) -> void:
 	
-	var input_dir := Input.get_vector("right", "left", "down", "up")
+	var input_dir := Input.get_vector("left", "right", "up", "down")
 	var is_running := Input.is_action_pressed("run")
 	var current_speed = RUN_SPEED if is_running else SPEED
 	

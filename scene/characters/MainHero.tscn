@@ -24,7 +24,7 @@ shape = SubResource("CapsuleShape3D_6v03l")
 [node name="Head" type="Node3D" parent="." unique_id=1744072531]
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1757799773]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.7, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
 current = true
 
 [node name="arms_rig" parent="Head/Camera3D" unique_id=931087821 instance=ExtResource("1_1h6uc")]

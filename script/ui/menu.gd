@@ -6,7 +6,7 @@ var _box_sel := StyleBoxFlat.new()
 var _box_empty := StyleBoxEmpty.new()
 
 @onready var _buttons: Array[Button] = [
-	$Items/NewGame, $Items/Continue, $Items/Skills, $Items/Options, $Items/Quit
+	$Items/NewGame, $Items/Continue, $Items/Options, $Items/Quit
 ]
 @onready var _title: Label = $Title
 @onready var _tagline: Label = $Tagline
@@ -88,9 +88,9 @@ func _activate(i: int) -> void:
 		0:
 			PauseMenu.can_pause = true
 			get_tree().change_scene_to_file("res://scene/main/main_scene.tscn")
-		4:
+		3:
 			get_tree().quit(0)
-		2, 3:
+		2:
 			_show_toast(UiLocale.s()["soon"])
 
 
