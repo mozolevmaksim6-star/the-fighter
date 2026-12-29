@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4tbht1i653d0"
 path.s3tc="res://.godot/imported/Shed Corrugated Texture.png-66b70e84ed34fae6cf9e53b7ed6f837d.s3tc.ctex"
+path.etc2="res://.godot/imported/Shed Corrugated Texture.png-66b70e84ed34fae6cf9e53b7ed6f837d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Shacks Shanties Sheds and Gantries 0001/Shed Corrugated Texture.png"
-dest_files=["res://.godot/imported/Shed Corrugated Texture.png-66b70e84ed34fae6cf9e53b7ed6f837d.s3tc.ctex"]
+dest_files=["res://.godot/imported/Shed Corrugated Texture.png-66b70e84ed34fae6cf9e53b7ed6f837d.s3tc.ctex", "res://.godot/imported/Shed Corrugated Texture.png-66b70e84ed34fae6cf9e53b7ed6f837d.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://fgnn2txxc25m"
 path.s3tc="res://.godot/imported/ceilingLight2_emission.png-43bc0fa07934d2a5bea0f393e1edf4cd.s3tc.ctex"
+path.etc2="res://.godot/imported/ceilingLight2_emission.png-43bc0fa07934d2a5bea0f393e1edf4cd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/ceilingLight2_emission.png"
-dest_files=["res://.godot/imported/ceilingLight2_emission.png-43bc0fa07934d2a5bea0f393e1edf4cd.s3tc.ctex"]
+dest_files=["res://.godot/imported/ceilingLight2_emission.png-43bc0fa07934d2a5bea0f393e1edf4cd.s3tc.ctex", "res://.godot/imported/ceilingLight2_emission.png-43bc0fa07934d2a5bea0f393e1edf4cd.etc2.ctex"]
 
 [params]
 

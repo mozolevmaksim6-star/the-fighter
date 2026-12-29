@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://85vpw24ltdru"
 path.s3tc="res://.godot/imported/wallNibWood_albedo.png-797f24f00d89c8cd2659071e19a2bb56.s3tc.ctex"
+path.etc2="res://.godot/imported/wallNibWood_albedo.png-797f24f00d89c8cd2659071e19a2bb56.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallNibWood_albedo.png"
-dest_files=["res://.godot/imported/wallNibWood_albedo.png-797f24f00d89c8cd2659071e19a2bb56.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallNibWood_albedo.png-797f24f00d89c8cd2659071e19a2bb56.s3tc.ctex", "res://.godot/imported/wallNibWood_albedo.png-797f24f00d89c8cd2659071e19a2bb56.etc2.ctex"]
 
 [params]
 

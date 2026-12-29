@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjt0kpq4shdrf"
 path.s3tc="res://.godot/imported/burger_roughness.png-3333077c55fbfd61e2528a535215e70b.s3tc.ctex"
+path.etc2="res://.godot/imported/burger_roughness.png-3333077c55fbfd61e2528a535215e70b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/burger_roughness.png"
-dest_files=["res://.godot/imported/burger_roughness.png-3333077c55fbfd61e2528a535215e70b.s3tc.ctex"]
+dest_files=["res://.godot/imported/burger_roughness.png-3333077c55fbfd61e2528a535215e70b.s3tc.ctex", "res://.godot/imported/burger_roughness.png-3333077c55fbfd61e2528a535215e70b.etc2.ctex"]
 
 [params]
 

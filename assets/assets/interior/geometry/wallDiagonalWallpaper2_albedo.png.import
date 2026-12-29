@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b67kgpy0aia5e"
 path.s3tc="res://.godot/imported/wallDiagonalWallpaper2_albedo.png-c4e2d96bc5da97befb8da03b5df7bc7a.s3tc.ctex"
+path.etc2="res://.godot/imported/wallDiagonalWallpaper2_albedo.png-c4e2d96bc5da97befb8da03b5df7bc7a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallDiagonalWallpaper2_albedo.png"
-dest_files=["res://.godot/imported/wallDiagonalWallpaper2_albedo.png-c4e2d96bc5da97befb8da03b5df7bc7a.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallDiagonalWallpaper2_albedo.png-c4e2d96bc5da97befb8da03b5df7bc7a.s3tc.ctex", "res://.godot/imported/wallDiagonalWallpaper2_albedo.png-c4e2d96bc5da97befb8da03b5df7bc7a.etc2.ctex"]
 
 [params]
 

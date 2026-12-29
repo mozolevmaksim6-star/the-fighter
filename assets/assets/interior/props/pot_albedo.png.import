@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bc1a6clnyn38k"
 path.s3tc="res://.godot/imported/pot_albedo.png-941e03abd83f588ede469ec334b5212e.s3tc.ctex"
+path.etc2="res://.godot/imported/pot_albedo.png-941e03abd83f588ede469ec334b5212e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/pot_albedo.png"
-dest_files=["res://.godot/imported/pot_albedo.png-941e03abd83f588ede469ec334b5212e.s3tc.ctex"]
+dest_files=["res://.godot/imported/pot_albedo.png-941e03abd83f588ede469ec334b5212e.s3tc.ctex", "res://.godot/imported/pot_albedo.png-941e03abd83f588ede469ec334b5212e.etc2.ctex"]
 
 [params]
 

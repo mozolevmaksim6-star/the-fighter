@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmemsolb1uidh"
 path.s3tc="res://.godot/imported/lightSwitch_albedo.png-aef2ef0295323d90c9c6c6dd4f86cdd1.s3tc.ctex"
+path.etc2="res://.godot/imported/lightSwitch_albedo.png-aef2ef0295323d90c9c6c6dd4f86cdd1.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/lightSwitch_albedo.png"
-dest_files=["res://.godot/imported/lightSwitch_albedo.png-aef2ef0295323d90c9c6c6dd4f86cdd1.s3tc.ctex"]
+dest_files=["res://.godot/imported/lightSwitch_albedo.png-aef2ef0295323d90c9c6c6dd4f86cdd1.s3tc.ctex", "res://.godot/imported/lightSwitch_albedo.png-aef2ef0295323d90c9c6c6dd4f86cdd1.etc2.ctex"]
 
 [params]
 

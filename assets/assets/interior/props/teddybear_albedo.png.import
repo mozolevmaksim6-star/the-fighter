@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7d3ql04b2u46"
 path.s3tc="res://.godot/imported/teddybear_albedo.png-af0e9ace2d4cd346c513c784ce8d8a86.s3tc.ctex"
+path.etc2="res://.godot/imported/teddybear_albedo.png-af0e9ace2d4cd346c513c784ce8d8a86.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/teddybear_albedo.png"
-dest_files=["res://.godot/imported/teddybear_albedo.png-af0e9ace2d4cd346c513c784ce8d8a86.s3tc.ctex"]
+dest_files=["res://.godot/imported/teddybear_albedo.png-af0e9ace2d4cd346c513c784ce8d8a86.s3tc.ctex", "res://.godot/imported/teddybear_albedo.png-af0e9ace2d4cd346c513c784ce8d8a86.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ckjcegmsitjk4"
 path.s3tc="res://.godot/imported/trash-bag128x128.png-0575b69cbc48ce8efb94c2b718239b97.s3tc.ctex"
+path.etc2="res://.godot/imported/trash-bag128x128.png-0575b69cbc48ce8efb94c2b718239b97.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/PSX-Waste/textures/trash-bag128x128.png"
-dest_files=["res://.godot/imported/trash-bag128x128.png-0575b69cbc48ce8efb94c2b718239b97.s3tc.ctex"]
+dest_files=["res://.godot/imported/trash-bag128x128.png-0575b69cbc48ce8efb94c2b718239b97.s3tc.ctex", "res://.godot/imported/trash-bag128x128.png-0575b69cbc48ce8efb94c2b718239b97.etc2.ctex"]
 
 [params]
 

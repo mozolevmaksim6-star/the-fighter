@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbvd11g2x1p7y"
 path.s3tc="res://.godot/imported/wallPlaster3_roughness.png-40a9931739ae1eddba189713fc91baf9.s3tc.ctex"
+path.etc2="res://.godot/imported/wallPlaster3_roughness.png-40a9931739ae1eddba189713fc91baf9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallPlaster3_roughness.png"
-dest_files=["res://.godot/imported/wallPlaster3_roughness.png-40a9931739ae1eddba189713fc91baf9.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallPlaster3_roughness.png-40a9931739ae1eddba189713fc91baf9.s3tc.ctex", "res://.godot/imported/wallPlaster3_roughness.png-40a9931739ae1eddba189713fc91baf9.etc2.ctex"]
 
 [params]
 

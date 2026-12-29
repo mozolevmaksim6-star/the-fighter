@@ -13,12 +13,12 @@ config_version=5
 config/name="The fighter"
 config/description="читать /home/mokosim/lore/the_fighter.odt"
 config/version="0.0.2-prototype"
-config/quit_on_go_back_request=false
 run/main_scene="uid://cy17sdwuohms1"
 config/features=PackedStringArray("4.8", "Forward Plus", "GL Compatibility")
 boot_splash/bg_color=Color(0.8606565, 0.6513894, 0.059161328, 1)
 boot_splash/image="uid://tdbwvs8xxf0o"
 boot_splash/minimum_display_time=1500
+config/quit_on_go_back_request=false
 
 [audio]
 
@@ -46,12 +46,11 @@ settings/addon_root_folder="res://addons/debug_draw_3d"
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/size/mode=3
-window/handheld/orientation=0
 window/hdr/request_hdr_output=true
-window/hdr/request_hdr_output.mobile=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 display_server/driver.linuxbsd="wayland"
+window/hdr/request_hdr_output.mobile=false
 
 [dotnet]
 
@@ -355,10 +354,6 @@ skills={
 )]
 }
 
-[input_devices]
-
-pointing/emulate_mouse_from_touch=true
-
 [layer_names]
 
 3d_physics/layer_1="player"
@@ -385,6 +380,7 @@ plugins={}
 
 [rendering]
 
-renderer/rendering_method.mobile="gl_compatibility"
 rendering_device/driver.windows="d3d12"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
 viewport/hdr_2d=true

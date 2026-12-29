@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cu1six8qwynwc"
 path.s3tc="res://.godot/imported/basketballHoop_roughness.png-39da852f352188f7e7b076473368ae87.s3tc.ctex"
+path.etc2="res://.godot/imported/basketballHoop_roughness.png-39da852f352188f7e7b076473368ae87.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/basketballHoop_roughness.png"
-dest_files=["res://.godot/imported/basketballHoop_roughness.png-39da852f352188f7e7b076473368ae87.s3tc.ctex"]
+dest_files=["res://.godot/imported/basketballHoop_roughness.png-39da852f352188f7e7b076473368ae87.s3tc.ctex", "res://.godot/imported/basketballHoop_roughness.png-39da852f352188f7e7b076473368ae87.etc2.ctex"]
 
 [params]
 

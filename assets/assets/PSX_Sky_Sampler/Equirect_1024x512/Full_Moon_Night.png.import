@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7p630q5h3r0"
 path.s3tc="res://.godot/imported/Full_Moon_Night.png-aeecefc60c50436de3cbaa1947b6adbd.s3tc.ctex"
+path.etc2="res://.godot/imported/Full_Moon_Night.png-aeecefc60c50436de3cbaa1947b6adbd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets/PSX_Sky_Sampler/Equirect_1024x512/Full_Moon_Night.png"
-dest_files=["res://.godot/imported/Full_Moon_Night.png-aeecefc60c50436de3cbaa1947b6adbd.s3tc.ctex"]
+dest_files=["res://.godot/imported/Full_Moon_Night.png-aeecefc60c50436de3cbaa1947b6adbd.s3tc.ctex", "res://.godot/imported/Full_Moon_Night.png-aeecefc60c50436de3cbaa1947b6adbd.etc2.ctex"]
 
 [params]
 

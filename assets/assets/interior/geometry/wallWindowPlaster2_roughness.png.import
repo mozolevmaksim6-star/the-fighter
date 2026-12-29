@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://t0lyw8ckvgul"
 path.s3tc="res://.godot/imported/wallWindowPlaster2_roughness.png-fd84b5261680c72a55082b9effc78dce.s3tc.ctex"
+path.etc2="res://.godot/imported/wallWindowPlaster2_roughness.png-fd84b5261680c72a55082b9effc78dce.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallWindowPlaster2_roughness.png"
-dest_files=["res://.godot/imported/wallWindowPlaster2_roughness.png-fd84b5261680c72a55082b9effc78dce.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallWindowPlaster2_roughness.png-fd84b5261680c72a55082b9effc78dce.s3tc.ctex", "res://.godot/imported/wallWindowPlaster2_roughness.png-fd84b5261680c72a55082b9effc78dce.etc2.ctex"]
 
 [params]
 

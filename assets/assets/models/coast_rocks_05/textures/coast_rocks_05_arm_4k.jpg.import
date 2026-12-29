@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://mwa8jlk7ve3t"
 path.s3tc="res://.godot/imported/coast_rocks_05_arm_4k.jpg-1e54b90bcc45e696636b0091e01ae76e.s3tc.ctex"
+path.etc2="res://.godot/imported/coast_rocks_05_arm_4k.jpg-1e54b90bcc45e696636b0091e01ae76e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets/models/coast_rocks_05/textures/coast_rocks_05_arm_4k.jpg"
-dest_files=["res://.godot/imported/coast_rocks_05_arm_4k.jpg-1e54b90bcc45e696636b0091e01ae76e.s3tc.ctex"]
+dest_files=["res://.godot/imported/coast_rocks_05_arm_4k.jpg-1e54b90bcc45e696636b0091e01ae76e.s3tc.ctex", "res://.godot/imported/coast_rocks_05_arm_4k.jpg-1e54b90bcc45e696636b0091e01ae76e.etc2.ctex"]
 
 [params]
 

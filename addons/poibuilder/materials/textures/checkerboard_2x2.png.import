@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cojup1es2m11k"
 path.s3tc="res://.godot/imported/checkerboard_2x2.png-f5b423ba7b97ae3f2171bae993e51324.s3tc.ctex"
+path.etc2="res://.godot/imported/checkerboard_2x2.png-f5b423ba7b97ae3f2171bae993e51324.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://addons/poibuilder/materials/textures/checkerboard_2x2.png"
-dest_files=["res://.godot/imported/checkerboard_2x2.png-f5b423ba7b97ae3f2171bae993e51324.s3tc.ctex"]
+dest_files=["res://.godot/imported/checkerboard_2x2.png-f5b423ba7b97ae3f2171bae993e51324.s3tc.ctex", "res://.godot/imported/checkerboard_2x2.png-f5b423ba7b97ae3f2171bae993e51324.etc2.ctex"]
 
 [params]
 

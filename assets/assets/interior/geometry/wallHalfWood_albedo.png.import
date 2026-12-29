@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://fonrstwhrmsa"
 path.s3tc="res://.godot/imported/wallHalfWood_albedo.png-0be45a4988a4903570c330c557ee3a37.s3tc.ctex"
+path.etc2="res://.godot/imported/wallHalfWood_albedo.png-0be45a4988a4903570c330c557ee3a37.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallHalfWood_albedo.png"
-dest_files=["res://.godot/imported/wallHalfWood_albedo.png-0be45a4988a4903570c330c557ee3a37.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallHalfWood_albedo.png-0be45a4988a4903570c330c557ee3a37.s3tc.ctex", "res://.godot/imported/wallHalfWood_albedo.png-0be45a4988a4903570c330c557ee3a37.etc2.ctex"]
 
 [params]
 

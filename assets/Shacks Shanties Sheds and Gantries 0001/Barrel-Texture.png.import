@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://nhs0puonldq0"
 path.s3tc="res://.godot/imported/Barrel-Texture.png-deadde8b2f1181997f8b1f083d8e210b.s3tc.ctex"
+path.etc2="res://.godot/imported/Barrel-Texture.png-deadde8b2f1181997f8b1f083d8e210b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Shacks Shanties Sheds and Gantries 0001/Barrel-Texture.png"
-dest_files=["res://.godot/imported/Barrel-Texture.png-deadde8b2f1181997f8b1f083d8e210b.s3tc.ctex"]
+dest_files=["res://.godot/imported/Barrel-Texture.png-deadde8b2f1181997f8b1f083d8e210b.s3tc.ctex", "res://.godot/imported/Barrel-Texture.png-deadde8b2f1181997f8b1f083d8e210b.etc2.ctex"]
 
 [params]
 

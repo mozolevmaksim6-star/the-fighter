@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cuymfjnxc1cxb"
 path.s3tc="res://.godot/imported/book2_albedo.png-47954830102fb9bf9dfd193c8db527aa.s3tc.ctex"
+path.etc2="res://.godot/imported/book2_albedo.png-47954830102fb9bf9dfd193c8db527aa.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/book2_albedo.png"
-dest_files=["res://.godot/imported/book2_albedo.png-47954830102fb9bf9dfd193c8db527aa.s3tc.ctex"]
+dest_files=["res://.godot/imported/book2_albedo.png-47954830102fb9bf9dfd193c8db527aa.s3tc.ctex", "res://.godot/imported/book2_albedo.png-47954830102fb9bf9dfd193c8db527aa.etc2.ctex"]
 
 [params]
 

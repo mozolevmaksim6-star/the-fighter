@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://di0r5youiwtxi"
 path.s3tc="res://.godot/imported/product4_roughness.png-c8bcbe966ba3f7988c969c3f2e917a5a.s3tc.ctex"
+path.etc2="res://.godot/imported/product4_roughness.png-c8bcbe966ba3f7988c969c3f2e917a5a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/product4_roughness.png"
-dest_files=["res://.godot/imported/product4_roughness.png-c8bcbe966ba3f7988c969c3f2e917a5a.s3tc.ctex"]
+dest_files=["res://.godot/imported/product4_roughness.png-c8bcbe966ba3f7988c969c3f2e917a5a.s3tc.ctex", "res://.godot/imported/product4_roughness.png-c8bcbe966ba3f7988c969c3f2e917a5a.etc2.ctex"]
 
 [params]
 

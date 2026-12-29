@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://x4sat5cpy2si"
 path.s3tc="res://.godot/imported/Mine_Walls_1k_ARM.png-4c8e8e94c11dfdf6353b10af30af9da2.s3tc.ctex"
+path.etc2="res://.godot/imported/Mine_Walls_1k_ARM.png-4c8e8e94c11dfdf6353b10af30af9da2.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/LoafbrrAssets/MineAndCavesSet/Textures/MineWalls/Mine_Walls_1k_ARM.png"
-dest_files=["res://.godot/imported/Mine_Walls_1k_ARM.png-4c8e8e94c11dfdf6353b10af30af9da2.s3tc.ctex"]
+dest_files=["res://.godot/imported/Mine_Walls_1k_ARM.png-4c8e8e94c11dfdf6353b10af30af9da2.s3tc.ctex", "res://.godot/imported/Mine_Walls_1k_ARM.png-4c8e8e94c11dfdf6353b10af30af9da2.etc2.ctex"]
 
 [params]
 

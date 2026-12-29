@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ttn61asiysta"
 path.s3tc="res://.godot/imported/Mine_Carts_1k_Diffuse.png-8486511b0c4cc58c850c80c51d08d23c.s3tc.ctex"
+path.etc2="res://.godot/imported/Mine_Carts_1k_Diffuse.png-8486511b0c4cc58c850c80c51d08d23c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/LoafbrrAssets/MineAndCavesSet/Textures/MineCarts/Mine_Carts_1k_Diffuse.png"
-dest_files=["res://.godot/imported/Mine_Carts_1k_Diffuse.png-8486511b0c4cc58c850c80c51d08d23c.s3tc.ctex"]
+dest_files=["res://.godot/imported/Mine_Carts_1k_Diffuse.png-8486511b0c4cc58c850c80c51d08d23c.s3tc.ctex", "res://.godot/imported/Mine_Carts_1k_Diffuse.png-8486511b0c4cc58c850c80c51d08d23c.etc2.ctex"]
 
 [params]
 

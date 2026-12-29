@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6x0tgc2t4ji2"
 path.s3tc="res://.godot/imported/wallTurnMarble_albedo.png-2f981feb22c3da769098501dbff2db52.s3tc.ctex"
+path.etc2="res://.godot/imported/wallTurnMarble_albedo.png-2f981feb22c3da769098501dbff2db52.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallTurnMarble_albedo.png"
-dest_files=["res://.godot/imported/wallTurnMarble_albedo.png-2f981feb22c3da769098501dbff2db52.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallTurnMarble_albedo.png-2f981feb22c3da769098501dbff2db52.s3tc.ctex", "res://.godot/imported/wallTurnMarble_albedo.png-2f981feb22c3da769098501dbff2db52.etc2.ctex"]
 
 [params]
 

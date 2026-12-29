@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://tgv1fciuccs8"
 path.s3tc="res://.godot/imported/tableLamp_albedo.png-478171a5fef207e4a26ee788fe33eda2.s3tc.ctex"
+path.etc2="res://.godot/imported/tableLamp_albedo.png-478171a5fef207e4a26ee788fe33eda2.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/tableLamp_albedo.png"
-dest_files=["res://.godot/imported/tableLamp_albedo.png-478171a5fef207e4a26ee788fe33eda2.s3tc.ctex"]
+dest_files=["res://.godot/imported/tableLamp_albedo.png-478171a5fef207e4a26ee788fe33eda2.s3tc.ctex", "res://.godot/imported/tableLamp_albedo.png-478171a5fef207e4a26ee788fe33eda2.etc2.ctex"]
 
 [params]
 

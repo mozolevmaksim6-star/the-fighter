@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cql3icw61by48"
 path.s3tc="res://.godot/imported/paperBag_roughness.png-bf4d4500511f41a732a2c772e40b123f.s3tc.ctex"
+path.etc2="res://.godot/imported/paperBag_roughness.png-bf4d4500511f41a732a2c772e40b123f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/paperBag_roughness.png"
-dest_files=["res://.godot/imported/paperBag_roughness.png-bf4d4500511f41a732a2c772e40b123f.s3tc.ctex"]
+dest_files=["res://.godot/imported/paperBag_roughness.png-bf4d4500511f41a732a2c772e40b123f.s3tc.ctex", "res://.godot/imported/paperBag_roughness.png-bf4d4500511f41a732a2c772e40b123f.etc2.ctex"]
 
 [params]
 

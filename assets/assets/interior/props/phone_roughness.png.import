@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dspq6i5dwwv6s"
 path.s3tc="res://.godot/imported/phone_roughness.png-71f266f416d508b09b8d7f460d4f213c.s3tc.ctex"
+path.etc2="res://.godot/imported/phone_roughness.png-71f266f416d508b09b8d7f460d4f213c.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/phone_roughness.png"
-dest_files=["res://.godot/imported/phone_roughness.png-71f266f416d508b09b8d7f460d4f213c.s3tc.ctex"]
+dest_files=["res://.godot/imported/phone_roughness.png-71f266f416d508b09b8d7f460d4f213c.s3tc.ctex", "res://.godot/imported/phone_roughness.png-71f266f416d508b09b8d7f460d4f213c.etc2.ctex"]
 
 [params]
 

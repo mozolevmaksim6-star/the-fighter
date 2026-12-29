@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d02ewa6mt0nso"
 path.s3tc="res://.godot/imported/ceilingLight2_albedo.png-88670e97b45e0d2fc72d9928a3b52a9d.s3tc.ctex"
+path.etc2="res://.godot/imported/ceilingLight2_albedo.png-88670e97b45e0d2fc72d9928a3b52a9d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/ceilingLight2_albedo.png"
-dest_files=["res://.godot/imported/ceilingLight2_albedo.png-88670e97b45e0d2fc72d9928a3b52a9d.s3tc.ctex"]
+dest_files=["res://.godot/imported/ceilingLight2_albedo.png-88670e97b45e0d2fc72d9928a3b52a9d.s3tc.ctex", "res://.godot/imported/ceilingLight2_albedo.png-88670e97b45e0d2fc72d9928a3b52a9d.etc2.ctex"]
 
 [params]
 

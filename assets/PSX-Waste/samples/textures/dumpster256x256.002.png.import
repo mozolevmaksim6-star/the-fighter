@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjg40brev76ld"
 path.s3tc="res://.godot/imported/dumpster256x256.002.png-1b9e52cc00caa91bb564fdf2b9dafc11.s3tc.ctex"
+path.etc2="res://.godot/imported/dumpster256x256.002.png-1b9e52cc00caa91bb564fdf2b9dafc11.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://assets/PSX-Waste/samples/textures/dumpster256x256.002.png"
-dest_files=["res://.godot/imported/dumpster256x256.002.png-1b9e52cc00caa91bb564fdf2b9dafc11.s3tc.ctex"]
+dest_files=["res://.godot/imported/dumpster256x256.002.png-1b9e52cc00caa91bb564fdf2b9dafc11.s3tc.ctex", "res://.godot/imported/dumpster256x256.002.png-1b9e52cc00caa91bb564fdf2b9dafc11.etc2.ctex"]
 
 [params]
 

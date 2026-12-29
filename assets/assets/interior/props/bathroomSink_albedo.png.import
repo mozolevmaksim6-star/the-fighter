@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0e6j733t5cqj"
 path.s3tc="res://.godot/imported/bathroomSink_albedo.png-cde026c76dcde6c2f5351636cc6d882d.s3tc.ctex"
+path.etc2="res://.godot/imported/bathroomSink_albedo.png-cde026c76dcde6c2f5351636cc6d882d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/bathroomSink_albedo.png"
-dest_files=["res://.godot/imported/bathroomSink_albedo.png-cde026c76dcde6c2f5351636cc6d882d.s3tc.ctex"]
+dest_files=["res://.godot/imported/bathroomSink_albedo.png-cde026c76dcde6c2f5351636cc6d882d.s3tc.ctex", "res://.godot/imported/bathroomSink_albedo.png-cde026c76dcde6c2f5351636cc6d882d.etc2.ctex"]
 
 [params]
 

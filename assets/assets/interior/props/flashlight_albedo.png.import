@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dt41uis2101ry"
 path.s3tc="res://.godot/imported/flashlight_albedo.png-10270cc0eed76159ca4d1d2c7eebfbee.s3tc.ctex"
+path.etc2="res://.godot/imported/flashlight_albedo.png-10270cc0eed76159ca4d1d2c7eebfbee.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/flashlight_albedo.png"
-dest_files=["res://.godot/imported/flashlight_albedo.png-10270cc0eed76159ca4d1d2c7eebfbee.s3tc.ctex"]
+dest_files=["res://.godot/imported/flashlight_albedo.png-10270cc0eed76159ca4d1d2c7eebfbee.s3tc.ctex", "res://.godot/imported/flashlight_albedo.png-10270cc0eed76159ca4d1d2c7eebfbee.etc2.ctex"]
 
 [params]
 

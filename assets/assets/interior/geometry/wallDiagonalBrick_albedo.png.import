@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://de8atqaqi3l7p"
 path.s3tc="res://.godot/imported/wallDiagonalBrick_albedo.png-e6916bc13ddeb2a8887dabaf23ff99ef.s3tc.ctex"
+path.etc2="res://.godot/imported/wallDiagonalBrick_albedo.png-e6916bc13ddeb2a8887dabaf23ff99ef.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallDiagonalBrick_albedo.png"
-dest_files=["res://.godot/imported/wallDiagonalBrick_albedo.png-e6916bc13ddeb2a8887dabaf23ff99ef.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallDiagonalBrick_albedo.png-e6916bc13ddeb2a8887dabaf23ff99ef.s3tc.ctex", "res://.godot/imported/wallDiagonalBrick_albedo.png-e6916bc13ddeb2a8887dabaf23ff99ef.etc2.ctex"]
 
 [params]
 

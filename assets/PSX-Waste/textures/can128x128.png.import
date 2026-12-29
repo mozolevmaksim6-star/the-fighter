@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cs4cyls564s15"
 path.s3tc="res://.godot/imported/can128x128.png-fd2a2b99a0acec8745485ea9c6c0e19e.s3tc.ctex"
+path.etc2="res://.godot/imported/can128x128.png-fd2a2b99a0acec8745485ea9c6c0e19e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/PSX-Waste/textures/can128x128.png"
-dest_files=["res://.godot/imported/can128x128.png-fd2a2b99a0acec8745485ea9c6c0e19e.s3tc.ctex"]
+dest_files=["res://.godot/imported/can128x128.png-fd2a2b99a0acec8745485ea9c6c0e19e.s3tc.ctex", "res://.godot/imported/can128x128.png-fd2a2b99a0acec8745485ea9c6c0e19e.etc2.ctex"]
 
 [params]
 

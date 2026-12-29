@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://vx6fx8bbeole"
 path.s3tc="res://.godot/imported/cabinet_roughness.png-bc90b435909f7d715d972ff71188e332.s3tc.ctex"
+path.etc2="res://.godot/imported/cabinet_roughness.png-bc90b435909f7d715d972ff71188e332.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/cabinet_roughness.png"
-dest_files=["res://.godot/imported/cabinet_roughness.png-bc90b435909f7d715d972ff71188e332.s3tc.ctex"]
+dest_files=["res://.godot/imported/cabinet_roughness.png-bc90b435909f7d715d972ff71188e332.s3tc.ctex", "res://.godot/imported/cabinet_roughness.png-bc90b435909f7d715d972ff71188e332.etc2.ctex"]
 
 [params]
 

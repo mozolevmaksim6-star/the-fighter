@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://mokyxtjflqxk"
 path.s3tc="res://.godot/imported/cornerPillarPlaster_albedo.png-3fb8bbe5a23682c3d55b2194ade1fbdb.s3tc.ctex"
+path.etc2="res://.godot/imported/cornerPillarPlaster_albedo.png-3fb8bbe5a23682c3d55b2194ade1fbdb.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/cornerPillarPlaster_albedo.png"
-dest_files=["res://.godot/imported/cornerPillarPlaster_albedo.png-3fb8bbe5a23682c3d55b2194ade1fbdb.s3tc.ctex"]
+dest_files=["res://.godot/imported/cornerPillarPlaster_albedo.png-3fb8bbe5a23682c3d55b2194ade1fbdb.s3tc.ctex", "res://.godot/imported/cornerPillarPlaster_albedo.png-3fb8bbe5a23682c3d55b2194ade1fbdb.etc2.ctex"]
 
 [params]
 

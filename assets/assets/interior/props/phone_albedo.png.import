@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpepn1fh5v8pa"
 path.s3tc="res://.godot/imported/phone_albedo.png-be3eb91a44c1d52dbdd19418f4bae49b.s3tc.ctex"
+path.etc2="res://.godot/imported/phone_albedo.png-be3eb91a44c1d52dbdd19418f4bae49b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/phone_albedo.png"
-dest_files=["res://.godot/imported/phone_albedo.png-be3eb91a44c1d52dbdd19418f4bae49b.s3tc.ctex"]
+dest_files=["res://.godot/imported/phone_albedo.png-be3eb91a44c1d52dbdd19418f4bae49b.s3tc.ctex", "res://.godot/imported/phone_albedo.png-be3eb91a44c1d52dbdd19418f4bae49b.etc2.ctex"]
 
 [params]
 

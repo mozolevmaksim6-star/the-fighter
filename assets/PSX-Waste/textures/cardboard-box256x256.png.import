@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvhm1xvbkoasq"
 path.s3tc="res://.godot/imported/cardboard-box256x256.png-0fe99d90916662d8e6a100a8cc10acba.s3tc.ctex"
+path.etc2="res://.godot/imported/cardboard-box256x256.png-0fe99d90916662d8e6a100a8cc10acba.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/PSX-Waste/textures/cardboard-box256x256.png"
-dest_files=["res://.godot/imported/cardboard-box256x256.png-0fe99d90916662d8e6a100a8cc10acba.s3tc.ctex"]
+dest_files=["res://.godot/imported/cardboard-box256x256.png-0fe99d90916662d8e6a100a8cc10acba.s3tc.ctex", "res://.godot/imported/cardboard-box256x256.png-0fe99d90916662d8e6a100a8cc10acba.etc2.ctex"]
 
 [params]
 

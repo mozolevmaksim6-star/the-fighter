@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://blrivwvbdw2ku"
 path.s3tc="res://.godot/imported/ceilingConcrete_albedo.png-328c4e3df535f5ef4d8dfad6e7d27d34.s3tc.ctex"
+path.etc2="res://.godot/imported/ceilingConcrete_albedo.png-328c4e3df535f5ef4d8dfad6e7d27d34.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/ceilingConcrete_albedo.png"
-dest_files=["res://.godot/imported/ceilingConcrete_albedo.png-328c4e3df535f5ef4d8dfad6e7d27d34.s3tc.ctex"]
+dest_files=["res://.godot/imported/ceilingConcrete_albedo.png-328c4e3df535f5ef4d8dfad6e7d27d34.s3tc.ctex", "res://.godot/imported/ceilingConcrete_albedo.png-328c4e3df535f5ef4d8dfad6e7d27d34.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkm6rchlytotc"
 path.s3tc="res://.godot/imported/sideboard3_roughness.png-f74c1f36b21c5259f2c403c699cdc4ae.s3tc.ctex"
+path.etc2="res://.godot/imported/sideboard3_roughness.png-f74c1f36b21c5259f2c403c699cdc4ae.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/sideboard3_roughness.png"
-dest_files=["res://.godot/imported/sideboard3_roughness.png-f74c1f36b21c5259f2c403c699cdc4ae.s3tc.ctex"]
+dest_files=["res://.godot/imported/sideboard3_roughness.png-f74c1f36b21c5259f2c403c699cdc4ae.s3tc.ctex", "res://.godot/imported/sideboard3_roughness.png-f74c1f36b21c5259f2c403c699cdc4ae.etc2.ctex"]
 
 [params]
 

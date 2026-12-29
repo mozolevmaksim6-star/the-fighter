@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clbaxe1bdwmaf"
 path.s3tc="res://.godot/imported/wallDiagonalMarble_albedo.png-c1563aeb18f94fd13c452f5756de3e1f.s3tc.ctex"
+path.etc2="res://.godot/imported/wallDiagonalMarble_albedo.png-c1563aeb18f94fd13c452f5756de3e1f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallDiagonalMarble_albedo.png"
-dest_files=["res://.godot/imported/wallDiagonalMarble_albedo.png-c1563aeb18f94fd13c452f5756de3e1f.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallDiagonalMarble_albedo.png-c1563aeb18f94fd13c452f5756de3e1f.s3tc.ctex", "res://.godot/imported/wallDiagonalMarble_albedo.png-c1563aeb18f94fd13c452f5756de3e1f.etc2.ctex"]
 
 [params]
 

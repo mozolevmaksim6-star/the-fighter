@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://biwqvlf025mtw"
 path.s3tc="res://.godot/imported/ceilingPlaster3_roughness.png-db0a5e54476e2ce28a2a064ea53daae9.s3tc.ctex"
+path.etc2="res://.godot/imported/ceilingPlaster3_roughness.png-db0a5e54476e2ce28a2a064ea53daae9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/ceilingPlaster3_roughness.png"
-dest_files=["res://.godot/imported/ceilingPlaster3_roughness.png-db0a5e54476e2ce28a2a064ea53daae9.s3tc.ctex"]
+dest_files=["res://.godot/imported/ceilingPlaster3_roughness.png-db0a5e54476e2ce28a2a064ea53daae9.s3tc.ctex", "res://.godot/imported/ceilingPlaster3_roughness.png-db0a5e54476e2ce28a2a064ea53daae9.etc2.ctex"]
 
 [params]
 

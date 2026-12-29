@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvsv6dip38y7a"
 path.s3tc="res://.godot/imported/wallLight_emission.png-95974456e9ad5be2d1f1798d5093cf84.s3tc.ctex"
+path.etc2="res://.godot/imported/wallLight_emission.png-95974456e9ad5be2d1f1798d5093cf84.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/wallLight_emission.png"
-dest_files=["res://.godot/imported/wallLight_emission.png-95974456e9ad5be2d1f1798d5093cf84.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallLight_emission.png-95974456e9ad5be2d1f1798d5093cf84.s3tc.ctex", "res://.godot/imported/wallLight_emission.png-95974456e9ad5be2d1f1798d5093cf84.etc2.ctex"]
 
 [params]
 

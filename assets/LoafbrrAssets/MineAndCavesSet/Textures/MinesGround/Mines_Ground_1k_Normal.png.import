@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cobrjnlgq5j26"
 path.s3tc="res://.godot/imported/Mines_Ground_1k_Normal.png-48a2acc9ce894d0e406486794f831d82.s3tc.ctex"
+path.etc2="res://.godot/imported/Mines_Ground_1k_Normal.png-48a2acc9ce894d0e406486794f831d82.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/LoafbrrAssets/MineAndCavesSet/Textures/MinesGround/Mines_Ground_1k_Normal.png"
-dest_files=["res://.godot/imported/Mines_Ground_1k_Normal.png-48a2acc9ce894d0e406486794f831d82.s3tc.ctex"]
+dest_files=["res://.godot/imported/Mines_Ground_1k_Normal.png-48a2acc9ce894d0e406486794f831d82.s3tc.ctex", "res://.godot/imported/Mines_Ground_1k_Normal.png-48a2acc9ce894d0e406486794f831d82.etc2.ctex"]
 
 [params]
 

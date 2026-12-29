@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://clrle6v88aj55"
 path.s3tc="res://.godot/imported/wallDiagonalTiles_roughness.png-74ac98b0d2ab5e8d5051d400689aad6d.s3tc.ctex"
+path.etc2="res://.godot/imported/wallDiagonalTiles_roughness.png-74ac98b0d2ab5e8d5051d400689aad6d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/wallDiagonalTiles_roughness.png"
-dest_files=["res://.godot/imported/wallDiagonalTiles_roughness.png-74ac98b0d2ab5e8d5051d400689aad6d.s3tc.ctex"]
+dest_files=["res://.godot/imported/wallDiagonalTiles_roughness.png-74ac98b0d2ab5e8d5051d400689aad6d.s3tc.ctex", "res://.godot/imported/wallDiagonalTiles_roughness.png-74ac98b0d2ab5e8d5051d400689aad6d.etc2.ctex"]
 
 [params]
 

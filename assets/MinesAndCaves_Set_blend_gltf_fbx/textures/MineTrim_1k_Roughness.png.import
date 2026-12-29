@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8cysrbpsdh2w"
 path.s3tc="res://.godot/imported/MineTrim_1k_Roughness.png-312737a18f91a03ee0253c469e3d8907.s3tc.ctex"
+path.etc2="res://.godot/imported/MineTrim_1k_Roughness.png-312737a18f91a03ee0253c469e3d8907.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://assets/MinesAndCaves_Set_blend_gltf_fbx/textures/MineTrim_1k_Roughness.png"
-dest_files=["res://.godot/imported/MineTrim_1k_Roughness.png-312737a18f91a03ee0253c469e3d8907.s3tc.ctex"]
+dest_files=["res://.godot/imported/MineTrim_1k_Roughness.png-312737a18f91a03ee0253c469e3d8907.s3tc.ctex", "res://.godot/imported/MineTrim_1k_Roughness.png-312737a18f91a03ee0253c469e3d8907.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6p7re47caak2"
 path.s3tc="res://.godot/imported/Mine_Walls_1k_Diffuse.png-6907a85c8e9e6b7eabf952adad6b9d01.s3tc.ctex"
+path.etc2="res://.godot/imported/Mine_Walls_1k_Diffuse.png-6907a85c8e9e6b7eabf952adad6b9d01.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://assets/MinesAndCaves_Set_blend_gltf_fbx/textures/Mine_Walls_1k_Diffuse.png"
-dest_files=["res://.godot/imported/Mine_Walls_1k_Diffuse.png-6907a85c8e9e6b7eabf952adad6b9d01.s3tc.ctex"]
+dest_files=["res://.godot/imported/Mine_Walls_1k_Diffuse.png-6907a85c8e9e6b7eabf952adad6b9d01.s3tc.ctex", "res://.godot/imported/Mine_Walls_1k_Diffuse.png-6907a85c8e9e6b7eabf952adad6b9d01.etc2.ctex"]
 
 [params]
 

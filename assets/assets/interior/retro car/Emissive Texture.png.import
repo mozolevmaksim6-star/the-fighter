@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpnoh7r53wcdx"
 path.s3tc="res://.godot/imported/Emissive Texture.png-0efd36fbd8693a7c75b1f1b19c985365.s3tc.ctex"
+path.etc2="res://.godot/imported/Emissive Texture.png-0efd36fbd8693a7c75b1f1b19c985365.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets/interior/retro car/Emissive Texture.png"
-dest_files=["res://.godot/imported/Emissive Texture.png-0efd36fbd8693a7c75b1f1b19c985365.s3tc.ctex"]
+dest_files=["res://.godot/imported/Emissive Texture.png-0efd36fbd8693a7c75b1f1b19c985365.s3tc.ctex", "res://.godot/imported/Emissive Texture.png-0efd36fbd8693a7c75b1f1b19c985365.etc2.ctex"]
 
 [params]
 

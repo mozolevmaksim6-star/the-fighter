@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dmx5hr3p12ksm"
 path.s3tc="res://.godot/imported/Chainlink-Fence.png-5a6aa3b6ecf09d1625b19f7879ec2421.s3tc.ctex"
+path.etc2="res://.godot/imported/Chainlink-Fence.png-5a6aa3b6ecf09d1625b19f7879ec2421.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Shacks Shanties Sheds and Gantries 0001/Chainlink-Fence.png"
-dest_files=["res://.godot/imported/Chainlink-Fence.png-5a6aa3b6ecf09d1625b19f7879ec2421.s3tc.ctex"]
+dest_files=["res://.godot/imported/Chainlink-Fence.png-5a6aa3b6ecf09d1625b19f7879ec2421.s3tc.ctex", "res://.godot/imported/Chainlink-Fence.png-5a6aa3b6ecf09d1625b19f7879ec2421.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://culik4m4ct5ih"
 path.s3tc="res://.godot/imported/capRoofWallMetal_albedo.png-1b91a46eb14538fc18c192bd8fce2732.s3tc.ctex"
+path.etc2="res://.godot/imported/capRoofWallMetal_albedo.png-1b91a46eb14538fc18c192bd8fce2732.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/capRoofWallMetal_albedo.png"
-dest_files=["res://.godot/imported/capRoofWallMetal_albedo.png-1b91a46eb14538fc18c192bd8fce2732.s3tc.ctex"]
+dest_files=["res://.godot/imported/capRoofWallMetal_albedo.png-1b91a46eb14538fc18c192bd8fce2732.s3tc.ctex", "res://.godot/imported/capRoofWallMetal_albedo.png-1b91a46eb14538fc18c192bd8fce2732.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cr1757tx5xso0"
 path.s3tc="res://.godot/imported/windowCurtains_albedo.png-8ad852f1f22f7a3bce7ee57ad37c46da.s3tc.ctex"
+path.etc2="res://.godot/imported/windowCurtains_albedo.png-8ad852f1f22f7a3bce7ee57ad37c46da.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/windowCurtains_albedo.png"
-dest_files=["res://.godot/imported/windowCurtains_albedo.png-8ad852f1f22f7a3bce7ee57ad37c46da.s3tc.ctex"]
+dest_files=["res://.godot/imported/windowCurtains_albedo.png-8ad852f1f22f7a3bce7ee57ad37c46da.s3tc.ctex", "res://.godot/imported/windowCurtains_albedo.png-8ad852f1f22f7a3bce7ee57ad37c46da.etc2.ctex"]
 
 [params]
 

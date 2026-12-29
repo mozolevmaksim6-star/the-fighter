@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://kypyxnoxyh4e"
 path.s3tc="res://.godot/imported/archBrick_roughness.png-6ec740352523784557a67f2ce0bcf74d.s3tc.ctex"
+path.etc2="res://.godot/imported/archBrick_roughness.png-6ec740352523784557a67f2ce0bcf74d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/archBrick_roughness.png"
-dest_files=["res://.godot/imported/archBrick_roughness.png-6ec740352523784557a67f2ce0bcf74d.s3tc.ctex"]
+dest_files=["res://.godot/imported/archBrick_roughness.png-6ec740352523784557a67f2ce0bcf74d.s3tc.ctex", "res://.godot/imported/archBrick_roughness.png-6ec740352523784557a67f2ce0bcf74d.etc2.ctex"]
 
 [params]
 

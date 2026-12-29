@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsjf0hn0vcklk"
 path.s3tc="res://.godot/imported/bottle_albedo.png-1fd1f0d860050f0c6d8cc9a283e04b25.s3tc.ctex"
+path.etc2="res://.godot/imported/bottle_albedo.png-1fd1f0d860050f0c6d8cc9a283e04b25.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/bottle_albedo.png"
-dest_files=["res://.godot/imported/bottle_albedo.png-1fd1f0d860050f0c6d8cc9a283e04b25.s3tc.ctex"]
+dest_files=["res://.godot/imported/bottle_albedo.png-1fd1f0d860050f0c6d8cc9a283e04b25.s3tc.ctex", "res://.godot/imported/bottle_albedo.png-1fd1f0d860050f0c6d8cc9a283e04b25.etc2.ctex"]
 
 [params]
 

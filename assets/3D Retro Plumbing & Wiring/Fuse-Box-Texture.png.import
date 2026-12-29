@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dw14601f1ysls"
 path.s3tc="res://.godot/imported/Fuse-Box-Texture.png-d8d84c18e63dd3ba6db252c4cf749406.s3tc.ctex"
+path.etc2="res://.godot/imported/Fuse-Box-Texture.png-d8d84c18e63dd3ba6db252c4cf749406.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/3D Retro Plumbing & Wiring/Fuse-Box-Texture.png"
-dest_files=["res://.godot/imported/Fuse-Box-Texture.png-d8d84c18e63dd3ba6db252c4cf749406.s3tc.ctex"]
+dest_files=["res://.godot/imported/Fuse-Box-Texture.png-d8d84c18e63dd3ba6db252c4cf749406.s3tc.ctex", "res://.godot/imported/Fuse-Box-Texture.png-d8d84c18e63dd3ba6db252c4cf749406.etc2.ctex"]
 
 [params]
 

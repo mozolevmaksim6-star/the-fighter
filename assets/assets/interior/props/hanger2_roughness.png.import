@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnj527tvog8fm"
 path.s3tc="res://.godot/imported/hanger2_roughness.png-fef860a110c17ef01c612a9959bda7d7.s3tc.ctex"
+path.etc2="res://.godot/imported/hanger2_roughness.png-fef860a110c17ef01c612a9959bda7d7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/hanger2_roughness.png"
-dest_files=["res://.godot/imported/hanger2_roughness.png-fef860a110c17ef01c612a9959bda7d7.s3tc.ctex"]
+dest_files=["res://.godot/imported/hanger2_roughness.png-fef860a110c17ef01c612a9959bda7d7.s3tc.ctex", "res://.godot/imported/hanger2_roughness.png-fef860a110c17ef01c612a9959bda7d7.etc2.ctex"]
 
 [params]
 

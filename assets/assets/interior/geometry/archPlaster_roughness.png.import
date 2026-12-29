@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://da7xadi6d1awr"
 path.s3tc="res://.godot/imported/archPlaster_roughness.png-5c136f4256f37d23e4d238f809406e3f.s3tc.ctex"
+path.etc2="res://.godot/imported/archPlaster_roughness.png-5c136f4256f37d23e4d238f809406e3f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/archPlaster_roughness.png"
-dest_files=["res://.godot/imported/archPlaster_roughness.png-5c136f4256f37d23e4d238f809406e3f.s3tc.ctex"]
+dest_files=["res://.godot/imported/archPlaster_roughness.png-5c136f4256f37d23e4d238f809406e3f.s3tc.ctex", "res://.godot/imported/archPlaster_roughness.png-5c136f4256f37d23e4d238f809406e3f.etc2.ctex"]
 
 [params]
 

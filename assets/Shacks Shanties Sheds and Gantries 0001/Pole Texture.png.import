@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://buv3d5ksto5nt"
 path.s3tc="res://.godot/imported/Pole Texture.png-04c53aca4e2267cd77d9f8848d566edf.s3tc.ctex"
+path.etc2="res://.godot/imported/Pole Texture.png-04c53aca4e2267cd77d9f8848d566edf.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/Shacks Shanties Sheds and Gantries 0001/Pole Texture.png"
-dest_files=["res://.godot/imported/Pole Texture.png-04c53aca4e2267cd77d9f8848d566edf.s3tc.ctex"]
+dest_files=["res://.godot/imported/Pole Texture.png-04c53aca4e2267cd77d9f8848d566edf.s3tc.ctex", "res://.godot/imported/Pole Texture.png-04c53aca4e2267cd77d9f8848d566edf.etc2.ctex"]
 
 [params]
 

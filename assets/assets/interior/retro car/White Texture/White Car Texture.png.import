@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://iixugqrwnd65"
 path.s3tc="res://.godot/imported/White Car Texture.png-ecf377020b35a8fdf154f969914b3613.s3tc.ctex"
+path.etc2="res://.godot/imported/White Car Texture.png-ecf377020b35a8fdf154f969914b3613.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/assets/interior/retro car/White Texture/White Car Texture.png"
-dest_files=["res://.godot/imported/White Car Texture.png-ecf377020b35a8fdf154f969914b3613.s3tc.ctex"]
+dest_files=["res://.godot/imported/White Car Texture.png-ecf377020b35a8fdf154f969914b3613.s3tc.ctex", "res://.godot/imported/White Car Texture.png-ecf377020b35a8fdf154f969914b3613.etc2.ctex"]
 
 [params]
 

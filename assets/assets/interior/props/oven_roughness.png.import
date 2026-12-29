@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://e7nlgdxrs3h7"
 path.s3tc="res://.godot/imported/oven_roughness.png-958d4a73d310427262b1e308ab7eecf5.s3tc.ctex"
+path.etc2="res://.godot/imported/oven_roughness.png-958d4a73d310427262b1e308ab7eecf5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/props/oven_roughness.png"
-dest_files=["res://.godot/imported/oven_roughness.png-958d4a73d310427262b1e308ab7eecf5.s3tc.ctex"]
+dest_files=["res://.godot/imported/oven_roughness.png-958d4a73d310427262b1e308ab7eecf5.s3tc.ctex", "res://.godot/imported/oven_roughness.png-958d4a73d310427262b1e308ab7eecf5.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://kgx0520t6k3u"
 path.bptc="res://.godot/imported/menu_reference.png-81c89752f02e0004adff4551e2aebb91.bptc.ctex"
+path.astc="res://.godot/imported/menu_reference.png-81c89752f02e0004adff4551e2aebb91.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://branding/menu_reference.png"
-dest_files=["res://.godot/imported/menu_reference.png-81c89752f02e0004adff4551e2aebb91.bptc.ctex"]
+dest_files=["res://.godot/imported/menu_reference.png-81c89752f02e0004adff4551e2aebb91.bptc.ctex", "res://.godot/imported/menu_reference.png-81c89752f02e0004adff4551e2aebb91.astc.ctex"]
 
 [params]
 

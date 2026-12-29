@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqtx1oxvpkj6m"
 path.s3tc="res://.godot/imported/capRoofWallWood_roughness.png-a62f0404a0555c268fca8b16de870be2.s3tc.ctex"
+path.etc2="res://.godot/imported/capRoofWallWood_roughness.png-a62f0404a0555c268fca8b16de870be2.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/capRoofWallWood_roughness.png"
-dest_files=["res://.godot/imported/capRoofWallWood_roughness.png-a62f0404a0555c268fca8b16de870be2.s3tc.ctex"]
+dest_files=["res://.godot/imported/capRoofWallWood_roughness.png-a62f0404a0555c268fca8b16de870be2.s3tc.ctex", "res://.godot/imported/capRoofWallWood_roughness.png-a62f0404a0555c268fca8b16de870be2.etc2.ctex"]
 
 [params]
 

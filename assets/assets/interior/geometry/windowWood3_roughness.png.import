@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ypo242nd0mrr"
 path.s3tc="res://.godot/imported/windowWood3_roughness.png-23d34a3ada78385f05e1774397f7a91f.s3tc.ctex"
+path.etc2="res://.godot/imported/windowWood3_roughness.png-23d34a3ada78385f05e1774397f7a91f.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/assets/interior/geometry/windowWood3_roughness.png"
-dest_files=["res://.godot/imported/windowWood3_roughness.png-23d34a3ada78385f05e1774397f7a91f.s3tc.ctex"]
+dest_files=["res://.godot/imported/windowWood3_roughness.png-23d34a3ada78385f05e1774397f7a91f.s3tc.ctex", "res://.godot/imported/windowWood3_roughness.png-23d34a3ada78385f05e1774397f7a91f.etc2.ctex"]
 
 [params]
 
