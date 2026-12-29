@@ -20,6 +20,13 @@ const STRINGS := {
 		"skill_level": "УР.",
 		"skills_hint": "TAB ИЛИ ESC — ЗАКРЫТЬ",
 		"skills_close": "ЗАКРЫТЬ",
+		"death_title": "ВЫ ПОГИБЛИ",
+		"death_items": ["ЗАНОВО", "В МЕНЮ"],
+		"death_hint": "W/S ВЫБОР   ПРОБЕЛ ПРИНЯТЬ   ESC ЗАНОВО",
+		"health": "ЗДОРОВЬЕ",
+		"settings_title": "НАСТРОЙКИ",
+		"settings_rows": ["ЯЗЫК", "ЧУВСТВИТЕЛЬНОСТЬ МЫШИ", "ОБЩАЯ ГРОМКОСТЬ", "МУЗЫКА", "НАЗАД"],
+		"settings_hint": "W/S ВЫБОР   A/D ИЗМЕНИТЬ   ESC НАЗАД",
 	},
 	"en": {
 		"title": "THE FIGHTER",
@@ -39,6 +46,13 @@ const STRINGS := {
 		"skill_level": "LV.",
 		"skills_hint": "TAB OR ESC — CLOSE",
 		"skills_close": "CLOSE",
+		"death_title": "YOU DIED",
+		"death_items": ["RETRY", "MAIN MENU"],
+		"death_hint": "W/S SELECT   SPACE CONFIRM   ESC RETRY",
+		"health": "HEALTH",
+		"settings_title": "SETTINGS",
+		"settings_rows": ["LANGUAGE", "MOUSE SENSITIVITY", "MASTER VOLUME", "MUSIC", "BACK"],
+		"settings_hint": "W/S SELECT   A/D CHANGE   ESC BACK",
 	},
 }
 const CFG_PATH := "user://ui.cfg"

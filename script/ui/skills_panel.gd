@@ -25,7 +25,7 @@ func _ready() -> void:
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("skills"):
 		var current := get_tree().current_scene
-		if PauseMenu.visible or current == null or current.scene_file_path == MAIN_MENU_SCENE:
+		if PauseMenu.visible or DeathScreen.visible or current == null or current.scene_file_path == MAIN_MENU_SCENE:
 			return
 		if visible:
 			close()

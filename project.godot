@@ -11,13 +11,14 @@ config_version=5
 [application]
 
 config/name="The fighter"
-config/description="игра про файтинги с прогрессием навыков (выносливсть,сила ,скорость,техника).сюжет:гг бывший боксер,который на данный момент работает частным детективом.Он находит труп рядом с которым водилась банда ,та банда уже ушла,и он позвонил полиции,но во всем городе пропало электричество,гг начинает собственное расследование."
-config/version="0.0.1-prototype"
+config/description="читать /home/mokosim/lore/the_fighter.odt"
+config/version="0.0.2-prototype"
+config/quit_on_go_back_request=false
 run/main_scene="uid://cy17sdwuohms1"
-config/features=PackedStringArray("4.8", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus", "GL Compatibility")
 boot_splash/bg_color=Color(0.8606565, 0.6513894, 0.059161328, 1)
 boot_splash/image="uid://tdbwvs8xxf0o"
-boot_splash/minimum_display_time=2000
+boot_splash/minimum_display_time=1500
 
 [audio]
 
@@ -27,8 +28,10 @@ buses/default_bus_layout="uid://bjvdfyrnw51q5"
 
 PauseMenu="*uid://i1qmcmpmoo1a"
 SkillsPanel="*res://scene/ui/skills_panel.tscn"
-SceneManager="*res://script/core/scene_manager.gd"
 MCPRuntimeServer="*res://addons/godot_mcp_toolkit/runtime/mcp_runtime_server.gd"
+SceneManager="*res://script/core/scene_manager.gd"
+DeathScreen="*res://scene/ui/death_screen.tscn"
+SettingsPanel="*res://scene/ui/settings.tscn"
 
 [debug]
 
@@ -43,7 +46,9 @@ settings/addon_root_folder="res://addons/debug_draw_3d"
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/size/mode=3
+window/handheld/orientation=0
 window/hdr/request_hdr_output=true
+window/hdr/request_hdr_output.mobile=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 display_server/driver.linuxbsd="wayland"
@@ -350,6 +355,10 @@ skills={
 )]
 }
 
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
 [layer_names]
 
 3d_physics/layer_1="player"
@@ -376,4 +385,5 @@ plugins={}
 
 [rendering]
 
+renderer/rendering_method.mobile="gl_compatibility"
 rendering_device/driver.windows="d3d12"

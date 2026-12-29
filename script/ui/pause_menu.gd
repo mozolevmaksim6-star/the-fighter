@@ -39,7 +39,9 @@ func _ready() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("cancel") and can_pause:
+	if SettingsPanel.visible:
+		return
+	if event.is_action_pressed("cancel") and can_pause and not DeathScreen.visible:
 		set_paused(not visible)
 		get_viewport().set_input_as_handled()
 		return
@@ -54,6 +56,24 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event is InputEventKey and event.pressed and not event.echo \
 			and event.physical_keycode == KEY_L:
 		_toggle_lang()
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
+		_android_back()
+
+
+func _android_back() -> void:
+	if SettingsPanel.visible:
+		SettingsPanel.close()
+	elif SkillsPanel.visible:
+		SkillsPanel.close()
+	elif DeathScreen.visible:
+		return
+	elif can_pause:
+		set_paused(not visible)
+	else:
+		get_tree().quit(0)
 
 
 func set_paused(paused: bool) -> void:
@@ -99,7 +119,7 @@ func _activate(i: int) -> void:
 		1:
 			SceneManager.reload_level()
 		2:
-			_show_toast(UiLocale.s()["soon"])
+			SettingsPanel.open()
 		3:
 			get_tree().quit(0)
 

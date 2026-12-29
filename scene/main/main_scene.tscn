@@ -15,13 +15,13 @@
 panorama = ExtResource("1_x5n27")
 energy_multiplier = 0.85
 
-[sub_resource type="Sky" id="Sky_d5x1h"]
+[sub_resource type="Sky" id="Sky_kvo7d"]
 sky_material = SubResource("PanoramaSkyMaterial_pl51d")
 
 [sub_resource type="Environment" id="Environment_2c62f"]
 background_mode = 2
 background_energy_multiplier = 1.35
-sky = SubResource("Sky_d5x1h")
+sky = SubResource("Sky_kvo7d")
 sky_rotation = Vector3(6.2831855, 0, 0)
 ambient_light_source = 3
 ambient_light_energy = 0.0
@@ -1100,7 +1100,7 @@ transform = Transform3D(-0.99999434, 0, 0.003370668, 0, 1, 0, -0.003370668, 0, -
 transform = Transform3D(0.92688584, 0, 0.3753434, 0, 1, 0, -0.3753434, 0, 0.92688584, 0.12710679, 0.94315565, 3.8528533)
 
 [node name="main hero" parent="." unique_id=1374767940 instance=ExtResource("5_hrphr")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.9356834, -3.5038261)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -7.894882, 7.280987, -3.5038261)
 
 [node name="spawn_point" parent="." unique_id=1497841542 instance=ExtResource("8_pi0uh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.754874, 1.8217474, 6.056374)
@@ -1163,7 +1163,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.157043, 0.45257568, -0.813
 shape = SubResource("ConcavePolygonShape3D_hrphr")
 
 [node name="Stairs" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=1456037949]
-transform = Transform3D(1, 0, 0, 0, 0.43245742, 0, 0, 0, 1, -8, 0.42938745, -2)
+transform = Transform3D(1, 0, 0, 0, 0.43245742, 0, 0, 0, 1, -8, 5.912746, -2)
 layers = 0
 mesh = SubResource("ArrayMesh_86xya")
 metadata/_xogot_modeler_collision = {

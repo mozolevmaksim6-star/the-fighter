@@ -43,6 +43,8 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
+	if SettingsPanel.visible:
+		return
 	if event.is_action_pressed("up") or event.is_action_pressed("ui_up"):
 		_move(-1)
 	elif event.is_action_pressed("down") or event.is_action_pressed("ui_down"):
@@ -91,7 +93,7 @@ func _activate(i: int) -> void:
 		3:
 			get_tree().quit(0)
 		2:
-			_show_toast(UiLocale.s()["soon"])
+			SettingsPanel.open()
 
 
 func _show_toast(msg: String) -> void:

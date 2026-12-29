@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cx1sespnw5joi" path="res://scene/characters/arms_rig.tscn" id="1_1h6uc"]
 [ext_resource type="Script" uid="uid://ccqq44d5ip6f7" path="res://script/characters/main_hero.gd" id="1_ypxnd"]
+[ext_resource type="PackedScene" uid="uid://cah464jjv05my" path="res://scene/ui/player_hud.tscn" id="3_hud"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_gq6w5"]
 
@@ -37,3 +38,5 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
 text = "alt - вкл бой(удерживать)
 лкм\\пкм - джебы"
+
+[node name="PlayerHud" parent="." unique_id=1292889096 instance=ExtResource("3_hud")]

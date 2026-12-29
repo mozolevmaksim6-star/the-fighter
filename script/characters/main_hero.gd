@@ -6,9 +6,15 @@ const RUN_SPEED := 6.0
 const JUMP_VELOCITY : float = 5
 @export_range(0,100,1) var default_health : int = 100
 
-@export var mouse_sensitivity: float = 0.002
+const BASE_SENSITIVITY := 0.002
+@export var mouse_sensitivity: float = BASE_SENSITIVITY
 @export var min_pitch: float = -PI / 2.5
 @export var max_pitch: float = PI / 2.5
+
+@export var safe_fall_height := 3.0
+@export var fall_damage_per_meter := 20.0
+
+var _fall_peak_y := 0.0
 
 @onready var head: Node3D = $Head
 @onready var camera: Camera3D = $Head/Camera3D
@@ -17,6 +23,8 @@ const JUMP_VELOCITY : float = 5
 
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	mouse_sensitivity *= GameSettings.mouse_sensitivity
+	_fall_peak_y = global_position.y
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
@@ -31,7 +39,8 @@ func _unhandled_input(event: InputEvent) -> void:
 			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _physics_process(delta: float) -> void:
-	
+
+	var was_on_floor := is_on_floor()
 	var input_dir := Input.get_vector("left", "right", "up", "down")
 	var is_running := Input.is_action_pressed("run")
 	var current_speed = RUN_SPEED if is_running else SPEED
@@ -54,11 +63,20 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
+	if is_on_floor():
+		if not was_on_floor:
+			var fallen := _fall_peak_y - global_position.y
+			if fallen > safe_fall_height:
+				default_health -= int((fallen - safe_fall_height) * fall_damage_per_meter)
+		_fall_peak_y = global_position.y
+	else:
+		_fall_peak_y = maxf(_fall_peak_y, global_position.y)
+
 func _process(delta: float) -> void:
 	if default_health <= 0:
 		die_splash()
 
 func die_splash():
 	print("you die")
-	SceneManager.reload_level(func() -> bool: return default_health <= 0)
+	DeathScreen.open()
 	
