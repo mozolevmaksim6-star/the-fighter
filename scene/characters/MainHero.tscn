@@ -16,6 +16,7 @@ script = ExtResource("1_ypxnd")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1954734951]
 transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+visible = false
 mesh = SubResource("CapsuleMesh_gq6w5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1781968915]

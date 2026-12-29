@@ -1,16 +1,21 @@
 extends Control
 
+const _SILVER := preload("res://assets/Silver.ttf")
+
 @export var can_pause := false
 
 var selected := 0
 
 var _box_sel := StyleBoxFlat.new()
 var _box_empty := StyleBoxEmpty.new()
+var _save_toast: Label
+var _save_toast_layer: CanvasLayer
 
 @onready var _layer: CanvasLayer = $menu_buttons
 @onready var _buttons: Array[Button] = [
-	$menu_buttons/Panel/Items/Return, $menu_buttons/Panel/Items/Replay,
-	$menu_buttons/Panel/Items/Settings, $menu_buttons/Panel/Items/Quit
+	$menu_buttons/Panel/Items/Return, $menu_buttons/Panel/Items/Save,
+	$menu_buttons/Panel/Items/Replay, $menu_buttons/Panel/Items/Settings,
+	$menu_buttons/Panel/Items/Quit
 ]
 @onready var _title: Label = $menu_buttons/Panel/Title
 @onready var _hint: Label = $menu_buttons/Panel/Hint
@@ -36,10 +41,17 @@ func _ready() -> void:
 
 	_apply_lang()
 	set_paused(false)
+	_build_save_toast()
 
 
 func _unhandled_input(event: InputEvent) -> void:
 	if SettingsPanel.visible:
+		return
+	if event is InputEventKey and event.pressed and not event.echo \
+			and event.physical_keycode == KEY_F5 and can_pause and not DeathScreen.visible:
+		SaveGame.save_current()
+		_flash_saved()
+		get_viewport().set_input_as_handled()
 		return
 	if event.is_action_pressed("cancel") and can_pause and not DeathScreen.visible:
 		set_paused(not visible)
@@ -117,10 +129,13 @@ func _activate(i: int) -> void:
 		0:
 			set_paused(false)
 		1:
-			SceneManager.reload_level()
+			SaveGame.save_current()
+			_flash_saved()
 		2:
-			SettingsPanel.open()
+			SceneManager.reload_level()
 		3:
+			SettingsPanel.open()
+		4:
 			get_tree().quit(0)
 
 
@@ -128,6 +143,31 @@ func _show_toast(msg: String) -> void:
 	_toast.text = msg
 	_toast.visible = true
 	get_tree().create_timer(1.2).timeout.connect(func() -> void: _toast.visible = false)
+
+
+func _build_save_toast() -> void:
+	_save_toast_layer = CanvasLayer.new()
+	_save_toast_layer.layer = 20
+	_save_toast_layer.process_mode = Node.PROCESS_MODE_ALWAYS
+	add_child(_save_toast_layer)
+	_save_toast = Label.new()
+	_save_toast.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_save_toast.add_theme_font_override("font", _SILVER)
+	_save_toast.add_theme_font_size_override("font_size", 48)
+	_save_toast.add_theme_color_override("font_color", Color("ffc21a"))
+	_save_toast.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
+	_save_toast.offset_left = -200.0
+	_save_toast.offset_right = 200.0
+	_save_toast.offset_top = -140.0
+	_save_toast.offset_bottom = -92.0
+	_save_toast.visible = false
+	_save_toast_layer.add_child(_save_toast)
+
+
+func _flash_saved() -> void:
+	_save_toast.text = UiLocale.s()["saved"]
+	_save_toast.visible = true
+	get_tree().create_timer(1.2).timeout.connect(func() -> void: _save_toast.visible = false)
 
 
 func _toggle_lang() -> void:

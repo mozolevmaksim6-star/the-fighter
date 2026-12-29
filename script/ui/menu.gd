@@ -40,6 +40,13 @@ func _ready() -> void:
 
 	_apply_lang()
 	_select(0)
+	_update_continue()
+
+
+func _update_continue() -> void:
+	var has := SaveGame.has_save()
+	_buttons[1].disabled = not has
+	_note.visible = not has
 
 
 func _input(event: InputEvent) -> void:
@@ -88,12 +95,16 @@ func _activate(i: int) -> void:
 		return
 	match i:
 		0:
+			SaveGame.clear()
 			PauseMenu.can_pause = true
 			SceneManager.go_to_level("main")
-		3:
-			get_tree().quit(0)
+		1:
+			PauseMenu.can_pause = true
+			SceneManager.resume_save()
 		2:
 			SettingsPanel.open()
+		3:
+			get_tree().quit(0)
 
 
 func _show_toast(msg: String) -> void:

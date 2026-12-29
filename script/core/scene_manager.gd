@@ -36,6 +36,7 @@ var _target_path := ""
 var _busy := false
 var _finishing := false
 var _elapsed := 0.0
+var _resuming := false
 
 
 func _ready() -> void:
@@ -69,6 +70,15 @@ func reload_level(condition := Callable()) -> void:
 	if current == null or current.scene_file_path.is_empty():
 		return
 	change_scene(current.scene_file_path, condition)
+
+
+## Загружает уровень из сохранения и восстанавливает состояние игрока.
+func resume_save() -> void:
+	var d := SaveGame.load_data()
+	if d.is_empty() or not ResourceLoader.exists(d["level"]):
+		return
+	_resuming = true
+	change_scene(d["level"])
 
 
 ## Следит за условием каждый кадр; когда оно истинно — переходит на target
@@ -154,6 +164,13 @@ func _finish() -> void:
 	await get_tree().process_frame
 	await get_tree().process_frame
 	get_tree().paused = false
+	var player := get_tree().get_first_node_in_group("player")
+	if player:
+		if _resuming:
+			SaveGame.apply_to_player(player)
+			_resuming = false
+		else:
+			SaveGame.save_current()
 	await _splash.hide_screen()
 	_busy = false
 	_finishing = false

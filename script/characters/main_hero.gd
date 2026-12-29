@@ -3,7 +3,10 @@ class_name Player
 
 const SPEED := 4.0
 const RUN_SPEED := 6.0
-const JUMP_VELOCITY : float = 5
+const JUMP_VELOCITY : float = 5.5
+# На земле move_and_slide теряет часть скорости о пол, в воздухе — нет.
+# Чтобы частые прыжки не ускоряли героя, в воздухе скорость ниже наземной.
+const AIR_CONTROL := 0.85
 @export_range(0,100,1) var default_health : int = 100
 
 const BASE_SENSITIVITY := 0.002
@@ -52,10 +55,11 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 
 	var direction := (head.global_transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-	
+
+	var target_speed: float = current_speed if is_on_floor() else current_speed * AIR_CONTROL
 	if direction:
-		velocity.x = direction.x * current_speed
-		velocity.z = direction.z * current_speed
+		velocity.x = direction.x * target_speed
+		velocity.z = direction.z * target_speed
 	else:
 		var decel = current_speed if is_running else SPEED
 		velocity.x = move_toward(velocity.x, 0, decel)

@@ -5,23 +5,30 @@ const ROW_LANG := 0
 const ROW_MOUSE := 1
 const ROW_MASTER := 2
 const ROW_MUSIC := 3
-const ROW_BACK := 4
+const ROW_EXPORT := 4
+const ROW_IMPORT := 5
+const ROW_DELETE := 6
+const ROW_BACK := 7
 
 var selected := 0
+var _delete_armed := false
 
 var _box_sel := StyleBoxFlat.new()
 var _box_empty := StyleBoxEmpty.new()
 
 @onready var _buttons: Array[Button] = [
 	$Panel/Items/Language, $Panel/Items/Mouse, $Panel/Items/Master,
-	$Panel/Items/Music, $Panel/Items/Back
+	$Panel/Items/Music, $Panel/Items/Export, $Panel/Items/Import,
+	$Panel/Items/Delete, $Panel/Items/Back
 ]
 @onready var _values: Array[Label] = [
 	$Panel/Items/Language/Value, $Panel/Items/Mouse/Value,
 	$Panel/Items/Master/Value, $Panel/Items/Music/Value
 ]
+@onready var _delete_value: Label = $Panel/Items/Delete/Value
 @onready var _title: Label = $Panel/Title
 @onready var _hint: Label = $Panel/Hint
+@onready var _toast: Label = $Panel/Toast
 
 
 func _ready() -> void:
@@ -45,6 +52,7 @@ func _ready() -> void:
 func open() -> void:
 	visible = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	_delete_armed = false
 	_apply_lang()
 	_select(0)
 
@@ -87,6 +95,9 @@ func _move(step: int) -> void:
 
 func _select(i: int) -> void:
 	selected = i
+	if i != ROW_DELETE:
+		_delete_armed = false
+		_delete_value.text = ""
 	for n in _buttons.size():
 		var on := n == i
 		var box: StyleBox = _box_sel if on else _box_empty
@@ -108,10 +119,65 @@ func _activate(i: int) -> void:
 	match i:
 		ROW_LANG:
 			_toggle_lang()
+		ROW_EXPORT:
+			_do_export()
+		ROW_IMPORT:
+			_do_import()
+		ROW_DELETE:
+			_do_delete()
 		ROW_BACK:
 			close()
 		_:
 			_change(1)
+
+
+func _do_export() -> void:
+	match SaveGame.export_save():
+		"ok":
+			_show_toast(UiLocale.s()["exported"])
+		"no_save":
+			_show_toast(UiLocale.s()["no_save"])
+		_:
+			_show_toast(UiLocale.s()["save_error"])
+
+
+func _do_import() -> void:
+	match SaveGame.import_save():
+		"ok":
+			_show_toast(UiLocale.s()["imported"])
+			_refresh_menu()
+		"no_file":
+			_show_toast(UiLocale.s()["no_file"])
+		"invalid":
+			_show_toast(UiLocale.s()["invalid_file"])
+		_:
+			_show_toast(UiLocale.s()["save_error"])
+
+
+func _do_delete() -> void:
+	if not SaveGame.has_save():
+		_show_toast(UiLocale.s()["no_save"])
+		return
+	if not _delete_armed:
+		_delete_armed = true
+		_delete_value.text = UiLocale.s()["delete_confirm"]
+		return
+	_delete_armed = false
+	_delete_value.text = ""
+	SaveGame.clear()
+	_show_toast(UiLocale.s()["deleted"])
+	_refresh_menu()
+
+
+func _refresh_menu() -> void:
+	if _in_menu():
+		get_tree().current_scene._update_continue()
+
+
+func _show_toast(msg: String) -> void:
+	_toast.text = msg
+	_toast.visible = true
+	get_tree().create_timer(1.6).timeout.connect(func() -> void: _toast.visible = false)
 
 
 func _change(dir: int) -> void:
