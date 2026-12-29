@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bae06bo6psufv"]
+
+[ext_resource type="PackedScene" uid="uid://8phaot364m6a" path="res://scene/characters/MainHero.tscn" id="1_rlk0n"]
+[ext_resource type="Texture2D" uid="uid://dn7v6a6igron" path="res://assets/assets/PSX_Sky_Sampler/Equirect_1024x512/Summer_Cumulus.png" id="2_o4q3g"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_o4q3g"]
+data = PackedVector3Array(-8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383, -8.527466, -0.27355957, -10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, -0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, -8.527466, 0.27355957, 10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, -0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, 8.527466, 0.27355957, -10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383)
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_i3x3s"]
+panorama = ExtResource("2_o4q3g")
+energy_multiplier = 0.85
+
+[sub_resource type="Sky" id="Sky_d5x1h"]
+sky_material = SubResource("PanoramaSkyMaterial_i3x3s")
+
+[sub_resource type="Environment" id="Environment_6ds8i"]
+background_mode = 2
+background_energy_multiplier = 1.35
+sky = SubResource("Sky_d5x1h")
+sky_rotation = Vector3(6.2831855, 0, 0)
+ambient_light_source = 3
+ambient_light_energy = 0.0
+reflected_light_source = 2
+ssao_enabled = true
+ssao_intensity = 5.0
+ssil_enabled = true
+fog_sky_affect = 0.11
+
+[node name="first_level_prologue" type="Node3D" unique_id=597869897]
+
+[node name="Player" parent="." unique_id=1374767940 instance=ExtResource("1_rlk0n")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1.8161392, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=335056744]
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1250366493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2788086, 0)
+shape = SubResource("ConcavePolygonShape3D_o4q3g")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D" unique_id=987725312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2788086, 0)
+size = Vector3(17.054932, 0.54711914, 20.634766)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1937758447]
+environment = SubResource("Environment_6ds8i")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=307836171]
+transform = Transform3D(1, 0, 0, 0, 0.0659439, 0.9978234, 0, -0.9978234, 0.0659439, 0, 53.951202, 0)
+light_energy = 1.554
+light_bake_mode = 0
+shadow_enabled = true

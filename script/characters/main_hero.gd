@@ -60,5 +60,5 @@ func _process(delta: float) -> void:
 
 func die_splash():
 	print("you die")
-	get_tree().reload_current_scene()
+	SceneManager.reload_level(func() -> bool: return default_health <= 0)
 	

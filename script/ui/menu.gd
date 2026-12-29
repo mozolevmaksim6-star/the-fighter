@@ -87,7 +87,7 @@ func _activate(i: int) -> void:
 	match i:
 		0:
 			PauseMenu.can_pause = true
-			get_tree().change_scene_to_file("res://scene/main/main_scene.tscn")
+			SceneManager.go_to_level("main")
 		3:
 			get_tree().quit(0)
 		2:

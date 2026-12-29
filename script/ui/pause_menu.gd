@@ -97,8 +97,7 @@ func _activate(i: int) -> void:
 		0:
 			set_paused(false)
 		1:
-			get_tree().reload_current_scene()
-			set_paused(false)
+			SceneManager.reload_level()
 		2:
 			_show_toast(UiLocale.s()["soon"])
 		3:

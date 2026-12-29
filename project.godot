@@ -27,6 +27,7 @@ buses/default_bus_layout="uid://bjvdfyrnw51q5"
 
 PauseMenu="*uid://i1qmcmpmoo1a"
 SkillsPanel="*res://scene/ui/skills_panel.tscn"
+SceneManager="*res://script/core/scene_manager.gd"
 MCPRuntimeServer="*res://addons/godot_mcp_toolkit/runtime/mcp_runtime_server.gd"
 
 [debug]

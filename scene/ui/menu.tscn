@@ -2,20 +2,10 @@
 
 [ext_resource type="Script" uid="uid://rvhj3f5ht3my" path="res://script/ui/menu.gd" id="1_ny6dg"]
 [ext_resource type="FontFile" uid="uid://in8631jiwwt7" path="res://assets/Silver.ttf" id="2_silver"]
-[ext_resource type="Texture2D" path="res://branding/menu_bg.png" id="3_bg"]
-[ext_resource type="Texture2D" path="res://branding/menu_fig.png" id="4_fig"]
-[ext_resource type="Shader" path="res://assets/shaders/menu_crt.gdshader" id="5_crt"]
+[ext_resource type="Texture2D" uid="uid://lvn1ah46dw40" path="res://branding/menu_bg.png" id="3_bg"]
+[ext_resource type="Texture2D" uid="uid://dykt0wofmbteu" path="res://branding/menu_fig.png" id="4_fig"]
+[ext_resource type="Shader" uid="uid://bd6ftvex1fdox" path="res://assets/shaders/menu_crt.gdshader" id="5_crt"]
 [ext_resource type="AudioStream" uid="uid://b035e1qos1irf" path="res://audio/QUEENJAZZ, FUCK YOU/01 DONT KILL ME.mp3" id="6_wwfty"]
-
-[sub_resource type="Gradient" id="Gradient_rule"]
-colors = PackedColorArray(1, 0.760784, 0.101961, 1, 1, 0.760784, 0.101961, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_rule"]
-gradient = SubResource("Gradient_rule")
-width = 840
-height = 6
-fill_from = Vector2(0, 0)
-fill_to = Vector2(1, 0)
 
 [sub_resource type="FontVariation" id="FontVariation_title"]
 base_font = ExtResource("2_silver")
@@ -25,12 +15,20 @@ spacing_glyph = 36
 base_font = ExtResource("2_silver")
 spacing_glyph = 3
 
+[sub_resource type="Gradient" id="Gradient_rule"]
+colors = PackedColorArray(1, 0.760784, 0.101961, 1, 1, 0.760784, 0.101961, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rule"]
+gradient = SubResource("Gradient_rule")
+width = 840
+height = 6
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lang"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_crt"]
 shader = ExtResource("5_crt")
 
-[node name="Menu" type="Control"]
+[node name="Menu" type="Control" unique_id=389298530]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -40,7 +38,8 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ny6dg")
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=2123394574]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,9 +50,8 @@ mouse_filter = 2
 texture = ExtResource("3_bg")
 expand_mode = 1
 stretch_mode = 6
-texture_filter = 1
 
-[node name="Title" type="Label" parent="."]
+[node name="Title" type="Label" parent="." unique_id=906350161]
 layout_mode = 0
 offset_left = 120.0
 offset_top = 90.0
@@ -61,13 +59,12 @@ offset_right = 1800.0
 offset_bottom = 330.0
 theme_override_colors/font_color = Color(1, 0.760784, 0.101961, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset = Vector2(9, 9)
 theme_override_constants/shadow_outline_size = 6
 theme_override_fonts/font = SubResource("FontVariation_title")
 theme_override_font_sizes/font_size = 240
 text = "БОЕЦ"
 
-[node name="Tagline" type="Label" parent="."]
+[node name="Tagline" type="Label" parent="." unique_id=1379499586]
 layout_mode = 0
 offset_left = 126.0
 offset_top = 336.0
@@ -78,7 +75,7 @@ theme_override_fonts/font = SubResource("FontVariation_tagline")
 theme_override_font_sizes/font_size = 48
 text = "ГОРОД ПОГАС. ДЕЛО НЕ ЗАКРЫТО."
 
-[node name="Rule" type="TextureRect" parent="."]
+[node name="Rule" type="TextureRect" parent="." unique_id=46400252]
 layout_mode = 0
 offset_left = 126.0
 offset_top = 390.0
@@ -87,9 +84,8 @@ offset_bottom = 396.0
 mouse_filter = 2
 texture = SubResource("GradientTexture2D_rule")
 expand_mode = 1
-stretch_mode = 0
 
-[node name="Items" type="VBoxContainer" parent="."]
+[node name="Items" type="VBoxContainer" parent="." unique_id=1294599669]
 layout_mode = 0
 offset_left = 120.0
 offset_top = 432.0
@@ -97,17 +93,17 @@ offset_right = 960.0
 offset_bottom = 822.0
 theme_override_constants/separation = 0
 
-[node name="NewGame" type="Button" parent="Items"]
+[node name="NewGame" type="Button" parent="Items" unique_id=1847586409]
 custom_minimum_size = Vector2(840, 78)
 layout_mode = 2
 focus_mode = 0
-alignment = 0
 theme_override_colors/font_color = Color(0.603922, 0.639216, 0.698039, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 96
 text = "НОВАЯ ИГРА"
+alignment = 0
 
-[node name="Marker" type="Label" parent="Items/NewGame"]
+[node name="Marker" type="Label" parent="Items/NewGame" unique_id=1842309274]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -117,24 +113,23 @@ offset_top = -24.0
 offset_right = 60.0
 offset_bottom = 24.0
 grow_vertical = 2
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0392157, 0.0392157, 0.0627451, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "▶"
 
-[node name="Continue" type="Button" parent="Items"]
+[node name="Continue" type="Button" parent="Items" unique_id=1979072089]
 custom_minimum_size = Vector2(840, 78)
 layout_mode = 2
 focus_mode = 0
-alignment = 0
-disabled = true
 theme_override_colors/font_disabled_color = Color(0.290196, 0.317647, 0.388235, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 96
+disabled = true
 text = "ПРОДОЛЖИТЬ"
+alignment = 0
 
-[node name="Marker" type="Label" parent="Items/Continue"]
+[node name="Marker" type="Label" parent="Items/Continue" unique_id=838614879]
 visible = false
 layout_mode = 1
 anchors_preset = 4
@@ -145,13 +140,12 @@ offset_top = -24.0
 offset_right = 60.0
 offset_bottom = 24.0
 grow_vertical = 2
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0392157, 0.0392157, 0.0627451, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "▶"
 
-[node name="Note" type="Label" parent="Items/Continue"]
+[node name="Note" type="Label" parent="Items/Continue" unique_id=691216067]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
@@ -164,24 +158,23 @@ offset_right = -24.0
 offset_bottom = 24.0
 grow_horizontal = 0
 grow_vertical = 2
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.227451, 0.254902, 0.321569, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "НЕТ СОХРАНЕНИЯ"
 horizontal_alignment = 2
 
-[node name="Options" type="Button" parent="Items"]
+[node name="Options" type="Button" parent="Items" unique_id=12041389]
 custom_minimum_size = Vector2(840, 78)
 layout_mode = 2
 focus_mode = 0
-alignment = 0
 theme_override_colors/font_color = Color(0.603922, 0.639216, 0.698039, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 96
 text = "НАСТРОЙКИ"
+alignment = 0
 
-[node name="Marker" type="Label" parent="Items/Options"]
+[node name="Marker" type="Label" parent="Items/Options" unique_id=394455221]
 visible = false
 layout_mode = 1
 anchors_preset = 4
@@ -192,23 +185,22 @@ offset_top = -24.0
 offset_right = 60.0
 offset_bottom = 24.0
 grow_vertical = 2
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0392157, 0.0392157, 0.0627451, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "▶"
 
-[node name="Quit" type="Button" parent="Items"]
+[node name="Quit" type="Button" parent="Items" unique_id=1990904922]
 custom_minimum_size = Vector2(840, 78)
 layout_mode = 2
 focus_mode = 0
-alignment = 0
 theme_override_colors/font_color = Color(0.603922, 0.639216, 0.698039, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 96
 text = "ВЫХОД"
+alignment = 0
 
-[node name="Marker" type="Label" parent="Items/Quit"]
+[node name="Marker" type="Label" parent="Items/Quit" unique_id=614060737]
 visible = false
 layout_mode = 1
 anchors_preset = 4
@@ -219,13 +211,12 @@ offset_top = -24.0
 offset_right = 60.0
 offset_bottom = 24.0
 grow_vertical = 2
-mouse_filter = 2
 theme_override_colors/font_color = Color(0.0392157, 0.0392157, 0.0627451, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "▶"
 
-[node name="Toast" type="Label" parent="."]
+[node name="Toast" type="Label" parent="." unique_id=1072921550]
 visible = false
 layout_mode = 1
 anchors_preset = 7
@@ -245,7 +236,7 @@ theme_override_font_sizes/font_size = 48
 text = "СКОРО"
 horizontal_alignment = 1
 
-[node name="LangButton" type="Button" parent="."]
+[node name="LangButton" type="Button" parent="." unique_id=1000711227]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -256,19 +247,19 @@ offset_right = -36.0
 offset_bottom = 78.0
 grow_horizontal = 0
 focus_mode = 0
-alignment = 2
 theme_override_colors/font_color = Color(0.333333, 0.376471, 0.478431, 1)
-theme_override_colors/font_hover_color = Color(0.541176, 0.576471, 0.65098, 1)
 theme_override_colors/font_pressed_color = Color(0.541176, 0.576471, 0.65098, 1)
+theme_override_colors/font_hover_color = Color(0.541176, 0.576471, 0.65098, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 theme_override_styles/normal = SubResource("StyleBoxEmpty_lang")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_lang")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_lang")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_lang")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_lang")
 text = "ENGLISH"
+alignment = 2
 
-[node name="BottomBar" type="ColorRect" parent="."]
+[node name="BottomBar" type="ColorRect" parent="." unique_id=2126788523]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -280,7 +271,7 @@ grow_vertical = 0
 mouse_filter = 2
 color = Color(0.0156863, 0.0235294, 0.0470588, 0.88)
 
-[node name="BarLine" type="ColorRect" parent="."]
+[node name="BarLine" type="ColorRect" parent="." unique_id=717723721]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -293,7 +284,7 @@ grow_vertical = 0
 mouse_filter = 2
 color = Color(0.101961, 0.129412, 0.188235, 1)
 
-[node name="Hint" type="Label" parent="."]
+[node name="Hint" type="Label" parent="." unique_id=210194102]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -308,7 +299,7 @@ theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "W/S ВЫБОР   ПРОБЕЛ ПРИНЯТЬ   ESC НАЗАД"
 
-[node name="Credit" type="HBoxContainer" parent="."]
+[node name="Credit" type="HBoxContainer" parent="." unique_id=172778772]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -324,23 +315,23 @@ grow_vertical = 0
 theme_override_constants/separation = 18
 alignment = 2
 
-[node name="Fig" type="TextureRect" parent="Credit"]
+[node name="Fig" type="TextureRect" parent="Credit" unique_id=340730453]
+texture_filter = 1
 custom_minimum_size = Vector2(32, 42)
 layout_mode = 2
 mouse_filter = 2
 texture = ExtResource("4_fig")
 expand_mode = 1
 stretch_mode = 5
-texture_filter = 1
 
-[node name="CreditLabel" type="Label" parent="Credit"]
+[node name="CreditLabel" type="Label" parent="Credit" unique_id=62051044]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.541176, 0.576471, 0.65098, 1)
 theme_override_fonts/font = ExtResource("2_silver")
 theme_override_font_sizes/font_size = 48
 text = "IO SHIFT · v0.0.1 ПРОТОТИП"
 
-[node name="CRT" type="ColorRect" parent="."]
+[node name="CRT" type="ColorRect" parent="." unique_id=73205137]
 material = SubResource("ShaderMaterial_crt")
 layout_mode = 1
 anchors_preset = 15
@@ -350,7 +341,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1348373925]
 stream = ExtResource("6_wwfty")
 volume_db = -7.488
 autoplay = true
