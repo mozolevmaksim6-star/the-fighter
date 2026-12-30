@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c0l18q85rw340"]
+
+[ext_resource type="PackedScene" uid="uid://l6g0pi3j2g34" path="res://assets/3D Retro Plumbing & Wiring/Pipe Valve.blend" id="1_rwtlo"]
+[ext_resource type="Texture2D" uid="uid://cyhuxkisivuay" path="res://assets/3D Retro Plumbing & Wiring/Pipe-Texture.png" id="2_j613t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ap3q2"]
+albedo_texture = ExtResource("2_j613t")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arqr4"]
+albedo_texture = ExtResource("2_j613t")
+
+[node name="Pipe Valve" unique_id=103555664 instance=ExtResource("1_rwtlo")]
+
+[node name="Valve Handle" parent="Valve" parent_id_path=PackedInt32Array(2138609127) index="0" unique_id=225718860]
+material_override = SubResource("StandardMaterial3D_ap3q2")
+
+[node name="Valve Pipe" parent="Valve" parent_id_path=PackedInt32Array(2138609127) index="1" unique_id=8444148]
+material_override = SubResource("StandardMaterial3D_arqr4")

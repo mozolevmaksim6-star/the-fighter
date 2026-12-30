@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fighter — иконка (HTML-генератор)</title>
+<style>
+  :root {
+    --bg: #0c101c; --panel: #141a2b; --line: #26304a;
+    --text: #d9dce3; --muted: #93a0b8; --amber: #ffc23d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 56px; }
+  h1 { color: var(--amber); font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .board {
+    display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;
+    border: 1px solid var(--line); border-radius: 12px;
+    background: var(--panel); padding: 22px;
+  }
+  .main canvas { image-rendering: pixelated; border-radius: 8px; display: block; }
+  .sizes { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+  .size { text-align: center; color: var(--muted); font-size: .8rem; }
+  .size canvas { image-rendering: pixelated; display: block; margin: 0 auto 6px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  button {
+    background: var(--amber); color: #1a1206; border: 0; border-radius: 8px;
+    padding: 9px 16px; font: 600 .92rem inherit; cursor: pointer;
+  }
+  button.ghost { background: transparent; color: var(--amber); border: 1px solid var(--amber); }
+  button:hover { filter: brightness(1.1); }
+  footer { color: var(--muted); font-size: .88rem; margin-top: 22px; }
+  code { background: #0a0e18; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; color: #ffd76a; }
+  body.raw { background: #000; }
+  body.raw .wrap, body.raw footer { display: none; }
+  body.raw #raw { display: block; }
+  #raw { display: none; position: fixed; left: 0; top: 0; image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>The Fighter — иконка игры</h1>
+  <p class="sub">Концепт «столкновение перчаток» (выбор владельца, 2026-12-30): красная и янтарная
+  перчатки встречаются в центре, искра удара, лучи на тёплом фоне. Детализированная версия:
+  сетка 128×128, апскейл ×4 nearest; шнуровка, швы, блики, осколки искры, двойная ударная волна.</p>
+  <div class="board">
+    <div class="main"><canvas id="view" width="512" height="512"></canvas></div>
+    <div class="sizes">
+      <div class="size"><canvas id="p128" width="128" height="128"></canvas>128</div>
+      <div class="size"><canvas id="p64" width="64" height="64"></canvas>64</div>
+      <div class="size"><canvas id="p32" width="32" height="32"></canvas>32</div>
+      <div class="size"><canvas id="p16" width="16" height="16"></canvas>16</div>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="png">Скачать PNG 512×512</button>
+    <button id="svg" class="ghost">Скачать SVG</button>
+  </div>
+  <footer>
+    Источник иконки — эта страница (сетка считается в JS при загрузке). PNG для игры:
+    <code>branding/icon.png</code>, применяется как <code>application/config/icon</code>.
+    Режим <code>?raw=1</code> рисует только иконку 512×512 в угол окна — для headless-скриншота.
+  </footer>
+</div>
+<canvas id="raw" width="512" height="512"></canvas>
+<script>
+"use strict";
+const N = 128;
+const RAY_A = [242, 176, 44], RAY_B = [214, 142, 26], RAY_HI = [255, 214, 90];
+const CORNER = [58, 26, 20], CORNER_ALT = [64, 30, 22], CORNER_MORTAR = [40, 18, 14];
+const CORE_BG = [255, 236, 170];
+const OUTLINE = [38, 22, 15];
+const RED = [192, 57, 43], RED_HI = [235, 120, 90], RED_CUFF = [142, 43, 34], RED_SH = [150, 40, 32];
+const AMB = [255, 208, 84], AMB_HI = [255, 236, 160], AMB_CUFF = [226, 158, 36], AMB_SH = [226, 166, 40];
+const SPARK = [255, 246, 208], SPARK2 = [255, 214, 90];
+const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+const C = [64, 64];
+
+const lerp = (a, b, t) => a.map((v, i) => Math.floor(v + (b[i] - v) * t));
+const dither = (x, y, t) => BAYER[y % 4][x % 4] / 16 < t;
+const inEllipse = (x, y, cx, cy, rx, ry) =>
+  ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1;
+
+function background(x, y) {
+  const dx = x - C[0], dy = y - C[1];
+  const r = Math.hypot(dx, dy);
+  const ang = Math.atan2(dy, dx) + Math.PI;
+  const wedge = Math.floor(ang / (Math.PI * 2 / 24));
+  let c = wedge % 2 === 0 ? RAY_A : RAY_B;
+  c = lerp(c, RAY_HI, Math.max(0, 1 - r / 64) * 0.35);
+  if (r < 20) c = lerp(CORE_BG, c, r / 20);
+  if (r > 52) {
+    const t = Math.min(1, (r - 52) / 24);
+    if (dither(x, y, t)) {
+      const row = Math.floor(y / 8), off = row % 2 === 0 ? 0 : 8;
+      c = (y % 8 === 7 || (x + off) % 16 === 15) ? CORNER_MORTAR
+        : ((row + Math.floor((x + off) / 16)) % 3 ? CORNER : CORNER_ALT);
+    }
+  }
+  if (r >= 26 && r <= 28 && dither(x, y, 0.5)) c = SPARK;
+  if (r >= 34 && r <= 35 && dither(x, y, 0.25)) c = SPARK2;
+  return c;
+}
+
+function gloveMask(side, x, y) {
+  const cx = side === "L" ? 40 : 88;
+  const tx = side === "L" ? 28 : 100;
+  if (inEllipse(x, y, cx, 64, 20, 18)) return true;
+  if (Math.hypot(x - tx, y - 78) <= 8) return true;
+  const cuffX = side === "L" ? x >= 12 && x <= 23 : x >= 105 && x <= 116;
+  if (cuffX && y >= 54 && y <= 74) return true;
+  return false;
+}
+const inGlove = (x, y) => gloveMask("L", x, y) || gloveMask("R", x, y);
+const gloveEdge = (x, y) =>
+  !inGlove(x + 1, y) || !inGlove(x - 1, y) || !inGlove(x, y + 1) || !inGlove(x, y - 1);
+const inMitt = (side, x, y) => inEllipse(x, y, side === "L" ? 40 : 88, 64, 20, 18);
+const inThumb = (side, x, y) => Math.hypot(x - (side === "L" ? 28 : 100), y - 78) <= 8;
+const inCuff = (side, x, y) =>
+  (side === "L" ? x >= 12 && x <= 23 : x >= 105 && x <= 116) && y >= 54 && y <= 74;
+
+function buildGrid() {
+  const g = [];
+  for (let y = 0; y < N; y++) {
+    g[y] = [];
+    for (let x = 0; x < N; x++) g[y][x] = background(x, y);
+  }
+  // скоростные штрихи с разрывом посередине
+  for (const [y, len] of [[48, 10], [64, 14], [80, 10]]) {
+    const mid = 4 + Math.floor(len / 2);
+    for (let x = 4; x <= 4 + len; x++) if (x !== mid) g[y][x] = SPARK2;
+    for (let x = 124 - len; x <= 124; x++) if (x !== 124 - Math.floor(len / 2)) g[y][x] = SPARK2;
+  }
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    if (!inGlove(x, y)) continue;
+    if (gloveEdge(x, y)) { g[y][x] = OUTLINE; continue; }
+    const side = gloveMask("L", x, y) ? "L" : "R";
+    const base = side === "L" ? RED : AMB;
+    const sh = side === "L" ? RED_SH : AMB_SH;
+    const hi = side === "L" ? RED_HI : AMB_HI;
+    if (inCuff(side, x, y)) {
+      // шнуровка: светлые рёбра через тёмный промежуток
+      const lace = [58, 64, 70].includes(y) && x % 2 === 0;
+      g[y][x] = lace ? hi : (side === "L" ? RED_CUFF : AMB_CUFF);
+      continue;
+    }
+    let c = base;
+    if (inMitt(side, x, y)) {
+      if (y > 76 && dither(x, y, 0.8)) c = sh;
+      else if (y > 70 && dither(x, y, 0.5)) c = sh;
+      const cx = side === "L" ? 40 : 88;
+      const front = side === "L" ? x > cx + 10 : x < cx - 10;
+      const n = ((x - cx) / 20) ** 2 + ((y - 64) / 18) ** 2;
+      if (front && n >= 0.64 && n <= 0.81 && dither(x, y, 0.6)) c = sh;
+    }
+    // шов большого пальца
+    const td = Math.hypot(x - (side === "L" ? 28 : 100), y - 78);
+    if (td >= 7 && td <= 8 && inMitt(side, x, y)) c = sh;
+    g[y][x] = c;
+  }
+  // блики сверху-снаружи
+  for (let y = 52; y <= 55; y++) for (let x = 32; x <= 35; x++)
+    if (inMitt("L", x, y) && !gloveEdge(x, y)) g[y][x] = RED_HI;
+  for (let y = 52; y <= 55; y++) for (let x = 92; x <= 95; x++)
+    if (inMitt("R", x, y) && !gloveEdge(x, y)) g[y][x] = AMB_HI;
+  // искра: ядро, восемь лучей, осколки
+  for (let y = 58; y <= 70; y++) for (let x = 58; x <= 70; x++) {
+    const d = Math.hypot(x - 64, y - 64);
+    if (d <= 6) g[y][x] = SPARK;
+    else if (d <= 8 && dither(x, y, 0.6)) g[y][x] = SPARK2;
+  }
+  for (let i = 8; i <= 15; i++) {
+    g[64 - i][64] = SPARK; g[64 + i][64] = SPARK;
+    g[64][64 - i] = SPARK; g[64][64 + i] = SPARK;
+    if (i <= 12) { g[64 - i][63] = SPARK; g[64 + i][65] = SPARK; g[63][64 - i] = SPARK; g[65][64 + i] = SPARK; }
+  }
+  for (let i = 8; i <= 12; i++) {
+    g[64 - i][64 - i] = SPARK2; g[64 - i][64 + i] = SPARK2;
+    g[64 + i][64 - i] = SPARK2; g[64 + i][64 + i] = SPARK2;
+  }
+  for (const [x, y] of [[44, 40], [84, 40], [40, 88], [88, 88], [64, 36], [64, 92], [36, 64], [92, 64]])
+    g[y][x] = SPARK2;
+  for (const [x, y] of [[48, 44], [80, 44], [48, 84], [80, 84]]) {
+    g[y][x] = SPARK;
+    g[y - 1][x] = SPARK2; g[y + 1][x] = SPARK2; g[y][x - 1] = SPARK2; g[y][x + 1] = SPARK2;
+  }
+  return g;
+}
+
+const grid = buildGrid();
+const src = document.createElement("canvas");
+src.width = N; src.height = N;
+const sctx = src.getContext("2d");
+const img = sctx.createImageData(N, N);
+for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+  const [r, g, b] = grid[y][x], o = (y * N + x) * 4;
+  img.data[o] = r; img.data[o + 1] = g; img.data[o + 2] = b; img.data[o + 3] = 255;
+}
+sctx.putImageData(img, 0, 0);
+
+function blit(id, size) {
+  const c = document.getElementById(id), ctx = c.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+  ctx.clearRect(0, 0, size, size);
+  ctx.drawImage(src, 0, 0, size, size);
+}
+blit("view", 512); blit("p128", 128); blit("p64", 64); blit("p32", 32); blit("p16", 16);
+blit("raw", 512);
+if (location.search.includes("raw")) document.body.classList.add("raw");
+
+document.getElementById("png").onclick = () => {
+  const c = document.createElement("canvas");
+  c.width = 512; c.height = 512;
+  const ctx = c.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(src, 0, 0, 512, 512);
+  const a = document.createElement("a");
+  a.download = "the-fighter-icon-512.png";
+  a.href = c.toDataURL("image/png");
+  a.click();
+};
+document.getElementById("svg").onclick = () => {
+  let rects = "";
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const [r, g, b] = grid[y][x];
+    rects += `<rect x="${x}" y="${y}" width="1" height="1" fill="rgb(${r},${g},${b})"/>`;
+  }
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" shape-rendering="crispEdges">${rects}</svg>`;
+  const a = document.createElement("a");
+  a.download = "the-fighter-icon.svg";
+  a.href = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+  a.click();
+};
+</script>
+</body>
+</html>

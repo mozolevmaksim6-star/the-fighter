@@ -1,22 +1,23 @@
 [gd_scene format=3 uid="uid://bae06bo6psufv"]
 
 [ext_resource type="PackedScene" uid="uid://8phaot364m6a" path="res://scene/characters/MainHero.tscn" id="1_rlk0n"]
-[ext_resource type="Texture2D" uid="uid://b7p630q5h3r0" path="res://assets/assets/PSX_Sky_Sampler/Equirect_1024x512/Full_Moon_Night.png" id="2_o4q3g"]
+[ext_resource type="PackedScene" uid="uid://nvpb0ug52erm" path="res://scene/characters/Enemy.tscn" id="3_i3x3s"]
+[ext_resource type="PackedScene" uid="uid://b0cbm8ns7un14" path="res://scene/props/grass.tscn" id="4_0smvk"]
+[ext_resource type="PackedScene" uid="uid://c0l18q85rw340" path="res://scene/props/pipe_valve.tscn" id="4_6ds8i"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_o4q3g"]
 data = PackedVector3Array(-8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383, -8.527466, -0.27355957, -10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, -0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, -8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, -8.527466, 0.27355957, 10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, -0.27355957, 10.317383, -8.527466, -0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, -0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, -0.27355957, -10.317383, 8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, -8.527466, 0.27355957, -10.317383, 8.527466, 0.27355957, -10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, 10.317383, 8.527466, 0.27355957, -10.317383, 8.527466, -0.27355957, -10.317383)
 
-[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_i3x3s"]
-panorama = ExtResource("2_o4q3g")
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_o4q3g"]
 energy_multiplier = 0.7
 
-[sub_resource type="Sky" id="Sky_d5x1h"]
-sky_material = SubResource("PanoramaSkyMaterial_i3x3s")
+[sub_resource type="Sky" id="Sky_kvo7d"]
+sky_material = SubResource("PanoramaSkyMaterial_o4q3g")
 
-[sub_resource type="Environment" id="Environment_6ds8i"]
+[sub_resource type="Environment" id="Environment_i3x3s"]
 background_mode = 2
 background_energy_multiplier = 0.9
-sky = SubResource("Sky_d5x1h")
+sky = SubResource("Sky_kvo7d")
 sky_rotation = Vector3(6.2831855, 0, 0)
 ambient_light_source = 3
 ambient_light_energy = 0.4
@@ -32,7 +33,7 @@ fog_sky_affect = 0.4
 [node name="first_level_prologue" type="Node3D" unique_id=597869897]
 
 [node name="Player" parent="." unique_id=1374767940 instance=ExtResource("1_rlk0n")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1.8161392, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0476604, 1.040918)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=335056744]
 
@@ -41,16 +42,23 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2788086, 0)
 shape = SubResource("ConcavePolygonShape3D_o4q3g")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D" unique_id=987725312]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2788086, 0)
-size = Vector3(17.054932, 0.54711914, 20.634766)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2788086, -3.3273926)
+size = Vector3(44.69629, 0.54711914, 133.13696)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1937758447]
-environment = SubResource("Environment_6ds8i")
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=385321541]
+environment = SubResource("Environment_i3x3s")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=307836171]
-transform = Transform3D(1, 0, 0, 0, 0.0659439, 0.9978234, 0, -0.9978234, 0.0659439, 0, 53.951202, 0)
-light_color = Color(0.65, 0.75, 1, 1)
-light_energy = 0.85
-light_bake_mode = 0
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=592201826]
+transform = Transform3D(1, 0, 0, 0, 0.05613553, 0.99842316, 0, -0.99842316, 0.05613553, 0.14407206, 15.517834, 0)
+light_energy = 1.25
+light_angular_distance = 10.0
 shadow_enabled = true
-shadow_opacity = 0.6
+shadow_blur = 1.5
+
+[node name="enemy_base" parent="." unique_id=77913655 instance=ExtResource("3_i3x3s")]
+
+[node name="Pipe Valve" parent="." unique_id=103555664 instance=ExtResource("4_6ds8i")]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 1.6017632, -1.120161)
+
+[node name="Grass" parent="." unique_id=485952985 instance=ExtResource("4_0smvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7131009, 10.512838)

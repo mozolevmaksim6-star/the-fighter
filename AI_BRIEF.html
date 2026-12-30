@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fighter — брифинг для ИИ</title>
+<style>
+  :root {
+    --bg: #0c101c;
+    --panel: #141a2b;
+    --panel2: #0a0e18;
+    --line: #26304a;
+    --text: #d9dce3;
+    --muted: #93a0b8;
+    --amber: #ffc23d;
+    --amber-dim: #d98e1f;
+    --red: #c0392b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 24px 20px 64px; }
+  header.hero {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: linear-gradient(160deg, #1a2136 0%, #141a2b 60%, #10141f 100%);
+    padding: 28px 26px;
+    margin-bottom: 22px;
+  }
+  h1 { margin: 0 0 6px; font-size: 1.7rem; color: var(--amber); letter-spacing: .02em; }
+  .sub { color: var(--muted); margin: 0 0 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    border: 1px solid var(--line);
+    background: var(--panel2);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: .82rem;
+  }
+  .chip b { color: var(--amber); font-weight: 600; }
+  nav.toc {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin: 0 0 26px;
+  }
+  nav.toc a {
+    color: var(--text); text-decoration: none;
+    border: 1px solid var(--line); border-radius: 8px;
+    background: var(--panel);
+    padding: 6px 12px; font-size: .88rem;
+  }
+  nav.toc a:hover { border-color: var(--amber-dim); color: var(--amber); }
+  section {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+    padding: 22px 24px;
+    margin-bottom: 20px;
+  }
+  h2 { margin: 0 0 12px; font-size: 1.25rem; color: var(--amber); }
+  h2 .num { color: var(--amber-dim); margin-right: 8px; }
+  h3 { margin: 20px 0 8px; font-size: 1.02rem; color: var(--text); }
+  p { margin: 10px 0; }
+  ul, ol { margin: 10px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  li::marker { color: var(--amber-dim); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 1px 6px;
+    color: #ffd76a;
+    word-break: break-word;
+  }
+  pre {
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+    overflow-x: auto;
+  }
+  pre code { border: 0; background: none; padding: 0; color: var(--text); }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 420px; }
+  th, td { border: 1px solid var(--line); padding: 7px 12px; text-align: left; }
+  th { background: var(--panel2); color: var(--amber); font-weight: 600; }
+  tr:nth-child(even) td { background: #10162a; }
+  .warn {
+    border-left: 4px solid var(--amber);
+    background: #1a1a10;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    margin: 12px 0;
+  }
+  .warn b { color: var(--amber); }
+  .stop {
+    border-left: 4px solid var(--red);
+    background: #1c1214;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    margin: 12px 0;
+  }
+  strong { color: #f0f2f6; }
+  a { color: var(--amber); }
+  footer { color: var(--muted); font-size: .9rem; margin-top: 26px; }
+  @media (max-width: 640px) {
+    .wrap { padding: 14px 12px 48px; }
+    section { padding: 16px 14px; }
+    header.hero { padding: 20px 16px; }
+    h1 { font-size: 1.35rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>Брифинг для ИИ-ассистента: проект The Fighter</h1>
+  <p class="sub">Самодостаточное введение в проект. Прочитай целиком перед любой работой.</p>
+  <div class="chips">
+    <span class="chip">студия <b>IO Shift</b></span>
+    <span class="chip">Godot <b>4.8</b> / GDScript</span>
+    <span class="chip">версия <b>0.0.2-prototype</b></span>
+    <span class="chip">репозиторий <b>~/erw</b> (main)</span>
+    <span class="chip">обновлено <b>2026-12-30</b></span>
+  </div>
+  <p>Владелец проекта — мокосим (mokosim), основатель инди-студии <strong>IO Shift</strong>.
+  Общается по-русски, формулирует задачи коротко и уточняет детали поэтапно. Программный жаргон
+  объясняй простыми словами. Ответы и текст в игре — на русском.</p>
+</header>
+
+<nav class="toc">
+  <a href="#s1">1. Проект</a>
+  <a href="#s2">2. Управление</a>
+  <a href="#s3">3. Архитектура</a>
+  <a href="#s4">4. Сделано</a>
+  <a href="#s5">5. Не сделано</a>
+  <a href="#s6">6. Конвенции</a>
+  <a href="#s7">7. Инструменты</a>
+  <a href="#s8">8. Правила</a>
+  <a href="#s9">9. Быстрый старт</a>
+  <a href="#s10">10. Экосистема</a>
+</nav>
+
+<section id="s1">
+  <h2><span class="num">1</span>Что это за проект</h2>
+  <p><strong>The Fighter</strong> — первая игра студии IO Shift. Прототип на <strong>Godot 4.8</strong>
+  (GDScript), версия <code>0.0.2-prototype</code>. Репозиторий: <code>~/erw</code> (ветка
+  <code>main</code>). Стиль — <strong>PSX-нуар</strong>: низкополигональная графика, пиксельные
+  текстуры, вершинный снаппинг, аффинное текстурирование, дизеринг, ночная детективная атмосфера.</p>
+  <p><strong>Замысел:</strong> файтинг с прогрессией четырёх навыков — <strong>выносливость, сила,
+  скорость, техника</strong>.<br>
+  <strong>Сюжет:</strong> главный герой — бывший боксёр, ныне частный детектив. Находит труп рядом
+  с местом, где водилась банда; банда ушла, он звонит в полицию, но во всём городе пропадает
+  электричество — ГГ начинает собственное расследование. Тон — нуар, ночь, блэкаут.</p>
+  <p>Игра делается для PC (основная платформа) и планируется на Android. Личный проект владельца и
+  его брата. Использование ИИ разрешено под supervision (см. <code>CONTRIBUTERS.md</code>).</p>
+</section>
+
+<section id="s2">
+  <h2><span class="num">2</span>Управление (input map в project.godot)</h2>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Действие</th><th>Клавиша</th></tr>
+    <tr><td>Движение</td><td>WASD (<code>up/down/left/right</code>)</td></tr>
+    <tr><td>Бег</td><td>Shift (<code>run</code>)</td></tr>
+    <tr><td>Прыжок</td><td>Space (<code>accept</code>)</td></tr>
+    <tr><td>Защита (удерживать)</td><td>Alt (<code>guard</code>)</td></tr>
+    <tr><td>Джеб левой / правой</td><td>ЛКМ / ПКМ (<code>attack_left</code> / <code>attack_right</code>)</td></tr>
+    <tr><td>Толчок</td><td>Q (<code>attack_push</code>)</td></tr>
+    <tr><td>Взаимодействие</td><td>E (<code>action</code>)</td></tr>
+    <tr><td>Отмена / пауза</td><td>Esc (<code>cancel</code>)</td></tr>
+    <tr><td>Экран навыков</td><td>Tab (<code>skills</code>)</td></tr>
+    <tr><td>Быстрое сохранение</td><td>F5 (обрабатывается в pause_menu.gd)</td></tr>
+    <tr><td>Смена языка</td><td>L</td></tr>
+  </table>
+  </div>
+  <p><code>toggle_combat</code> и <code>attack_grab</code> объявлены, но без привязок. Бой: удерживаешь
+  Alt (guard) и бьёшь ЛКМ/ПКМ — джебы. Урон врагам проходит через Area3D на кистях рук.</p>
+</section>
+
+<section id="s3">
+  <h2><span class="num">3</span>Архитектура и ключевые файлы</h2>
+
+  <h3>Автолоады (project.godot [autoload])</h3>
+  <ul>
+    <li><code>PauseMenu</code> → <code>scene/ui/pause_menu.tscn</code> — пауза, пункты: ПРОДОЛЖИТЬ /
+      СОХРАНИТЬ / ЗАНОВО / НАСТРОЙКИ / ВЫХОД. API: <code>can_pause</code>, <code>set_paused(bool)</code>.
+      Обрабатывает кнопку «Назад» на Android (<code>_android_back</code>) и F5.</li>
+    <li><code>SkillsPanel</code> → <code>scene/ui/skills_panel.tscn</code> — экран навыков по Tab.
+      <strong>Пока заглушка: все 4 навыка уровня 1, прогрессии нет.</strong></li>
+    <li><code>SceneManager</code> → <code>script/core/scene_manager.gd</code> — переходы между сценами
+      с загрузочной заставкой. Уровни: <code>main</code> → <code>scene/main/main_scene.tscn</code>,
+      <code>prologue</code> → <code>scene/main/first_level_prologue.tscn</code>. Методы:
+      <code>go_to_level(id)</code>, <code>go_to_menu()</code>, <code>reload_level()</code>,
+      <code>change_scene(path)</code>, <code>resume_save()</code>. Делает <strong>автосейв</strong>
+      при загрузке уровня (если в сцене есть игрок).</li>
+    <li><code>DeathScreen</code> → <code>scene/ui/death_screen.tscn</code> — экран смерти: ЗАНОВО / В МЕНЮ.</li>
+    <li><code>SettingsPanel</code> → <code>scene/ui/settings.tscn</code> — настройки: язык,
+      чувствительность мыши, громкость.</li>
+    <li><code>MCPRuntimeServer</code> → аддон <code>godot_mcp_toolkit</code> (runtime-мост для ИИ).
+      <strong>Сам отключается в любом экспорте</strong> — в сборку не попадает.</li>
+  </ul>
+
+  <h3>Статические классы (class_name, НЕ автолоады — вызываются по имени)</h3>
+  <ul>
+    <li><code>GameSettings</code> (<code>script/core/game_settings.gd</code>) — настройки, <code>user://settings.cfg</code>.</li>
+    <li><code>UiLocale</code> (<code>script/ui/ui_locale.gd</code>) — локализация RU/EN, словарь
+      <code>STRINGS</code>, <code>user://ui.cfg</code>. Весь текст UI берётся через <code>UiLocale.s()</code>.</li>
+    <li><code>SaveGame</code> (<code>script/core/save_game.gd</code>) — сохранения, <code>user://save.cfg</code>.</li>
+    <li><code>Player</code> (<code>script/characters/main_hero.gd</code>) — контроллер ГГ.</li>
+    <li><code>Enemy</code> (<code>script/characters/enemy.gd</code>) — враг.</li>
+  </ul>
+
+  <h3>Персонажи и бой</h3>
+  <ul>
+    <li><code>scene/characters/MainHero.tscn</code> — ГГ (CharacterBody3D, группа <strong>player</strong>),
+      внутри <code>Head/Camera3D</code> и <code>arms_rig</code> (руки от первого лица). Скрипт
+      <code>main_hero.gd</code>: скорость 4 / бег 6 / прыжок 5, <code>AIR_CONTROL = 0.85</code>
+      (чтобы частые прыжки не ускоряли — на земле move_and_slide теряет скорость о пол, в воздухе
+      нет), здоровье <code>default_health = 100</code>, урон от падения.</li>
+    <li><code>scene/characters/arms_rig.tscn</code> + <code>arms_rig.gd</code> — руки, AnimationTree
+      (guard/jab_L/jab_R), Area3D <code>left_arm</code>/<code>right_arm</code> на кистях →
+      <code>attack()</code> → <code>enemy.get_damage()</code>. У меша <code>ArmsMesh</code>
+      <code>cast_shadow = 0</code> (руки не отбрасывают тень).</li>
+    <li><code>Enemy</code> — CharacterBody3D (группа <code>enemy</code>), NavigationAgent3D преследует
+      игрока, <code>get_damage()</code>, <code>die()</code>. Спавнится через <code>spawn_point.gd</code>
+      → сигнал <code>create_enemy</code> → <code>main_logic.gd</code>.</li>
+  </ul>
+
+  <h3>UI-сцены (scene/ui/)</h3>
+  <p>menu, pause_menu, settings, skills_panel, death_screen, player_hud, loading_screen.
+  Главное меню: НОВАЯ ИГРА / ПРОДОЛЖИТЬ / НАСТРОЙКИ / ВЫХОД. «ПРОДОЛЖИТЬ» включается только при
+  наличии сохранения. Фон меню — <code>branding/menu_bg.png</code> (ночная нуар-улица, 640×360, ×3).
+  «НАВЫКИ» в главном меню НЕТ (убраны по просьбе владельца): экран навыков открывается по Tab
+  в любом уровне, включая будущие (SkillsPanel — автолоад). Пауза — панель с янтарной рамкой
+  поверх затемнённого мира.</p>
+
+  <h3>Брендинг (branding/)</h3>
+  <ul>
+    <li><code>menu_bg.png</code> / <code>menu_fig.png</code> / <code>menu_reference.png</code> — фон меню и референсы.</li>
+    <li><code>ioshift.png</code> — логотип студии, boot splash (фон заставки янтарный).</li>
+    <li><code>icon.png</code> — <strong>иконка игры</strong> (<code>application/config/icon</code>,
+      применено 2026-12-30): пиксель-сетка 128×128, апскейл ×4 nearest до 512×512. Концепт
+      (выбор владельца после переделок): <strong>«столкновение перчаток»</strong> — красная
+      и янтарная перчатки встречаются в центре, искра удара с осколками, двойная ударная волна,
+      лучи на тёплом фоне, кирпич в виньетке; детализация: шнуровка манжет, швы, блики
+      и дизеринг-тени. Палитра тёплая и светлая («не мрачно»).</li>
+    <li><code>icon.html</code> — <strong>HTML-генератор иконки (источник)</strong>: сетка считается
+      в JS при загрузке, превью 16/32/64/128/512, кнопки экспорта PNG/SVG; режим <code>?raw=1</code>
+      рисует только иконку 512×512 в угол окна. Перегенерация PNG для игры: headless Firefox
+      <code>--headless --no-remote --profile &lt;временный-профиль&gt; --screenshot &lt;png&gt;
+      --window-size=512,512 "file:///home/mokosim/erw/branding/icon.html?raw=1"</code>, затем
+      <code>editor_refresh</code> с <code>file_paths=["res://branding/icon.png"]</code>.</li>
+  </ul>
+
+  <h3>Шейдеры (assets/shaders/)</h3>
+  <ul>
+    <li><code>psx.gdshader</code> — PSX-стиль поверхностей: вершинный снаппинг к сетке ~320×240,
+      аффинное текстурирование, 5-битная квантизация цвета + дизеринг Bayer 4×4, nearest-фильтрация.</li>
+    <li><code>menu_crt.gdshader</code> — CRT-эффект поверх UI (скан-линии, виньетка).</li>
+    <li>Остальные (water, sand, wall, ocean и т.д.) — из ассет-паков, могут не использоваться.</li>
+  </ul>
+</section>
+
+<section id="s4">
+  <h2><span class="num">4</span>Что УЖЕ сделано (текущее состояние)</h2>
+  <ul>
+    <li><strong>UI полностью на русском</strong>, шрифт <strong>Silver</strong>
+      (<code>assets/Silver.ttf</code>, пиксельный, нативная сетка 16px, размеры кратны 16,
+      синтетический bold НЕ использовать). Локализация RU/EN через <code>UiLocale</code>,
+      переключатель — кнопка в углу и клавиша L.</li>
+    <li><strong>Меню, пауза, настройки, навыки, экран смерти, HUD здоровья</strong> — работают,
+      навигация W/S + Space, Esc. Пауза останавливает мир (<code>get_tree().paused</code>).</li>
+    <li><strong>Окружение — ночной нуар</strong> в обоих уровнях: небо <code>Full_Moon_Night.png</code>,
+      холодный лунный свет (energy 0.85, цвет 0.65/0.75/1), ambient 0.4,
+      <code>shadow_opacity = 0.6</code> (тени не чёрные), лёгкий depth-туман, SSAO intensity 1.0,
+      SSIL. Рендерер PC — <strong>Forward Plus</strong>.</li>
+    <li><strong>Сохранения (один слот):</strong> <code>SaveGame</code>, <code>user://save.cfg</code>
+      {level, pos, health}. Автосейв при загрузке уровня; вручную — пункт «СОХРАНИТЬ» в паузе и
+      <strong>F5</strong>; «ПРОДОЛЖИТЬ» грузит уровень и восстанавливает позицию/здоровье;
+      «НОВАЯ ИГРА» сбрасывает сейв. <strong>Навыки пока НЕ сохраняются</strong> (прогрессии нет).</li>
+    <li><strong>Android — техническая база готова:</strong> рендерер <code>gl_compatibility</code>
+      через платформенный override <code>renderer/rendering_method.mobile</code> (PC остаётся
+      Forward Plus); ландшафтная ориентация; кнопка
+      «Назад» обрабатывается в PauseMenu; экспорт-пресет <code>com.ioshift.thefighter</code> →
+      <code>../EXPORT/the_fighter.apk</code>, только arm64-v8a. Шаблоны экспорта 4.8 установлены.
+      <strong>Сенсорного управления НЕТ, Android SDK НЕ установлен</strong> — APK пока не собрать.</li>
+    <li><strong>Иконка игры</strong> — <code>branding/icon.png</code> + HTML-генератор
+      <code>branding/icon.html</code>, <code>application/config/icon</code> применён (2026-12-30).</li>
+    <li>Мелочи: руки не отбрасывают тень; частые прыжки не дают ускорения.</li>
+  </ul>
+</section>
+
+<section id="s5">
+  <h2><span class="num">5</span>Что НЕ сделано / ближайшие задачи</h2>
+  <p>Это ориентиры, а не приказ — конкретную задачу ставит владелец. Не расширяй scope без запроса.</p>
+  <ol>
+    <li><strong>Система прогрессии навыков</strong> (ядро замысла, сейчас заглушка). Нужно: хранить
+      уровни 4 навыков, прокачку, влияние на бой/движение, отображение в
+      <code>skills_panel.gd</code> (сейчас хардкод «УР. 1»), сохранение в <code>SaveGame</code>.</li>
+    <li><strong>Сенсорное управление для Android</strong> — экранный джойстик + кнопки
+      ударов/бега/защиты/прыжка, показывать только на мобильных
+      (<code>OS.has_feature("mobile")</code> / touchscreen). Плюс установка Android SDK для сборки APK.</li>
+    <li><strong>Сюжет / квесты</strong> — детективная линия пока не реализована (нет квестовой системы).</li>
+    <li><strong>Пол-заглушка</strong> — в уровнях ярко-зелёная сетка <code>materials/grid.tres</code>,
+      выбивается из нуара. Заменить на тёмный грунт/асфальт.</li>
+    <li><strong>Углубление боя и ИИ врагов</strong> — сейчас враг просто преследует; нет атак врага,
+      блоков, уклонений.</li>
+    <li><code>script/core/eventBus.gd</code> — пустой шаблон шины событий
+      (<code>_ready</code>/<code>_process</code> с <code>pass</code>). <strong>НЕ зарегистрирован
+      в автолоадах</strong> — чтобы использовать, добавить в <code>[autoload]</code> или вызывать
+      как статический класс после доработки.</li>
+  </ol>
+</section>
+
+<section id="s6">
+  <h2><span class="num">6</span>Паттерны и конвенции (соблюдать)</h2>
+  <ul>
+    <li><strong>Сохранение настроек/сейвов</strong> — <code>ConfigFile</code> в <code>user://</code>,
+      статический класс с <code>load/save</code> (образец: <code>GameSettings</code>,
+      <code>SaveGame</code>). Не изобретай параллельный механизм.</li>
+    <li><strong>Весь текст UI</strong> — через <code>UiLocale.s()</code>, добавляй ключи в оба языка (ru/en).</li>
+    <li><strong>Сцены собираются в .tscn</strong>, скрипты вешаются на узлы. UI-кнопки — Button +
+      дочерний Label <code>Marker</code> (▶), навигация через
+      <code>_select</code>/<code>_move</code>/<code>_activate</code> (образец: pause_menu.gd, menu.gd).</li>
+    <li><strong>Игрок ищется по группе</strong> <code>get_tree().get_first_node_in_group("player")</code>.</li>
+    <li><strong>PSX-стиль</strong>: низкополигональные меши, nearest-текстуры без мипмапов,
+      шейдер <code>psx.gdshader</code>.</li>
+    <li><strong>Шрифт Silver</strong>: размеры кратны 16, без синтетического bold.</li>
+    <li><strong>Типизация строгая</strong>: в проекте предупреждения GDScript трактуются как ошибки.
+      Не используй <code>:=</code> для вывода типа из Variant — указывай тип явно
+      (<code>var x: float = ...</code>).</li>
+    <li><strong>Ассет-библиотеку НЕ трогать и НЕ удалять</strong>: в <code>assets/</code> лежат
+      неиспользуемые паки (4K PBR, HDRI, звуки) — владелец запретил их удаление. Работай только
+      с настройками импорта используемых ресурсов.</li>
+  </ul>
+</section>
+
+<section id="s7">
+  <h2><span class="num">7</span>Инструменты и проверка</h2>
+  <ul>
+    <li><strong>Godot 4.8.stable</strong>: <code>/usr/bin/godot</code> (Arch Linux). Запуск проекта:
+      <code>godot --path ~/erw</code>.</li>
+    <li><strong>MCP-мосты</strong> (настроены в <code>~/.qwen/settings.json</code>):
+      <ul>
+        <li><code>godot</code> — CLI-обёрка (запуск, вывод, операции со сценами).</li>
+        <li><code>godot-toolkit</code> — мост к живому редактору (обязателен cwd <code>~/erw</code>,
+          WebSocket 127.0.0.1:6550–6560, точный порт — в реестре / <code>ss -ltnp</code>).
+          <strong>Ловушка Godot 4.8:</strong> <code>scene_open</code> /
+          <code>editor_screenshot</code> / <code>editor_wait_for_idle</code> виснут на
+          <code>EditorFileSystem.is_scanning()</code>. Обход — <code>editor_refresh</code>
+          с file_paths; headless <code>--import</code> — только при закрытом редакторе.</li>
+      </ul>
+    </li>
+    <li><strong>Headless-проверка поведения</strong> (когда редактор закрыт или нужен детерминированный
+      тест): <code>timeout 90 /usr/bin/godot --headless --path ~/erw -s /tmp/test.gd</code>, где тест —
+      <code>extends SceneTree</code>:
+      <ul>
+        <li>в <code>_init()</code> сначала <code>await process_frame</code>, потом
+          <code>change_scene_to_file(...)</code>;</li>
+        <li>автолоады брать в рантайме: <code>root.get_node_or_null("/root/SceneManager")</code>
+          (на этапе компиляции имена автолоадов не видны);</li>
+        <li>ввод: <code>Input.parse_input_event(InputEventKey)</code> — заполняй <strong>и keycode,
+          и physical_keycode</strong> (проектные действия матчатся по physical, встроенные ui_* —
+          по keycode);</li>
+        <li><code>current_scene</code> — свойство SceneTree;</li>
+        <li>запускай через <code>timeout</code> (ошибка до <code>quit()</code> вешает процесс);</li>
+        <li><code>--check-only -s</code> даёт ЛОЖНЫЕ ошибки автолоадов — не считай их багом скрипта.</li>
+      </ul>
+    </li>
+    <li><strong>Скриншоты</strong>: <code>runtime_screenshot</code> снимает линейный HDR-буфер
+      (кадр тёмный) — это артефакт захвата, не баг вёрстки. Эталонный цвет — <code>grim</code>
+      (Wayland) или viewport редактора. Для программного захвата: запуск
+      <code>--windowed --resolution 1280x720 -s script.gd</code>,
+      <code>get_root().get_texture().get_image()</code>, затем конвертация linear→sRGB.</li>
+    <li><strong>Важно про открытый редактор</strong>: если редактор открыт, он хранит сцены в памяти
+      и при сохранении <strong>затирает внешние правки .tscn</strong>. После правок файлов снаружи
+      проси владельца перезагрузить сцены (Scene → Reload Saved Scene) или закрой редактор.
+      Правки .gd обычно переживают.</li>
+  </ul>
+
+  <div class="stop"><b>НЕ запускай headless (--import, -s) при ОТКРЫТОМ редакторе</b>
+  (инцидент 2026-12-30): headless-процесс поднимает свой MCP-сервер с тем же хешем проекта, его
+  <code>register()</code> перезаписывает общую запись реестра
+  <code>~/.local/share/godot-mcp-toolkit/entries/&lt;hash&gt;.json</code>, а <code>start()</code> —
+  файл токена <code>user://addons/godot_mcp_toolkit/project_instance_&lt;hash&gt;/mcp_token</code>;
+  при выходе <code>deregister()</code> удаляет запись. Мост теряет редактор, токен на диске
+  становится «мёртвым». При открытом редакторе новые/изменённые файлы подхватывай
+  <code>editor_refresh</code> с <code>file_paths</code> (O(1), не ждёт idle). Headless — только
+  когда редактор закрыт.</div>
+
+  <div class="warn"><b>Починка реестра, если мост DISCONNECTED при живом редакторе:</b> запись
+  реестра общая на проект; её затирает и гонка при перезапуске редактора (старый процесс при выходе
+  удаляет запись, которую успел написать новый). Восстанови <code>entries/&lt;hash&gt;.json</code>
+  и <code>projects.json</code> по схеме
+  <code>addons/godot_mcp_toolkit/registry/store/registry_entry_file.gd</code>: <code>_key</code> —
+  канонический путь проекта, <code>port</code> — из <code>ss -ltnp</code> (диапазон 6550–6560),
+  <code>pid</code>/<code>started_at</code> — процесса редактора, <code>token_path</code> —
+  абсолютный путь токена, <code>lsp_port</code> — из <code>ss</code> или null. После свежего
+  перезапуска редактора токен на диске живой — достаточно записи. Если токен перезаписывал
+  headless — живой токен пишет только сам редактор: кнопка <b>MCP Toolkit dock → Regenerate
+  Token</b> или перезапуск редактора. Перезапись токена агентом — credential-действие,
+  блокируется политикой; не обходи.</div>
+
+  <ul>
+    <li><strong>execute_code (godot-toolkit)</strong>: <code>scope_path</code> резолвится только
+      в дереве редактируемой сцены, не в дереве редактора. Узлы редактора бери цепочкой:
+      <code>get_node('/root').find_child('MCPServer', true, false)</code> (канал <code>editor</code>).</li>
+    <li><strong>Ошибки импорта FBX-паков</strong> «Can't open file …png» / «Image index … couldn't
+      be loaded» (retro car, Characters_psx, деревья) — врождённый дефект паков (текстур нет внутри),
+      не регрессия проекта. Не «чини» их правкой ссылок.</li>
+    <li><strong>Blender</strong> <code>/usr/bin/blender</code> на 2026-12-25 не запускался
+      (частичное обновление Arch, boost 1.93). FBX импортируется через ufbx при
+      <code>filesystem/import/blender/enabled=false</code> — Blender не нужен.</li>
+  </ul>
+</section>
+
+<section id="s8">
+  <h2><span class="num">8</span>Правила и ограничения</h2>
+  <ul>
+    <li><strong>Не удаляй ассеты</strong> и не чисти кэш импорта как «оптимизацию» — запрещено владельцем.</li>
+    <li><strong>git reset --hard блокируется защитой</strong>, пока владелец сам явно не упомянет
+      отбрасывание локальных изменений в своём сообщении. Подтверждение через вопрос блок НЕ снимает.
+      Не обходи другими инструментами. Перед сбросом — сохрани патч незакоммиченных правок.</li>
+    <li><strong>Не коммить и не отправь в origin без запроса.</strong> Коммиты — только по явной просьбе.</li>
+    <li><code>CONTRIBUTERS.md</code>: обсуждай всё с владельцем и объясняй решения; каждый коммит/ветку
+      — на ревью; не работай над одним файлом одновременно с другими; бери 1–2 сегмента игры;
+      ИИ — под supervision.</li>
+    <li>Сохраняй существующую работу: чужие/неожиданные правки не трогай, не revert'ь без спроса.</li>
+    <li>Объясняй жаргон простыми словами с примерами из проекта.</li>
+  </ul>
+</section>
+
+<section id="s9">
+  <h2><span class="num">9</span>Быстрый старт для новой задачи</h2>
+  <ol>
+    <li>Прочитай этот файл и <code>project.godot</code> (автолоады, input map, настройки).</li>
+    <li>Посмотри релевантные скрипты/сцены из раздела 3.</li>
+    <li>Уточни у владельца детали, если задача неоднозначна (он любит поэтапные уточнения).</li>
+    <li>Делай правки, соблюдая паттерны (раздел 6) и ограничения (раздел 8).</li>
+    <li>Проверяй headless-прогоном (раздел 7) и/или кадром; для UI — снимай паузу/меню.</li>
+    <li>Сообщи результат кратко по-русски: что changed, что проверено, что осталось.
+      Не коммить без просьбы.</li>
+  </ol>
+</section>
+
+<section id="s10">
+  <h2><span class="num">10</span>Экосистема студии вне репозитория (смежный контекст)</h2>
+  <p>Игра — часть студии IO Shift; вокруг неё есть инфраструктура на домашнем ПК владельца
+  (Arch, без root у агента). Ниже — know-how, чтобы не изобретать заново:</p>
+  <ul>
+    <li><strong>Сайт студии</strong> — <code>~/simple-site</code>: минимализм, жёлтый градиент,
+      форум/новости/страницы игр. Сервер и лаунчер — <strong>Java</strong>
+      (<code>Launcher.java</code>) + fish-скрипты (переписан с Node). Внешний доступ —
+      <strong>Cloudflare quick tunnel</strong> без домена: адрес меняется при перезапуске, пишется
+      в <code>data/tunnel-url.txt</code> (его читает бот и сайт); при 403 туннель пересоздаётся.
+      Постоянная публикация потребует домена и именованного туннеля.</li>
+    <li><strong>Telegram-бот</strong> <code>@IOShiftmoderBot</code> живёт в процессе сервера
+      (<code>bot.js</code>): вход <code>/login</code> логином сайта, права разработчика; новости
+      и модерация форума; <strong>публикация игр — только wizard <code>/newgame</code></strong>
+      (скриншоты/обложка фото боту, трейлер YouTube-embed). Токен в <code>bot-config.json</code>
+      (в .gitignore, не публиковать).</li>
+    <li><strong>Форум</strong>: статус «Разработчик» — белый список логинов
+      <code>developers.json</code> (владелец — <code>mokosim</code>).</li>
+    <li><strong>Бэкапы сайта — локальные</strong>; Google Drive отменён (403 от общего OAuth-клиента
+      rclone). Правило владельца: если сайт начнёт весить &gt;15 ГБ — чистка по согласованной политике.</li>
+    <li><strong>Проверка вёрстки сайта</strong>: единственный браузер — Firefox; headless-скриншоты
+      только <code>--headless --no-remote --profile &lt;временный-профиль&gt; --screenshot …</code>
+      (браузер владельца запущен, его процесс не трогать); анимации появления на тестовой странице
+      отключать.</li>
+    <li><strong>Девлог</strong>: монтаж в FilmCraft из OBS-записей владельца — отдельная задача,
+      не часть игры.</li>
+  </ul>
+  <p>Эти проекты живут вне <code>~/erw</code>; без запроса владельца в них не лезь.</p>
+</section>
+
+<footer>
+  Источник правды — <code>AI_BRIEF.md</code> рядом с этой страницей; при расхождении обновляй оба.
+  Обновлено 2026-12-30: брендинг/иконка, ловушки headless при открытом редакторе и починка реестра
+  моста, экосистема студии.<br>
+  Удачи. Береги нуар и не удаляй ассеты.
+</footer>
+
+</div>
+</body>
+</html>

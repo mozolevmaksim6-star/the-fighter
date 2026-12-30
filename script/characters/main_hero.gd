@@ -16,11 +16,14 @@ const BASE_SENSITIVITY := 0.002
 
 @export var safe_fall_height := 3.0
 @export var fall_damage_per_meter := 20.0
+# превью сенсорного джойстика в редакторе/на PC (в релизной сборке не работает)
+@export var touch_preview: bool = false
 
 var _fall_peak_y := 0.0
 
 @onready var head: Node3D = $Head
 @onready var camera: Camera3D = $Head/Camera3D
+@onready var joystick: VirtualJoystick = $VirtualJoystick
 
 
 
@@ -28,6 +31,10 @@ func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	mouse_sensitivity *= GameSettings.mouse_sensitivity
 	_fall_peak_y = global_position.y
+	# джойстик только в мобильных сборках: на Windows скрыт и не принимает ввод
+	var touch: bool = OS.has_feature("mobile") or (touch_preview and OS.is_debug_build())
+	joystick.visible = touch
+	joystick.set_process_input(touch)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:

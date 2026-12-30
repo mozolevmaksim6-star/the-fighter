@@ -1,0 +1,3066 @@
+{
+ "pack": "PSX Summer Camp",
+ "models": 177,
+ "triangles": 88142,
+ "categories": {
+  "Building Kit": [
+   {
+    "name": "KIT_Board_Gable_4m",
+    "file": "01_Building_Kit/KIT_Board_Gable_4m",
+    "triangles": 64,
+    "size_m": {
+     "width": 4.0,
+     "depth": 0.174,
+     "height": 1.12
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Board_Gable_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Gable_8m",
+    "file": "01_Building_Kit/KIT_Board_Gable_8m",
+    "triangles": 256,
+    "size_m": {
+     "width": 8.0,
+     "depth": 0.26,
+     "height": 2.24
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Board_Gable_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Post",
+    "file": "01_Building_Kit/KIT_Board_Post",
+    "triangles": 28,
+    "size_m": {
+     "width": 0.236,
+     "depth": 0.236,
+     "height": 2.802
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_A",
+    "file": "01_Building_Kit/KIT_Board_Wall_A",
+    "triangles": 164,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.174,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_A"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Door",
+    "file": "01_Building_Kit/KIT_Board_Wall_Door",
+    "triangles": 340,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.174,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Door"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Half",
+    "file": "01_Building_Kit/KIT_Board_Wall_Half",
+    "triangles": 164,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.174,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Opening_4m",
+    "file": "01_Building_Kit/KIT_Board_Wall_Opening_4m",
+    "triangles": 340,
+    "size_m": {
+     "width": 4.0,
+     "depth": 0.174,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Opening_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Torn",
+    "file": "01_Building_Kit/KIT_Board_Wall_Torn",
+    "triangles": 664,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.184,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Torn"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Weathered",
+    "file": "01_Building_Kit/KIT_Board_Wall_Weathered",
+    "triangles": 488,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.192,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Weathered"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Board_Wall_Window",
+    "file": "01_Building_Kit/KIT_Board_Wall_Window",
+    "triangles": 352,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.174,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Board_Wall_Window"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Door_Barn",
+    "file": "01_Building_Kit/KIT_Door_Barn",
+    "triangles": 632,
+    "size_m": {
+     "width": 2.16,
+     "depth": 0.325,
+     "height": 2.307
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Door_Barn"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Door_Barn_Leaf_Left",
+      "motion": "turns 98 degrees",
+      "open_deg": -98.0,
+      "axis": "Y"
+     },
+     {
+      "name": "KIT_Door_Barn_Leaf_Right",
+      "motion": "turns 98 degrees",
+      "open_deg": 98.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "KIT_Door_Double",
+    "file": "01_Building_Kit/KIT_Door_Double",
+    "triangles": 960,
+    "size_m": {
+     "width": 2.16,
+     "depth": 0.314,
+     "height": 2.307
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_GlassDirty",
+     "T_KIT_Door_Double"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Door_Double_Leaf_Left",
+      "motion": "turns 100 degrees",
+      "open_deg": -100.0,
+      "axis": "Y"
+     },
+     {
+      "name": "KIT_Door_Double_Leaf_Right",
+      "motion": "turns 100 degrees",
+      "open_deg": 100.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "KIT_Door_Nailed_Shut",
+    "file": "01_Building_Kit/KIT_Door_Nailed_Shut",
+    "triangles": 780,
+    "size_m": {
+     "width": 1.448,
+     "depth": 0.293,
+     "height": 2.307
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Door_Nailed_Shut"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Door_Plank",
+    "file": "01_Building_Kit/KIT_Door_Plank",
+    "triangles": 640,
+    "size_m": {
+     "width": 1.16,
+     "depth": 0.308,
+     "height": 2.307
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Door_Plank"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Door_Plank_Leaf",
+      "motion": "turns 100 degrees",
+      "open_deg": -100.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "KIT_Floor_Boards_A",
+    "file": "01_Building_Kit/KIT_Floor_Boards_A",
+    "triangles": 12,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 0.06
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Floor_Boards_A"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Floor_Boards_Broken",
+    "file": "01_Building_Kit/KIT_Floor_Boards_Broken",
+    "triangles": 280,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 0.209
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Floor_Boards_Broken"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Floor_Boards_Stained",
+    "file": "01_Building_Kit/KIT_Floor_Boards_Stained",
+    "triangles": 12,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 0.06
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Floor_Boards_Stained"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Foundation",
+    "file": "01_Building_Kit/KIT_Foundation",
+    "triangles": 296,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.17,
+     "height": 0.32
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Foundation"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Foundation_Half",
+    "file": "01_Building_Kit/KIT_Foundation_Half",
+    "triangles": 152,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.17,
+     "height": 0.32
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Foundation_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Foundation_Post",
+    "file": "01_Building_Kit/KIT_Foundation_Post",
+    "triangles": 156,
+    "size_m": {
+     "width": 0.56,
+     "depth": 0.56,
+     "height": 0.324
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Foundation_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Inner_Post",
+    "file": "01_Building_Kit/KIT_Inner_Post",
+    "triangles": 28,
+    "size_m": {
+     "width": 0.19,
+     "depth": 0.19,
+     "height": 2.802
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Inner_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Inner_Wall",
+    "file": "01_Building_Kit/KIT_Inner_Wall",
+    "triangles": 12,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.12,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Inner_Wall"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Inner_Wall_Door",
+    "file": "01_Building_Kit/KIT_Inner_Wall_Door",
+    "triangles": 44,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.12,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Inner_Wall_Door"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Inner_Wall_Half",
+    "file": "01_Building_Kit/KIT_Inner_Wall_Half",
+    "triangles": 12,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.12,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Inner_Wall_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Corner",
+    "file": "01_Building_Kit/KIT_Log_Corner",
+    "triangles": 532,
+    "size_m": {
+     "width": 0.545,
+     "depth": 0.535,
+     "height": 2.802
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Corner"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Gable_4m",
+    "file": "01_Building_Kit/KIT_Log_Gable_4m",
+    "triangles": 84,
+    "size_m": {
+     "width": 4.0,
+     "depth": 0.18,
+     "height": 1.12
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Log_Gable_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Post",
+    "file": "01_Building_Kit/KIT_Log_Post",
+    "triangles": 28,
+    "size_m": {
+     "width": 0.236,
+     "depth": 0.236,
+     "height": 2.802
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_A",
+    "file": "01_Building_Kit/KIT_Log_Wall_A",
+    "triangles": 208,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_A"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_Broken",
+    "file": "01_Building_Kit/KIT_Log_Wall_Broken",
+    "triangles": 1040,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_Broken"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_Door",
+    "file": "01_Building_Kit/KIT_Log_Wall_Door",
+    "triangles": 428,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_Door"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_Half",
+    "file": "01_Building_Kit/KIT_Log_Wall_Half",
+    "triangles": 208,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_Mossy",
+    "file": "01_Building_Kit/KIT_Log_Wall_Mossy",
+    "triangles": 340,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_Mossy"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Log_Wall_Window",
+    "file": "01_Building_Kit/KIT_Log_Wall_Window",
+    "triangles": 440,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.18,
+     "height": 2.8
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Log_Wall_Window"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Beam",
+    "file": "01_Building_Kit/KIT_Porch_Beam",
+    "triangles": 28,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.17,
+     "height": 0.17
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Porch_Beam"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Deck",
+    "file": "01_Building_Kit/KIT_Porch_Deck",
+    "triangles": 128,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 0.32
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Porch_Deck"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Deck_Half",
+    "file": "01_Building_Kit/KIT_Porch_Deck_Half",
+    "triangles": 88,
+    "size_m": {
+     "width": 2.0,
+     "depth": 1.0,
+     "height": 0.32
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Porch_Deck_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Post",
+    "file": "01_Building_Kit/KIT_Porch_Post",
+    "triangles": 52,
+    "size_m": {
+     "width": 0.916,
+     "depth": 0.156,
+     "height": 2.655
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Porch_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Rail",
+    "file": "01_Building_Kit/KIT_Porch_Rail",
+    "triangles": 168,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.069,
+     "height": 0.794
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Porch_Rail"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Rail_Half",
+    "file": "01_Building_Kit/KIT_Porch_Rail_Half",
+    "triangles": 104,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.069,
+     "height": 0.794
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Porch_Rail_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Porch_Rail_Post",
+    "file": "01_Building_Kit/KIT_Porch_Rail_Post",
+    "triangles": 28,
+    "size_m": {
+     "width": 0.12,
+     "depth": 0.12,
+     "height": 1.02
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Porch_Rail_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Eave",
+    "file": "01_Building_Kit/KIT_Roof_Eave",
+    "triangles": 124,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.512,
+     "height": 1.6
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Eave"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Ridge",
+    "file": "01_Building_Kit/KIT_Roof_Ridge",
+    "triangles": 20,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.48,
+     "height": 0.192
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Ridge"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Ridge_End",
+    "file": "01_Building_Kit/KIT_Roof_Ridge_End",
+    "triangles": 92,
+    "size_m": {
+     "width": 0.62,
+     "depth": 0.48,
+     "height": 0.52
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Ridge_End"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Slope",
+    "file": "01_Building_Kit/KIT_Roof_Slope",
+    "triangles": 60,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 1.381
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Slope"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Slope_Hole",
+    "file": "01_Building_Kit/KIT_Roof_Slope_Hole",
+    "triangles": 364,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 1.381
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Slope_Hole"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Verge_Eave_Left",
+    "file": "01_Building_Kit/KIT_Roof_Verge_Eave_Left",
+    "triangles": 104,
+    "size_m": {
+     "width": 0.42,
+     "depth": 2.512,
+     "height": 1.695
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Verge_Eave_Left"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Verge_Eave_Right",
+    "file": "01_Building_Kit/KIT_Roof_Verge_Eave_Right",
+    "triangles": 104,
+    "size_m": {
+     "width": 0.42,
+     "depth": 2.512,
+     "height": 1.695
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Verge_Eave_Right"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Verge_Slope_Left",
+    "file": "01_Building_Kit/KIT_Roof_Verge_Slope_Left",
+    "triangles": 72,
+    "size_m": {
+     "width": 0.42,
+     "depth": 2.0,
+     "height": 1.408
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Verge_Slope_Left"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Roof_Verge_Slope_Right",
+    "file": "01_Building_Kit/KIT_Roof_Verge_Slope_Right",
+    "triangles": 72,
+    "size_m": {
+     "width": 0.42,
+     "depth": 2.0,
+     "height": 1.408
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Roof_Verge_Slope_Right"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Steps",
+    "file": "01_Building_Kit/KIT_Steps",
+    "triangles": 80,
+    "size_m": {
+     "width": 1.3,
+     "depth": 0.36,
+     "height": 0.16
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Steps"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Truss_8m",
+    "file": "01_Building_Kit/KIT_Truss_8m",
+    "triangles": 152,
+    "size_m": {
+     "width": 8.0,
+     "depth": 0.13,
+     "height": 2.147
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Truss_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Window",
+    "file": "01_Building_Kit/KIT_Window",
+    "triangles": 384,
+    "size_m": {
+     "width": 1.24,
+     "depth": 0.406,
+     "height": 1.29
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_GlassDirty",
+     "T_KIT_Window"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Window_Sash",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "KIT_Window_Boarded",
+    "file": "01_Building_Kit/KIT_Window_Boarded",
+    "triangles": 816,
+    "size_m": {
+     "width": 1.41,
+     "depth": 0.406,
+     "height": 1.29
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_GlassDirty",
+     "T_KIT_Window_Boarded"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Window_Boarded_Sash",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "KIT_Window_Broken",
+    "file": "01_Building_Kit/KIT_Window_Broken",
+    "triangles": 456,
+    "size_m": {
+     "width": 1.24,
+     "depth": 0.406,
+     "height": 1.29
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_GlassDirty",
+     "T_KIT_Window_Broken"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Window_Broken_Sash",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "KIT_Window_Lit",
+    "file": "01_Building_Kit/KIT_Window_Lit",
+    "triangles": 384,
+    "size_m": {
+     "width": 1.24,
+     "depth": 0.406,
+     "height": 1.29
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Window_Lit",
+     "T_Window_Lit"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Window_Lit_Sash",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     }
+    ]
+   }
+  ],
+  "Terrain Kit": [
+   {
+    "name": "TER_Bank_4m",
+    "file": "02_Terrain_Kit/TER_Bank_4m",
+    "triangles": 346,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.42
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Bank",
+     "T_TER_Bank_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Bank_Corner_In",
+    "file": "02_Terrain_Kit/TER_Bank_Corner_In",
+    "triangles": 296,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.42
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Bank_Corner_In",
+     "T_TER_Bank_Corner_In"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Bank_Corner_Out",
+    "file": "02_Terrain_Kit/TER_Bank_Corner_Out",
+    "triangles": 302,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.421
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Bank_Corner_Out",
+     "T_TER_Bank_Corner_Out"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Bank_Steps",
+    "file": "02_Terrain_Kit/TER_Bank_Steps",
+    "triangles": 734,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.42
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Bank",
+     "T_TER_Bank_Steps"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Forest_4m",
+    "file": "02_Terrain_Kit/TER_Forest_4m",
+    "triangles": 142,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.312
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Forest_Mix",
+     "T_TER_Forest_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Forest_8m",
+    "file": "02_Terrain_Kit/TER_Forest_8m",
+    "triangles": 318,
+    "size_m": {
+     "width": 8.0,
+     "depth": 8.0,
+     "height": 0.435
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Forest_Mix",
+     "T_TER_Forest_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Forest_Mossy_8m",
+    "file": "02_Terrain_Kit/TER_Forest_Mossy_8m",
+    "triangles": 434,
+    "size_m": {
+     "width": 8.0,
+     "depth": 8.0,
+     "height": 0.822
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Forest_Mossy",
+     "T_TER_Forest_Mossy_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_4m",
+    "file": "02_Terrain_Kit/TER_Grass_4m",
+    "triangles": 78,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.302
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Grass",
+     "T_TER_Grass_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_8m",
+    "file": "02_Terrain_Kit/TER_Grass_8m",
+    "triangles": 222,
+    "size_m": {
+     "width": 8.0,
+     "depth": 8.0,
+     "height": 0.38
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Grass",
+     "T_TER_Grass_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_Corner_In_4m",
+    "file": "02_Terrain_Kit/TER_Grass_Corner_In_4m",
+    "triangles": 142,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.311
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Grass_Corner_In",
+     "T_TER_Grass_Corner_In_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_Corner_Out_4m",
+    "file": "02_Terrain_Kit/TER_Grass_Corner_Out_4m",
+    "triangles": 142,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.316
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Grass_Corner_Out",
+     "T_TER_Grass_Corner_Out_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_Edge_4m",
+    "file": "02_Terrain_Kit/TER_Grass_Edge_4m",
+    "triangles": 142,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.313
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Grass_Edge",
+     "T_TER_Grass_Edge_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Grass_Patchy_4m",
+    "file": "02_Terrain_Kit/TER_Grass_Patchy_4m",
+    "triangles": 78,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.309
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Meadow",
+     "T_TER_Grass_Patchy_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Lake_Bed_8m",
+    "file": "02_Terrain_Kit/TER_Lake_Bed_8m",
+    "triangles": 346,
+    "size_m": {
+     "width": 8.0,
+     "depth": 8.0,
+     "height": 0.77
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Shore_Dark",
+     "T_TER_Lake_Bed_8m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Path_Curve",
+    "file": "02_Terrain_Kit/TER_Path_Curve",
+    "triangles": 344,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.477
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Path_Curve",
+     "T_TER_Path_Curve"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Path_End",
+    "file": "02_Terrain_Kit/TER_Path_End",
+    "triangles": 344,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.497
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Path_End",
+     "T_TER_Path_End"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Path_Fork",
+    "file": "02_Terrain_Kit/TER_Path_Fork",
+    "triangles": 338,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.495
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Path_Fork",
+     "T_TER_Path_Fork"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Path_Straight",
+    "file": "02_Terrain_Kit/TER_Path_Straight",
+    "triangles": 338,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.518
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Path_Straight",
+     "T_TER_Path_Straight"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Path_To_Grass",
+    "file": "02_Terrain_Kit/TER_Path_To_Grass",
+    "triangles": 220,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.456
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Path_To_Grass",
+     "T_TER_Path_To_Grass"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Road_Curve",
+    "file": "02_Terrain_Kit/TER_Road_Curve",
+    "triangles": 222,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.368
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Road_Curve",
+     "T_TER_Road_Curve"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Road_End",
+    "file": "02_Terrain_Kit/TER_Road_End",
+    "triangles": 306,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.526
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Road_End",
+     "T_TER_Road_End"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Road_Straight",
+    "file": "02_Terrain_Kit/TER_Road_Straight",
+    "triangles": 188,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.37
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Road",
+     "T_TER_Road_Straight"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Road_To_Path",
+    "file": "02_Terrain_Kit/TER_Road_To_Path",
+    "triangles": 306,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.656
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Road_To_Path",
+     "T_TER_Road_To_Path"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Shore_4m",
+    "file": "02_Terrain_Kit/TER_Shore_4m",
+    "triangles": 436,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.1
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Shore_Edge",
+     "T_TER_Shore_4m"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Shore_Corner_In",
+    "file": "02_Terrain_Kit/TER_Shore_Corner_In",
+    "triangles": 346,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.169
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Shore_Corner_In",
+     "T_TER_Shore_Corner_In"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Shore_Corner_Out",
+    "file": "02_Terrain_Kit/TER_Shore_Corner_Out",
+    "triangles": 342,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 1.102
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Shore_Corner_Out",
+     "T_TER_Shore_Corner_Out"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Water_4m",
+    "file": "02_Terrain_Kit/TER_Water_4m",
+    "triangles": 12,
+    "size_m": {
+     "width": 4.0,
+     "depth": 4.0,
+     "height": 0.02
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Lake"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "TER_Water_8m",
+    "file": "02_Terrain_Kit/TER_Water_8m",
+    "triangles": 12,
+    "size_m": {
+     "width": 8.0,
+     "depth": 8.0,
+     "height": 0.02
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_Lake"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Trail and Jetty Kit": [
+   {
+    "name": "KIT_Fence_Gate",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Fence_Gate",
+    "triangles": 376,
+    "size_m": {
+     "width": 1.923,
+     "depth": 0.144,
+     "height": 0.86
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Fence_Gate"
+    ],
+    "moving_parts": [
+     {
+      "name": "KIT_Fence_Gate_Leaf",
+      "motion": "turns 95 degrees",
+      "open_deg": -95.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "KIT_Fence_Post",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Fence_Post",
+    "triangles": 76,
+    "size_m": {
+     "width": 0.156,
+     "depth": 0.156,
+     "height": 1.157
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_KIT_Fence_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Fence_Rail",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Fence_Rail",
+    "triangles": 84,
+    "size_m": {
+     "width": 2.0,
+     "depth": 0.105,
+     "height": 0.662
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Fence_Rail"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Fence_Rail_Half",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Fence_Rail_Half",
+    "triangles": 84,
+    "size_m": {
+     "width": 1.0,
+     "depth": 0.105,
+     "height": 0.662
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Fence_Rail_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Deck",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Deck",
+    "triangles": 116,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 1.16
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Deck"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Deck_Broken",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Deck_Broken",
+    "triangles": 288,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 1.16
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Deck_Broken"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Deck_Half",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Deck_Half",
+    "triangles": 116,
+    "size_m": {
+     "width": 2.0,
+     "depth": 1.0,
+     "height": 1.16
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Deck_Half"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Ladder",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Ladder",
+    "triangles": 220,
+    "size_m": {
+     "width": 0.58,
+     "depth": 0.485,
+     "height": 1.971
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Ladder"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Post",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Post",
+    "triangles": 410,
+    "size_m": {
+     "width": 0.3,
+     "depth": 0.253,
+     "height": 2.02
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "KIT_Jetty_Ramp",
+    "file": "03_Trail_And_Jetty_Kit/KIT_Jetty_Ramp",
+    "triangles": 108,
+    "size_m": {
+     "width": 2.0,
+     "depth": 2.0,
+     "height": 0.294
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_KIT_Jetty_Ramp"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Trees and Plants": [
+   {
+    "name": "NAT_Birch_Dead",
+    "file": "04_Trees_And_Plants/NAT_Birch_Dead",
+    "triangles": 360,
+    "size_m": {
+     "width": 2.999,
+     "depth": 2.321,
+     "height": 6.403
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Birch_Dead"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Birch_Large",
+    "file": "04_Trees_And_Plants/NAT_Birch_Large",
+    "triangles": 1176,
+    "size_m": {
+     "width": 6.202,
+     "depth": 6.932,
+     "height": 9.328
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Birch_Branch",
+     "T_NAT_Birch_Large"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Birch_Young",
+    "file": "04_Trees_And_Plants/NAT_Birch_Young",
+    "triangles": 644,
+    "size_m": {
+     "width": 3.112,
+     "depth": 2.292,
+     "height": 3.964
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Birch_Branch",
+     "T_NAT_Birch_Young"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Boulder_Large",
+    "file": "04_Trees_And_Plants/NAT_Boulder_Large",
+    "triangles": 214,
+    "size_m": {
+     "width": 3.037,
+     "depth": 2.174,
+     "height": 1.439
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Boulder_Large"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Bush",
+    "file": "04_Trees_And_Plants/NAT_Bush",
+    "triangles": 196,
+    "size_m": {
+     "width": 1.89,
+     "depth": 2.026,
+     "height": 1.313
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Bush",
+     "T_NAT_Bush"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Fern",
+    "file": "04_Trees_And_Plants/NAT_Fern",
+    "triangles": 206,
+    "size_m": {
+     "width": 1.44,
+     "depth": 1.333,
+     "height": 0.479
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Fern",
+     "T_Fern_Dry",
+     "T_NAT_Fern"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Grass_Tuft",
+    "file": "04_Trees_And_Plants/NAT_Grass_Tuft",
+    "triangles": 48,
+    "size_m": {
+     "width": 0.546,
+     "depth": 0.546,
+     "height": 0.447
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Grass_Tuft",
+     "T_NAT_Grass_Tuft"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Log_Mossy",
+    "file": "04_Trees_And_Plants/NAT_Log_Mossy",
+    "triangles": 418,
+    "size_m": {
+     "width": 3.02,
+     "depth": 0.76,
+     "height": 0.559
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Log_Mossy"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Reeds",
+    "file": "04_Trees_And_Plants/NAT_Reeds",
+    "triangles": 52,
+    "size_m": {
+     "width": 1.111,
+     "depth": 1.445,
+     "height": 1.724
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Reeds",
+     "T_Reeds"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Rock_Medium",
+    "file": "04_Trees_And_Plants/NAT_Rock_Medium",
+    "triangles": 110,
+    "size_m": {
+     "width": 1.154,
+     "depth": 0.902,
+     "height": 0.685
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Rock_Medium"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Rocks_Small",
+    "file": "04_Trees_And_Plants/NAT_Rocks_Small",
+    "triangles": 176,
+    "size_m": {
+     "width": 0.702,
+     "depth": 0.483,
+     "height": 0.222
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Rocks_Small"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Dead",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Dead",
+    "triangles": 536,
+    "size_m": {
+     "width": 3.968,
+     "depth": 3.452,
+     "height": 7.501
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Spruce_Dead"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Fallen",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Fallen",
+    "triangles": 906,
+    "size_m": {
+     "width": 8.131,
+     "depth": 3.09,
+     "height": 2.033
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Spruce_Fallen",
+     "T_Pine_Branch"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Giant",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Giant",
+    "triangles": 1224,
+    "size_m": {
+     "width": 6.236,
+     "depth": 5.913,
+     "height": 13.146
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Spruce_Giant",
+     "T_Pine_Branch",
+     "T_Pine_Branch_B"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Large",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Large",
+    "triangles": 1140,
+    "size_m": {
+     "width": 4.681,
+     "depth": 4.77,
+     "height": 9.102
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Spruce_Large",
+     "T_Pine_Branch",
+     "T_Pine_Branch_B"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Medium",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Medium",
+    "triangles": 856,
+    "size_m": {
+     "width": 3.287,
+     "depth": 3.338,
+     "height": 6.237
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Dead_Branch",
+     "T_NAT_Spruce_Medium",
+     "T_Pine_Branch",
+     "T_Pine_Branch_B"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Spruce_Young",
+    "file": "04_Trees_And_Plants/NAT_Spruce_Young",
+    "triangles": 448,
+    "size_m": {
+     "width": 1.921,
+     "depth": 2.035,
+     "height": 3.472
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Spruce_Young",
+     "T_Pine_Branch",
+     "T_Pine_Branch_B"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "NAT_Stump",
+    "file": "04_Trees_And_Plants/NAT_Stump",
+    "triangles": 152,
+    "size_m": {
+     "width": 0.66,
+     "depth": 0.891,
+     "height": 0.556
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_NAT_Stump"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Landmarks": [
+   {
+    "name": "HERO_Cabin",
+    "file": "05_Landmarks/HERO_Cabin",
+    "triangles": 6124,
+    "size_m": {
+     "width": 5.06,
+     "depth": 7.735,
+     "height": 4.522
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_GlassDirty",
+     "T_HERO_Cabin"
+    ],
+    "moving_parts": [
+     {
+      "name": "HERO_Cabin_Door",
+      "motion": "turns 100 degrees",
+      "open_deg": -100.0,
+      "axis": "Y"
+     },
+     {
+      "name": "HERO_Cabin_Sash_Back",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     },
+     {
+      "name": "HERO_Cabin_Sash_Left",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     },
+     {
+      "name": "HERO_Cabin_Sash_Right",
+      "motion": "slides 0.46 m",
+      "slide": [
+       0.0,
+       0.46,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HERO_Camp_Gate",
+    "file": "05_Landmarks/HERO_Camp_Gate",
+    "triangles": 2262,
+    "size_m": {
+     "width": 6.904,
+     "depth": 1.115,
+     "height": 3.925
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_HERO_Camp_Gate"
+    ],
+    "moving_parts": [
+     {
+      "name": "HERO_Camp_Gate_Barrier",
+      "motion": "turns 95 degrees",
+      "open_deg": 95.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "HERO_Canoe_Rack",
+    "file": "05_Landmarks/HERO_Canoe_Rack",
+    "triangles": 1864,
+    "size_m": {
+     "width": 1.961,
+     "depth": 4.613,
+     "height": 2.058
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_HERO_Canoe_Rack"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "HERO_Carved_Animal_Post",
+    "file": "05_Landmarks/HERO_Carved_Animal_Post",
+    "triangles": 2220,
+    "size_m": {
+     "width": 1.96,
+     "depth": 1.122,
+     "height": 3.76
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_HERO_Carved_Animal_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "HERO_Lookout_Tower",
+    "file": "05_Landmarks/HERO_Lookout_Tower",
+    "triangles": 2872,
+    "size_m": {
+     "width": 5.16,
+     "depth": 5.16,
+     "height": 11.79
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_HERO_Lookout_Tower"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "HERO_Phone_Box",
+    "file": "05_Landmarks/HERO_Phone_Box",
+    "triangles": 1108,
+    "size_m": {
+     "width": 1.06,
+     "depth": 1.06,
+     "height": 2.378
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_GlassDirty",
+     "T_HERO_Phone_Box"
+    ],
+    "moving_parts": [
+     {
+      "name": "HERO_Phone_Box_Door",
+      "motion": "turns 95 degrees",
+      "open_deg": -95.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "HERO_Rowing_Boat_Motor",
+    "file": "05_Landmarks/HERO_Rowing_Boat_Motor",
+    "triangles": 2814,
+    "size_m": {
+     "width": 1.428,
+     "depth": 4.014,
+     "height": 1.014
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_HERO_Rowing_Boat_Motor"
+    ],
+    "moving_parts": [
+     {
+      "name": "HERO_Rowing_Boat_Motor_Motor",
+      "motion": "turns 22 degrees",
+      "open_deg": 22.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "HERO_School_Bus",
+    "file": "05_Landmarks/HERO_School_Bus",
+    "triangles": 5984,
+    "size_m": {
+     "width": 2.765,
+     "depth": 7.822,
+     "height": 2.78
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_GlassDirty",
+     "T_HERO_School_Bus"
+    ],
+    "moving_parts": [
+     {
+      "name": "HERO_School_Bus_Door",
+      "motion": "turns 92 degrees",
+      "open_deg": 92.0,
+      "axis": "Y"
+     },
+     {
+      "name": "HERO_School_Bus_Wheel_Front_Left",
+      "motion": "spins",
+      "spin": true,
+      "axis": "X"
+     },
+     {
+      "name": "HERO_School_Bus_Wheel_Front_Right",
+      "motion": "spins",
+      "spin": true,
+      "axis": "X"
+     },
+     {
+      "name": "HERO_School_Bus_Wheel_Rear_Left",
+      "motion": "spins",
+      "spin": true,
+      "axis": "X"
+     },
+     {
+      "name": "HERO_School_Bus_Wheel_Rear_Right",
+      "motion": "spins",
+      "spin": true,
+      "axis": "X"
+     }
+    ]
+   }
+  ],
+  "Cabins and Office": [
+   {
+    "name": "FURN_Bunk_Bed",
+    "file": "06_Cabins_And_Office/FURN_Bunk_Bed",
+    "triangles": 864,
+    "size_m": {
+     "width": 2.02,
+     "depth": 0.959,
+     "height": 1.72
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Bunk_Bed"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Bunks_Barricade",
+    "file": "06_Cabins_And_Office/FURN_Bunks_Barricade",
+    "triangles": 642,
+    "size_m": {
+     "width": 2.11,
+     "depth": 1.887,
+     "height": 1.214
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Bunks_Barricade"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Chair",
+    "file": "06_Cabins_And_Office/FURN_Chair",
+    "triangles": 300,
+    "size_m": {
+     "width": 0.4,
+     "depth": 0.435,
+     "height": 0.902
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Chair"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Mattress",
+    "file": "06_Cabins_And_Office/FURN_Mattress",
+    "triangles": 166,
+    "size_m": {
+     "width": 1.9,
+     "depth": 0.808,
+     "height": 0.122
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Mattress"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Ranger_Desk",
+    "file": "06_Cabins_And_Office/FURN_Ranger_Desk",
+    "triangles": 1208,
+    "size_m": {
+     "width": 1.5,
+     "depth": 0.72,
+     "height": 0.774
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Ranger_Desk"
+    ],
+    "moving_parts": [
+     {
+      "name": "FURN_Ranger_Desk_Drawer_L1",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     },
+     {
+      "name": "FURN_Ranger_Desk_Drawer_L2",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     },
+     {
+      "name": "FURN_Ranger_Desk_Drawer_L3",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     },
+     {
+      "name": "FURN_Ranger_Desk_Drawer_R1",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     },
+     {
+      "name": "FURN_Ranger_Desk_Drawer_R2",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     },
+     {
+      "name": "FURN_Ranger_Desk_Drawer_R3",
+      "motion": "slides 0.38 m",
+      "slide": [
+       0.0,
+       0.0,
+       0.384
+      ]
+     }
+    ]
+   },
+   {
+    "name": "FURN_Wood_Stove",
+    "file": "06_Cabins_And_Office/FURN_Wood_Stove",
+    "triangles": 1078,
+    "size_m": {
+     "width": 0.98,
+     "depth": 0.9,
+     "height": 2.315
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Wood_Stove"
+    ],
+    "moving_parts": [
+     {
+      "name": "FURN_Wood_Stove_Door",
+      "motion": "turns 110 degrees",
+      "open_deg": -110.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Backpack",
+    "file": "06_Cabins_And_Office/PROP_Backpack",
+    "triangles": 808,
+    "size_m": {
+     "width": 0.436,
+     "depth": 0.334,
+     "height": 0.607
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Backpack"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_First_Aid_Box",
+    "file": "06_Cabins_And_Office/PROP_First_Aid_Box",
+    "triangles": 292,
+    "size_m": {
+     "width": 0.34,
+     "depth": 0.155,
+     "height": 0.286
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_First_Aid_Box"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_First_Aid_Box_Door",
+      "motion": "turns 115 degrees",
+      "open_deg": -115.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Footlocker",
+    "file": "06_Cabins_And_Office/PROP_Footlocker",
+    "triangles": 492,
+    "size_m": {
+     "width": 0.888,
+     "depth": 0.459,
+     "height": 0.406
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Footlocker"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Footlocker_Lid",
+      "motion": "turns 105 degrees",
+      "open_deg": -105.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Lantern_Dead",
+    "file": "06_Cabins_And_Office/PROP_Lantern_Dead",
+    "triangles": 474,
+    "size_m": {
+     "width": 0.185,
+     "depth": 0.156,
+     "height": 0.348
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_GlassDirty",
+     "T_PROP_Lantern_Dead"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Lantern_Dead_Bail",
+      "motion": "turns 80 degrees",
+      "open_deg": 80.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Lantern_Lit",
+    "file": "06_Cabins_And_Office/PROP_Lantern_Lit",
+    "triangles": 522,
+    "size_m": {
+     "width": 0.185,
+     "depth": 0.156,
+     "height": 0.348
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Flame",
+     "T_GlassDirty",
+     "T_PROP_Lantern_Lit"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Lantern_Lit_Bail",
+      "motion": "turns 80 degrees",
+      "open_deg": 80.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Map_Board",
+    "file": "06_Cabins_And_Office/PROP_Map_Board",
+    "triangles": 256,
+    "size_m": {
+     "width": 1.1,
+     "depth": 0.032,
+     "height": 0.85
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_PROP_Map_Board"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Radio_Set",
+    "file": "06_Cabins_And_Office/PROP_Radio_Set",
+    "triangles": 546,
+    "size_m": {
+     "width": 0.507,
+     "depth": 0.466,
+     "height": 0.62
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Radio_Set"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Sleeping_Bag",
+    "file": "06_Cabins_And_Office/PROP_Sleeping_Bag",
+    "triangles": 248,
+    "size_m": {
+     "width": 1.91,
+     "depth": 0.75,
+     "height": 0.2
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Sleeping_Bag"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Mess Hall and Kitchen": [
+   {
+    "name": "FURN_Fridge",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Fridge",
+    "triangles": 788,
+    "size_m": {
+     "width": 0.72,
+     "depth": 0.722,
+     "height": 1.63
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Fridge"
+    ],
+    "moving_parts": [
+     {
+      "name": "FURN_Fridge_Door",
+      "motion": "turns 112 degrees",
+      "open_deg": -112.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "FURN_Mess_Bench",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Mess_Bench",
+    "triangles": 196,
+    "size_m": {
+     "width": 2.3,
+     "depth": 0.306,
+     "height": 0.461
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Mess_Bench"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Mess_Table",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Mess_Table",
+    "triangles": 644,
+    "size_m": {
+     "width": 2.408,
+     "depth": 0.77,
+     "height": 0.741
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Mess_Table"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Pantry_Shelf",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Pantry_Shelf",
+    "triangles": 1612,
+    "size_m": {
+     "width": 1.3,
+     "depth": 0.38,
+     "height": 1.9
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Pantry_Shelf"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Range",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Range",
+    "triangles": 1572,
+    "size_m": {
+     "width": 1.12,
+     "depth": 0.775,
+     "height": 1.298
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Range"
+    ],
+    "moving_parts": [
+     {
+      "name": "FURN_Range_Oven_L",
+      "motion": "turns 88 degrees",
+      "open_deg": 88.0,
+      "axis": "X"
+     },
+     {
+      "name": "FURN_Range_Oven_R",
+      "motion": "turns 88 degrees",
+      "open_deg": 88.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "FURN_Serving_Counter",
+    "file": "07_Mess_Hall_And_Kitchen/FURN_Serving_Counter",
+    "triangles": 660,
+    "size_m": {
+     "width": 2.4,
+     "depth": 0.92,
+     "height": 1.339
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Serving_Counter",
+     "T_GlassDirty"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Enamel_Mug",
+    "file": "07_Mess_Hall_And_Kitchen/PROP_Enamel_Mug",
+    "triangles": 272,
+    "size_m": {
+     "width": 0.12,
+     "depth": 0.089,
+     "height": 0.085
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Enamel_Mug"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Pot_Large",
+    "file": "07_Mess_Hall_And_Kitchen/PROP_Pot_Large",
+    "triangles": 392,
+    "size_m": {
+     "width": 0.445,
+     "depth": 0.366,
+     "height": 0.31
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Pot_Large"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Pot_Large_Lid",
+      "motion": "slides 0.25 m",
+      "slide": [
+       0.0,
+       0.25,
+       0.0
+      ]
+     }
+    ]
+   }
+  ],
+  "Lake": [
+   {
+    "name": "PROP_Canoe",
+    "file": "08_Lake/PROP_Canoe",
+    "triangles": 676,
+    "size_m": {
+     "width": 0.882,
+     "depth": 4.613,
+     "height": 0.583
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Canoe"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Life_Vest",
+    "file": "08_Lake/PROP_Life_Vest",
+    "triangles": 248,
+    "size_m": {
+     "width": 0.408,
+     "depth": 0.636,
+     "height": 0.113
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Life_Vest"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Lifebuoy_Post",
+    "file": "08_Lake/PROP_Lifebuoy_Post",
+    "triangles": 804,
+    "size_m": {
+     "width": 0.68,
+     "depth": 0.368,
+     "height": 1.695
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Lifebuoy_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Paddle",
+    "file": "08_Lake/PROP_Paddle",
+    "triangles": 120,
+    "size_m": {
+     "width": 1.445,
+     "depth": 0.039,
+     "height": 0.164
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Paddle"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Grounds": [
+   {
+    "name": "FURN_Log_Bench",
+    "file": "09_Grounds/FURN_Log_Bench",
+    "triangles": 120,
+    "size_m": {
+     "width": 1.9,
+     "depth": 0.52,
+     "height": 0.423
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Log_Bench"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "FURN_Picnic_Table",
+    "file": "09_Grounds/FURN_Picnic_Table",
+    "triangles": 528,
+    "size_m": {
+     "width": 1.806,
+     "depth": 1.665,
+     "height": 0.762
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_FURN_Picnic_Table"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "LIGHT_Yard_Light",
+    "file": "09_Grounds/LIGHT_Yard_Light",
+    "triangles": 398,
+    "size_m": {
+     "width": 0.592,
+     "depth": 1.331,
+     "height": 5.401
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_LIGHT_Yard_Light",
+     "T_Lamp_Glow"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Archery_Target",
+    "file": "09_Grounds/PROP_Archery_Target",
+    "triangles": 728,
+    "size_m": {
+     "width": 1.192,
+     "depth": 1.585,
+     "height": 1.665
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Archery_Target"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Bow",
+    "file": "09_Grounds/PROP_Bow",
+    "triangles": 194,
+    "size_m": {
+     "width": 1.503,
+     "depth": 0.222,
+     "height": 0.039
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Bow"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Fire_Ring",
+    "file": "09_Grounds/PROP_Fire_Ring",
+    "triangles": 726,
+    "size_m": {
+     "width": 1.537,
+     "depth": 1.48,
+     "height": 0.375
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Fire_Ring"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Fire_Ring_Lit",
+    "file": "09_Grounds/PROP_Fire_Ring_Lit",
+    "triangles": 1096,
+    "size_m": {
+     "width": 1.537,
+     "depth": 1.48,
+     "height": 0.72
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_Flame",
+     "T_Lamp_Glow_Orange",
+     "T_PROP_Fire_Ring_Lit"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Flagpole",
+    "file": "09_Grounds/PROP_Flagpole",
+    "triangles": 416,
+    "size_m": {
+     "width": 1.288,
+     "depth": 0.647,
+     "height": 7.112
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Flagpole"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Flagpole_Flag",
+      "motion": "turns 40 degrees",
+      "open_deg": 40.0,
+      "axis": "Y"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Notice_Board",
+    "file": "09_Grounds/PROP_Notice_Board",
+    "triangles": 558,
+    "size_m": {
+     "width": 1.99,
+     "depth": 0.756,
+     "height": 2.23
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Notice_Board"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Swing_Set",
+    "file": "09_Grounds/PROP_Swing_Set",
+    "triangles": 708,
+    "size_m": {
+     "width": 3.44,
+     "depth": 1.753,
+     "height": 2.467
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Swing_Set"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Swing_Set_Swing_Left",
+      "motion": "turns 32 degrees",
+      "open_deg": 32.0,
+      "axis": "X"
+     },
+     {
+      "name": "PROP_Swing_Set_Swing_Right",
+      "motion": "turns 32 degrees",
+      "open_deg": 32.0,
+      "axis": "X"
+     }
+    ]
+   },
+   {
+    "name": "PROP_Tent",
+    "file": "09_Grounds/PROP_Tent",
+    "triangles": 668,
+    "size_m": {
+     "width": 2.332,
+     "depth": 4.113,
+     "height": 1.375
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Tent"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Tent_Slashed",
+    "file": "09_Grounds/PROP_Tent_Slashed",
+    "triangles": 840,
+    "size_m": {
+     "width": 2.405,
+     "depth": 4.113,
+     "height": 1.375
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Tent_Slashed"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Trash_Can",
+    "file": "09_Grounds/PROP_Trash_Can",
+    "triangles": 612,
+    "size_m": {
+     "width": 0.65,
+     "depth": 0.597,
+     "height": 0.789
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Trash_Can"
+    ],
+    "moving_parts": [
+     {
+      "name": "PROP_Trash_Can_Lid",
+      "motion": "slides 0.35 m",
+      "slide": [
+       0.0,
+       0.35,
+       0.0
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PROP_Tyre_Swing",
+    "file": "09_Grounds/PROP_Tyre_Swing",
+    "triangles": 480,
+    "size_m": {
+     "width": 0.704,
+     "depth": 0.222,
+     "height": 2.432
+    },
+    "stands_on": "free",
+    "textures": [
+     "T_PROP_Tyre_Swing"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Tools and Firewood": [
+   {
+    "name": "PROP_Axe",
+    "file": "10_Tools_And_Firewood/PROP_Axe",
+    "triangles": 108,
+    "size_m": {
+     "width": 0.752,
+     "depth": 0.2,
+     "height": 0.034
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Axe"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Chainsaw",
+    "file": "10_Tools_And_Firewood/PROP_Chainsaw",
+    "triangles": 424,
+    "size_m": {
+     "width": 0.868,
+     "depth": 0.195,
+     "height": 0.258
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Chainsaw"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Firewood_Stack",
+    "file": "10_Tools_And_Firewood/PROP_Firewood_Stack",
+    "triangles": 1560,
+    "size_m": {
+     "width": 2.028,
+     "depth": 0.559,
+     "height": 1.281
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Firewood_Stack"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Fuel_Can",
+    "file": "10_Tools_And_Firewood/PROP_Fuel_Can",
+    "triangles": 320,
+    "size_m": {
+     "width": 0.281,
+     "depth": 0.177,
+     "height": 0.364
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Fuel_Can"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Masks": [
+   {
+    "name": "PROP_Mask_Fox",
+    "file": "11_Masks/PROP_Mask_Fox",
+    "triangles": 368,
+    "size_m": {
+     "width": 0.256,
+     "depth": 0.159,
+     "height": 0.345
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_PROP_Mask_Fox"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Mask_Owl",
+    "file": "11_Masks/PROP_Mask_Owl",
+    "triangles": 312,
+    "size_m": {
+     "width": 0.268,
+     "depth": 0.102,
+     "height": 0.33
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_PROP_Mask_Owl"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Mask_Post",
+    "file": "11_Masks/PROP_Mask_Post",
+    "triangles": 1522,
+    "size_m": {
+     "width": 0.566,
+     "depth": 0.49,
+     "height": 2.178
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Mask_Post"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "PROP_Mask_Stag",
+    "file": "11_Masks/PROP_Mask_Stag",
+    "triangles": 460,
+    "size_m": {
+     "width": 0.405,
+     "depth": 0.134,
+     "height": 0.53
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_PROP_Mask_Stag"
+    ],
+    "moving_parts": []
+   }
+  ],
+  "Signs": [
+   {
+    "name": "PROP_Signpost",
+    "file": "12_Signs/PROP_Signpost",
+    "triangles": 376,
+    "size_m": {
+     "width": 1.23,
+     "depth": 0.516,
+     "height": 2.422
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_PROP_Signpost"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Cabin_Heron",
+    "file": "12_Signs/SIGN_Cabin_Heron",
+    "triangles": 100,
+    "size_m": {
+     "width": 0.674,
+     "depth": 0.036,
+     "height": 0.199
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Cabin_Heron"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Cabin_Loon",
+    "file": "12_Signs/SIGN_Cabin_Loon",
+    "triangles": 100,
+    "size_m": {
+     "width": 0.674,
+     "depth": 0.036,
+     "height": 0.199
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Cabin_Loon"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Cabin_Marten",
+    "file": "12_Signs/SIGN_Cabin_Marten",
+    "triangles": 100,
+    "size_m": {
+     "width": 0.674,
+     "depth": 0.036,
+     "height": 0.199
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Cabin_Marten"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Cabin_Otter",
+    "file": "12_Signs/SIGN_Cabin_Otter",
+    "triangles": 100,
+    "size_m": {
+     "width": 0.674,
+     "depth": 0.036,
+     "height": 0.199
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Cabin_Otter"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Camp_Office",
+    "file": "12_Signs/SIGN_Camp_Office",
+    "triangles": 140,
+    "size_m": {
+     "width": 1.634,
+     "depth": 0.044,
+     "height": 0.446
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Camp_Office"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Closed",
+    "file": "12_Signs/SIGN_Closed",
+    "triangles": 188,
+    "size_m": {
+     "width": 1.034,
+     "depth": 0.118,
+     "height": 1.35
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_SIGN_Closed"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Mess_Hall",
+    "file": "12_Signs/SIGN_Mess_Hall",
+    "triangles": 140,
+    "size_m": {
+     "width": 2.034,
+     "depth": 0.044,
+     "height": 0.546
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Mess_Hall"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_No_Swimming",
+    "file": "12_Signs/SIGN_No_Swimming",
+    "triangles": 188,
+    "size_m": {
+     "width": 0.934,
+     "depth": 0.118,
+     "height": 1.45
+    },
+    "stands_on": "floor",
+    "textures": [
+     "T_SIGN_No_Swimming"
+    ],
+    "moving_parts": []
+   },
+   {
+    "name": "SIGN_Poster_Missing",
+    "file": "12_Signs/SIGN_Poster_Missing",
+    "triangles": 156,
+    "size_m": {
+     "width": 0.3,
+     "depth": 0.022,
+     "height": 0.33
+    },
+    "stands_on": "wall",
+    "textures": [
+     "T_SIGN_Poster_Missing"
+    ],
+    "moving_parts": []
+   }
+  ]
+ },
+ "textures": 310
+}
