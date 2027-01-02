@@ -5,8 +5,5 @@
 
 [node name="punisher" unique_id=77913655 instance=ExtResource("1_budnr")]
 
-[node name="Idle" parent="." index="1" unique_id=177681781]
-visible = false
-
-[node name="Character_Killer_02" parent="." index="2" unique_id=368896236 instance=ExtResource("2_gf7o5")]
+[node name="Character_Killer_02" parent="modelHolder" parent_id_path=PackedInt32Array(1872862383) index="0" unique_id=368896236 instance=ExtResource("2_gf7o5")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

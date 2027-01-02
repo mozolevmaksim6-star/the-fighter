@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://nvpb0ug52erm"]
 
 [ext_resource type="Script" uid="uid://dkdt3gcsh2wrl" path="res://script/characters/enemy.gd" id="1_uramm"]
-[ext_resource type="PackedScene" uid="uid://dijjp1bapmsmh" path="res://scene/characters/idle.tscn" id="2_dregr"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gq6w5"]
 radius = 0.27783203
@@ -10,20 +9,19 @@ height = 1.7493896
 [node name="enemy_base" type="CharacterBody3D" unique_id=77913655 groups=["enemy"]]
 process_mode = 1
 collision_layer = 2
-collision_mask = 13
+collision_mask = 15
 script = ExtResource("1_uramm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1300459374 groups=["enemy"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8444214, 0)
 shape = SubResource("CapsuleShape3D_gq6w5")
 
-[node name="Idle" parent="." unique_id=177681781 instance=ExtResource("2_dregr")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
-
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1426624797]
 avoidance_enabled = true
 neighbor_distance = 0.45
 time_horizon_agents = 1.59
 max_speed = 4.5
+
+[node name="modelHolder" type="Node3D" parent="." unique_id=1872862383]
 
 [connection signal="velocity_computed" from="NavigationAgent3D" to="." method="_on_navigation_agent_3d_velocity_computed"]

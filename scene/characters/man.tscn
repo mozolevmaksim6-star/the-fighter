@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://culuukv4nc8r6"]
+
+[ext_resource type="PackedScene" uid="uid://nvpb0ug52erm" path="res://scene/characters/Enemy.tscn" id="1_r7fa6"]
+[ext_resource type="PackedScene" uid="uid://dijjp1bapmsmh" path="res://scene/characters/idle.tscn" id="2_1n5of"]
+
+[node name="man" unique_id=77913655 instance=ExtResource("1_r7fa6")]
+
+[node name="Idle" parent="modelHolder" parent_id_path=PackedInt32Array(1872862383) index="0" unique_id=177681781 instance=ExtResource("2_1n5of")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)

@@ -1,6 +1,6 @@
 extends Node3D
 
-var enemies := preload("res://scene/characters/Enemy.tscn")
+var enemies := preload("res://scene/characters/man.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

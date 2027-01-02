@@ -3,35 +3,57 @@
 [ext_resource type="PackedScene" uid="uid://cxr1bowy1757f" path="res://assets/characteers/Idle.fbx" id="1_rud3v"]
 [ext_resource type="Script" uid="uid://cdl086g3fkk5e" path="res://script/characters/idle.gd" id="2_1bwdc"]
 [ext_resource type="Texture2D" uid="uid://4x57krmkv3r8" path="res://assets/characteers/man_tex.png" id="2_34u5g"]
+[ext_resource type="AnimationLibrary" uid="uid://dtvp48bnv4vh6" path="res://animation/enemy.res" id="4_0nlvg"]
+[ext_resource type="AnimationLibrary" uid="uid://jm877geb6rlq" path="res://animation/man/Head Hit.fbx" id="5_b18sr"]
+[ext_resource type="AnimationLibrary" uid="uid://dk5nv0y0rrnj" path="res://animation/man/Hit To Body.fbx" id="6_t2lri"]
+[ext_resource type="AnimationLibrary" uid="uid://dtg2pbp6cvllo" path="res://animation/man/Hook_l.fbx" id="7_ihyrp"]
+[ext_resource type="AnimationLibrary" uid="uid://mbaevr72gsy3" path="res://animation/man/Hook_r.fbx" id="8_fk022"]
+[ext_resource type="AnimationLibrary" uid="uid://dob65m8grjc60" path="res://animation/man/Light Hit To Head.fbx" id="9_a576s"]
+[ext_resource type="AnimationLibrary" uid="uid://dcj46hoa40qa8" path="res://animation/man/Punch Combo.fbx" id="10_6ewwx"]
+[ext_resource type="AnimationLibrary" uid="uid://o6ke7pevfvo2" path="res://animation/man/Taking Punch.fbx" id="11_2uut5"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rud3v"]
 albedo_texture = ExtResource("2_34u5g")
 
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rt2n4"]
+
 [node name="Idle" unique_id=177681781 instance=ExtResource("1_rud3v")]
 script = ExtResource("2_1bwdc")
 
-[node name="rig" parent="." index="0" unique_id=2130707213]
-transform = Transform3D(0.98527664, 0.044247683, 0.16514279, -0.16199145, -0.067262895, 0.984497, 0.05466968, -0.9967536, -0.05910482, -0.16211013, -0.0013377666, 0.09972564)
+[node name="rig" parent="." index="0" unique_id=1551819122]
+transform = Transform3D(0.52211905, 0.8528072, -0.010555347, -0.01236767, 0.019945696, 0.9997245, 0.85278296, -0.5218446, 0.020961266, 0.07085271, -0.2429843, 0.30147827)
 
-[node name="Skeleton3D" parent="rig" index="0" unique_id=1579747232]
-bones/1/rotation = Quaternion(-0.102963306, 0.003725637, 0.042948935, 0.9937505)
-bones/2/rotation = Quaternion(-0.07751519, -0.007725552, 0.086453624, 0.9932057)
-bones/3/rotation = Quaternion(0.32154527, -0.010713385, -0.052790362, 0.94536084)
-bones/5/rotation = Quaternion(-0.5032987, -0.43356642, -0.518308, 0.5385791)
-bones/6/rotation = Quaternion(-0.50488067, 0.543993, -0.45120627, 0.49556035)
-bones/7/rotation = Quaternion(0.18812658, 0.09783157, 0.0027560168, 0.9772563)
-bones/8/rotation = Quaternion(0.0558935, 0.011019889, -0.02424882, 0.99808145)
-bones/9/rotation = Quaternion(0.107496396, 0.96699065, 0.16274278, -0.1639766)
+[node name="Skeleton3D" parent="rig" index="0" unique_id=1485203685]
+bones/1/rotation = Quaternion(-0.003929664, 0.00424088, 0.026342172, 0.9996363)
+bones/2/rotation = Quaternion(0.12042598, -0.0005435243, 0.04987152, 0.99146867)
+bones/3/rotation = Quaternion(0.22451484, 0.14931665, -0.0074558393, 0.9629341)
+bones/5/rotation = Quaternion(-0.48460907, -0.4376551, -0.50294787, 0.5662646)
+bones/6/rotation = Quaternion(-0.19952248, 0.19837904, -0.24898402, 0.92673814)
+bones/7/rotation = Quaternion(0.8190898, 0.057130776, 0.011999289, 0.5706875)
+bones/8/rotation = Quaternion(0.12838858, -0.21895364, -0.17530811, 0.9512323)
+bones/9/rotation = Quaternion(0.2567603, 0.8900161, 0.3536462, -0.12992276)
 bones/11/rotation = Quaternion(0.18072157, 0.9821286, 0.015550531, -0.050212957)
-bones/12/rotation = Quaternion(-0.5171616, 0.4172485, 0.5120783, 0.54426426)
-bones/13/rotation = Quaternion(-0.38335252, -0.64460284, 0.4255129, 0.5064257)
-bones/14/rotation = Quaternion(0.24096905, -0.09667462, -0.003530207, 0.96569955)
-bones/15/rotation = Quaternion(0.010755674, -0.022583293, 0.0034964653, 0.999681)
-bones/16/rotation = Quaternion(-0.10474959, 0.96275204, 0.17560737, 0.17691264)
-bones/19/rotation = Quaternion(0.9685987, 0.09698816, -0.08182105, 0.21381123)
-bones/20/rotation = Quaternion(0.29232523, -0.059623078, 0.00658585, 0.9544358)
-bones/22/rotation = Quaternion(0.98732895, 0.08834777, 0.06135629, 0.116669275)
-bones/23/rotation = Quaternion(0.12977532, 0.043031905, -0.020759864, 0.99039173)
+bones/12/rotation = Quaternion(-0.41566947, 0.52323353, 0.5010931, 0.54986495)
+bones/13/rotation = Quaternion(-0.051179424, -0.317957, 0.7353732, 0.5962469)
+bones/14/rotation = Quaternion(0.7752788, -0.0629057, -0.011357501, 0.62837625)
+bones/15/rotation = Quaternion(0.2004702, 0.25006595, 0.10333578, 0.94159466)
+bones/16/rotation = Quaternion(-0.25658503, 0.88252103, 0.37391466, 0.124533914)
+bones/19/rotation = Quaternion(0.83728987, 0.31177706, -0.13520262, 0.42832363)
+bones/20/rotation = Quaternion(0.5834371, 0.02426393, -0.049065053, 0.8103118)
+bones/22/rotation = Quaternion(0.8706825, -0.32403004, 0.24393936, 0.278227)
+bones/23/rotation = Quaternion(0.35095644, -0.023042588, 0.072642766, 0.9332854)
 
-[node name="male_player" parent="rig/Skeleton3D" index="0" unique_id=6163065]
+[node name="male_player" parent="rig/Skeleton3D" index="0" unique_id=1659244837]
 surface_material_override/0 = SubResource("StandardMaterial3D_rud3v")
+
+[node name="AnimationPlayer" parent="." index="1" unique_id=1424239901]
+libraries/ = ExtResource("4_0nlvg")
+"libraries/Head Hit" = ExtResource("5_b18sr")
+"libraries/Hit To Body" = ExtResource("6_t2lri")
+libraries/Hook_l = ExtResource("7_ihyrp")
+libraries/Hook_r = ExtResource("8_fk022")
+"libraries/Light Hit To Head" = ExtResource("9_a576s")
+"libraries/Punch Combo" = ExtResource("10_6ewwx")
+"libraries/Taking Punch" = ExtResource("11_2uut5")
+libraries/enemy = SubResource("AnimationLibrary_rt2n4")
+movie_quit_on_finish = true
